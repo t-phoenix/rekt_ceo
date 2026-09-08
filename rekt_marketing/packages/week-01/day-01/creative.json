@@ -1,0 +1,56 @@
+{
+  "template": {
+    "id": "sad-oof-lose-homer",
+    "name": "Homer",
+    "category": "Sad - Oof - Lose",
+    "filename": "Homer.jpg",
+    "relativePath": "Sad - Oof - Lose/Homer.jpg"
+  },
+  "dryRun": false,
+  "brandify": {
+    "sessionId": "38c8bcf4-7248-4a50-bf8c-51898e0d6b84",
+    "generatedImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/generated/81bd2a23-81fd-42bd-a8cd-41270decbf54.png",
+    "engineUsed": "flux-2-pro",
+    "originalImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/uploads/f91230c1-8849-4eee-9863-a38bf3b710ca/cmo-tpl-18148855-4bb7-497c-b6ee-e92047e41347.jpg"
+  },
+  "caption": {
+    "top_text": "STOP CALLING IT UNLUCKY",
+    "bottom_text": "YOU GOT REKT. OWN THE CHAPTER.",
+    "humor_tag": "cope_ceo",
+    "reason": "Direct Day 1 hook — pattern interrupt + ownership",
+    "source": "editorial_from_day01_brief",
+    "note": "LLM caption pipeline deferred — Base AgentCash was $0.02 after brandify (needs ~$0.10). Editorial options below.",
+    "options": [
+      {
+        "top_text": "STOP CALLING IT UNLUCKY",
+        "bottom_text": "YOU GOT REKT. OWN THE CHAPTER.",
+        "humor_tag": "cope_ceo",
+        "reason": "Direct Day 1 hook — pattern interrupt + ownership"
+      },
+      {
+        "top_text": "PORTFOLIO AT 3AM",
+        "bottom_text": "REKT TO CEO ARC LOADING…",
+        "humor_tag": "screenshot",
+        "reason": "Screenshot-of-life energy for Homer-in-bed"
+      },
+      {
+        "top_text": "BAGS DOWN. TEARS UP.",
+        "bottom_text": "STILL NOT A PERSONALITY.",
+        "humor_tag": "savage",
+        "reason": "Loss literacy without hard-sell"
+      }
+    ],
+    "run_id": null
+  },
+  "week": "week-01",
+  "day": 1,
+  "generated_at": "2026-09-06T09:30:18.588Z",
+  "caption_editorial_at": "2026-09-06T09:32:20.007Z",
+  "meme": {
+    "path": "packages/week-01/day-01/meme.png",
+    "captionsBurned": true,
+    "top_text": "STOP CALLING IT UNLUCKY",
+    "bottom_text": "YOU GOT REKT. OWN THE CHAPTER.",
+    "backfilled_at": "2026-09-06T18:59:37.265Z"
+  }
+}

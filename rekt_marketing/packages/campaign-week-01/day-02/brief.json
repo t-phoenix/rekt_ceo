@@ -1,0 +1,21 @@
+{
+  "day": 2,
+  "week": "campaign-week-01",
+  "theme": "Daily clock-in as degen hygiene",
+  "loop": "daily_checkin",
+  "creative_lane": "B",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "Unpopular but true: your “luck” is often just a streak you never measured.",
+  "body": "Unpopular but true: your “luck” is often just a streak you never measured.\n\nDegens who last treat the day like a shift —\nnot a lottery ticket you refresh until it hits.\n\nClock in. Keep the day honest.\nThe board's waiting.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Clock in. Keep the day honest.\n→ https://www.rektceo.club/launch",
+  "visual_concept": "Navy→gold edge poster. CLOCK IN. hero. Three ritual points. Monkas Pepe sticker with micro caption. REKT badge. Quiet /launch footer.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-07T09:19:00.000Z"
+}

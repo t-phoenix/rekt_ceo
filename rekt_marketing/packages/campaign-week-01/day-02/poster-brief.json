@@ -1,0 +1,41 @@
+{
+  "day": 2,
+  "week": "campaign-week-01",
+  "lane": "B",
+  "concept_id": "clock-in-hygiene-v1",
+  "cd_thesis": "Clock-in is degen hygiene — a shift, not a lottery refresh. Humor lives in the sweaty Monkas who almost hits refresh instead.",
+  "job": "Drive morning open of /launch → Daily Check-In without XP farming chrome.",
+  "canvas": { "width": 1080, "height": 1350 },
+  "chip": "SEASON 1",
+  "brand_mark": "REKT CEO",
+  "headline": "CLOCK IN.",
+  "support": "keep the day honest",
+  "key_points": [
+    "streak > lottery",
+    "shift ≠ refresh",
+    "leave a receipt"
+  ],
+  "sticker_caption": "one more refresh…",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-pepe-cut.png",
+    "badge": "assets/rekt-badge-220.png",
+    "sticker_source": "rekt_brandify/brand_assets/meme_templates/Sweat - Run away/Pepe.jpg",
+    "sticker_why": "Monkas = CT-native sweat energy. Maps to 'almost refreshing charts' vs clocking in."
+  },
+  "palette": {
+    "navy": "#0D0E1A",
+    "gold": "#F5C518",
+    "pink": "#E8307A",
+    "teal": "#4DBFBF",
+    "offwhite": "#F5F5F0"
+  },
+  "constraints": [
+    "No XP numbers",
+    "No /launch UI screenshot",
+    "Max 3 key points",
+    "Sticker ≤ ~20% frame",
+    "CTA URL quiet footer only"
+  ],
+  "output": "poster.png"
+}

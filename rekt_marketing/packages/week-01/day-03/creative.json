@@ -1,0 +1,128 @@
+{
+  "template": {
+    "id": "yes-win-love-sans-nom-3",
+    "name": "Sans Nom 3",
+    "category": "Yes - Win - Love",
+    "filename": "Sans nom 3.jpg",
+    "relativePath": "Yes - Win - Love/Sans nom 3.jpg"
+  },
+  "dryRun": false,
+  "brandify": {
+    "sessionId": "2794f727-8265-44dd-a860-93feed54a83b",
+    "generatedImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/generated/ceabb20d-4a6d-4195-af56-d5a012f37c1e.png",
+    "engineUsed": "flux-2-pro",
+    "originalImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/uploads/94404d7f-ba81-4aad-ac3b-0135ab2e19a3/cmo-tpl-f6ba4da8-1247-45b7-912a-392e8d0958bd.jpg",
+    "localBrandedPath": "packages/week-01/day-03/branded.png"
+  },
+  "caption": {
+    "run_id": "2203977d-7970-46fe-aaf7-bafd248f9a7c",
+    "option": {
+      "id": "cand_07",
+      "top_text": "Coping hard, triumphing harder.",
+      "bottom_text": "",
+      "humor_tag": "deadpan",
+      "humor_pattern_used": "deadpan",
+      "intensity": "medium",
+      "memetic_devices": [
+        "contrast",
+        "reversal"
+      ],
+      "ranking_score": 0.87,
+      "scores": {
+        "template_fit": 0.9,
+        "context_relevance": 0.9,
+        "surprise": 0.85,
+        "relatability": 0.8,
+        "brevity": 0.9,
+        "originality": 0.85
+      },
+      "why_funny": "Uses contrast between coping and triumphing; unexpected resilience is a nice twist.",
+      "rank": 1
+    },
+    "top_text": "IDENTITY > ANON COPE",
+    "bottom_text": "PFP BEFORE BIO",
+    "all_options": [
+      {
+        "id": "cand_07",
+        "top_text": "Coping hard, triumphing harder.",
+        "bottom_text": "",
+        "humor_tag": "deadpan",
+        "humor_pattern_used": "deadpan",
+        "intensity": "medium",
+        "memetic_devices": [
+          "contrast",
+          "reversal"
+        ],
+        "ranking_score": 0.87,
+        "scores": {
+          "template_fit": 0.9,
+          "context_relevance": 0.9,
+          "surprise": 0.85,
+          "relatability": 0.8,
+          "brevity": 0.9,
+          "originality": 0.85
+        },
+        "why_funny": "Uses contrast between coping and triumphing; unexpected resilience is a nice twist.",
+        "rank": 1
+      },
+      {
+        "id": "cand_02",
+        "top_text": "Anon cope? Still winning!",
+        "bottom_text": "",
+        "humor_tag": "savage_roast",
+        "humor_pattern_used": "savage_roast",
+        "intensity": "medium",
+        "memetic_devices": [
+          "direct",
+          "contrast"
+        ],
+        "ranking_score": 0.83,
+        "scores": {
+          "template_fit": 0.85,
+          "context_relevance": 0.9,
+          "surprise": 0.8,
+          "relatability": 0.8,
+          "brevity": 0.9,
+          "originality": 0.75
+        },
+        "why_funny": "Fast-paced, confident twist on facing challenges; captures the meme's savagery.",
+        "rank": 2
+      },
+      {
+        "id": "cand_01",
+        "top_text": "Rekt CEO handles cope.",
+        "bottom_text": "",
+        "humor_tag": "casual_roast",
+        "humor_pattern_used": "casual_roast",
+        "intensity": "medium",
+        "memetic_devices": [
+          "callback",
+          "juxtaposition"
+        ],
+        "ranking_score": 0.82,
+        "scores": {
+          "template_fit": 0.9,
+          "context_relevance": 0.85,
+          "surprise": 0.8,
+          "relatability": 0.75,
+          "brevity": 0.95,
+          "originality": 0.7
+        },
+        "why_funny": "Simple handling of pressure makes it relatable; fits the confident CEO image.",
+        "rank": 3
+      }
+    ],
+    "source": "editorial_day03_hook",
+    "note": "Replaced weak LLM caption with Day 3 identity hook"
+  },
+  "meme": {
+    "path": "packages/week-01/day-03/meme.png",
+    "captionsBurned": true,
+    "top_text": "IDENTITY > ANON COPE",
+    "bottom_text": "PFP BEFORE BIO",
+    "updated_at": "2026-09-06T19:11:27.854Z"
+  },
+  "week": "week-01",
+  "day": 3,
+  "generated_at": "2026-09-06T19:10:27.996Z"
+}

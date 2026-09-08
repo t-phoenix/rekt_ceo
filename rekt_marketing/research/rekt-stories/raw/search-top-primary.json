@@ -1,0 +1,2761 @@
+{
+  "tweets": [
+    {
+      "type": "tweet",
+      "id": "1930328355523682418",
+      "url": "https://x.com/ellaxhrist/status/1930328355523682418",
+      "twitterUrl": "https://twitter.com/ellaxhrist/status/1930328355523682418",
+      "text": "Tired of hearing I got REKT? 😩\nThat means someone just lost all their crypto to scams, hacks, or shady projects.\n\nBut with @Haven1official,  you’re in safer hands. \n\nHere’s why:\n✅ Your wallet has extra password protection (2FA)\n✅ Smart bots watch for suspicious activity 24/7\n✅ Builders are verified — no more anonymous scams\n✅ Dangerous transactions get stopped before they go through\n\nIn simple terms? Haven1 is like a safe zone in the wild world of crypto.\nSay no to REKT. Stay secure with Haven1. 🔒\n\nJoin here:\nhttps://t.co/w0H3S3Zpsz\n\n#Haven1 #REKTResistant",
+      "source": "Twitter for iPhone",
+      "retweetCount": 43,
+      "replyCount": 27,
+      "likeCount": 38,
+      "quoteCount": 0,
+      "viewCount": 9554,
+      "createdAt": "Wed Jun 04 18:18:38 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1930328355523682418",
+      "displayTextRange": [
+        0,
+        275
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "ellaxhrist",
+        "url": "https://x.com/ellaxhrist",
+        "twitterUrl": "https://twitter.com/ellaxhrist",
+        "id": "1708667341347692544",
+        "name": "ELLA XHRIST",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1862342493229981696/2LeHhars_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1708667341347692544/1732852025",
+        "description": "",
+        "location": "Web3.0",
+        "followers": 1453,
+        "following": 698,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Mon Oct 02 02:17:12 +0000 2023",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 11355,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 363,
+        "statusesCount": 8620,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1965662801239674888"
+        ],
+        "profile_bio": {
+          "description": "| Web3 Enthusiast | Project Ambassador | Content Creator |  Advisor | Team 𝐈𝐍𝐒𝐈𝐃𝐄 𝐖𝐄𝐁𝟑 🎙|Space Host",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.x.com/Cp9GRTvnFN",
+            "expanded_url": "https://x.com/ellaxhrist/status/1930328355523682418/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "1930328341946482688",
+            "indices": [
+              276,
+              299
+            ],
+            "media_key": "3_1930328341946482688",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARrJ52ZRlsAACgACGsnnaXraYHIAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABGsnnZlGWwAAKAAIayedpetpgcgAA",
+                "media_key": "3_1930328341946482688"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/GsnnZlGWwAA67zr.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 1075,
+                  "w": 1920,
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "h": 1080,
+                  "w": 1080,
+                  "x": 276,
+                  "y": 0
+                },
+                {
+                  "h": 1080,
+                  "w": 947,
+                  "x": 343,
+                  "y": 0
+                },
+                {
+                  "h": 1080,
+                  "w": 540,
+                  "x": 546,
+                  "y": 0
+                },
+                {
+                  "h": 1080,
+                  "w": 1920,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1080,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "w": 1920
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/Cp9GRTvnFN"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              540,
+              547
+            ],
+            "text": "Haven1"
+          },
+          {
+            "indices": [
+              548,
+              562
+            ],
+            "text": "REKTResistant"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "join.haven1.org/ellaxhrist_568…",
+            "expanded_url": "https://join.haven1.org/ellaxhrist_56818",
+            "indices": [
+              515,
+              538
+            ],
+            "url": "https://t.co/w0H3S3Zpsz"
+          }
+        ],
+        "user_mentions": [
+          {
+            "id_str": "1600449554780131330",
+            "indices": [
+              123,
+              138
+            ],
+            "name": "Haven1 🧑‍🚀",
+            "screen_name": "Haven1official"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2068344872088584648",
+      "url": "https://x.com/mel_sol1/status/2068344872088584648",
+      "twitterUrl": "https://twitter.com/mel_sol1/status/2068344872088584648",
+      "text": "Today I lost my lunch money.\n\nYes, I got rekt 😭.\n\nI made a SOL prediction on @GetRektApp and lost $5\n\nI was really sure that one was going to end in profit but it didn’t.\n\nDon’t get rekt like me guys. \n\nSign up now 👉 https://t.co/nS4NUeEfHg https://t.co/ZCfD26Mpap",
+      "source": "Twitter for iPhone",
+      "retweetCount": 2,
+      "replyCount": 29,
+      "likeCount": 45,
+      "quoteCount": 1,
+      "viewCount": 6018,
+      "createdAt": "Sat Jun 20 14:47:00 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2068344872088584648",
+      "displayTextRange": [
+        0,
+        240
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "mel_sol1",
+        "url": "https://x.com/mel_sol1",
+        "twitterUrl": "https://twitter.com/mel_sol1",
+        "id": "1714703752068800512",
+        "name": "0xJedi | Legion",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2078188172828160000/Rc7CqBNS_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1714703752068800512/1784313648",
+        "description": "",
+        "location": "SOLANA",
+        "followers": 2385,
+        "following": 825,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Wed Oct 18 18:04:06 +0000 2023",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 54054,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1780,
+        "statusesCount": 26568,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2096132447637238186"
+        ],
+        "profile_bio": {
+          "description": "Building @use_legion | 35X Bounty winner on @SuperteamEarn | Member @SuperteamNG",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    9,
+                    20
+                  ],
+                  "name": "",
+                  "screen_name": "use_legion"
+                },
+                {
+                  "id_str": "",
+                  "indices": [
+                    44,
+                    58
+                  ],
+                  "name": "",
+                  "screen_name": "SuperteamEarn"
+                },
+                {
+                  "id_str": "",
+                  "indices": [
+                    68,
+                    80
+                  ],
+                  "name": "",
+                  "screen_name": "SuperteamNG"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "legiontx.com",
+                  "expanded_url": "https://legiontx.com",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/8OyXXj4Z2W"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/ZCfD26Mpap",
+            "expanded_url": "https://x.com/mel_sol1/status/2068344872088584648/video/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "all": {
+                "tags": [
+                  {
+                    "name": "Rekt 🔥",
+                    "screen_name": "GetRektApp",
+                    "type": "user",
+                    "user_id": "1923793172389359616"
+                  }
+                ]
+              }
+            },
+            "id_str": "2068344567909273600",
+            "indices": [
+              241,
+              264
+            ],
+            "media_key": "13_2068344567909273600",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARy0PG0LV1AAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABHLQ8bQtXUAAAAA==",
+                "media_key": "13_2068344567909273600"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2068344567909273600/img/FPvTIseiGhC6waI0.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "w": 1920
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/ZCfD26Mpap",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 117433,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2068344567909273600/pl/2arDRcOcRWFjtnYT.m3u8?tag=28"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2068344567909273600/vid/avc1/480x270/MlpZsT5PWlmDBuJ-.mp4?tag=28"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2068344567909273600/vid/avc1/640x360/W7GdzPdzFIiTRCQR.mp4?tag=28"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2068344567909273600/vid/avc1/1280x720/uQi_zHovZthJ8TXw.mp4?tag=28"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2068344567909273600/vid/avc1/1920x1080/x-B04YItCeggH8t-.mp4?tag=28"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "urls": [
+          {
+            "display_url": "app.rekt.money/ref/crypto_jedi",
+            "expanded_url": "https://app.rekt.money/ref/crypto_jedi",
+            "indices": [
+              217,
+              240
+            ],
+            "url": "https://t.co/nS4NUeEfHg"
+          }
+        ],
+        "user_mentions": [
+          {
+            "id_str": "1923793172389359616",
+            "indices": [
+              77,
+              88
+            ],
+            "name": "Rekt 🔥",
+            "screen_name": "GetRektApp"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1869301453631959438",
+      "url": "https://x.com/RiRi_LotusQueen/status/1869301453631959438",
+      "twitterUrl": "https://twitter.com/RiRi_LotusQueen/status/1869301453631959438",
+      "text": "GM & Happy HODLDAY!!!\n\nOn this day, the term HODL was first coined in a drunken rant in 2013 by a Redditor. \n\nI entered crypto on this day in 2017.\n\nAnd in 2024 my portfolio is green cuz i got $REKT yesterday\n\nHodling to 4.2 billion market cap\n\nAre you in? or are you a Burllrun Virgin? \n\nHistory is being made. RWD",
+      "source": "Twitter for iPhone",
+      "retweetCount": 8,
+      "replyCount": 18,
+      "likeCount": 34,
+      "quoteCount": 0,
+      "viewCount": 622,
+      "createdAt": "Wed Dec 18 08:39:31 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1869301453631959438",
+      "displayTextRange": [
+        0,
+        282
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "RiRi_LotusQueen",
+        "url": "https://x.com/RiRi_LotusQueen",
+        "twitterUrl": "https://twitter.com/RiRi_LotusQueen",
+        "id": "1556211704400293888",
+        "name": "🪷RiRi_LotusQueen🪷",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2010636794736623617/jUhUk_po_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1556211704400293888/1751618809",
+        "description": "",
+        "location": "Inclusiverse",
+        "followers": 8084,
+        "following": 3843,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": false,
+        "createdAt": "Sun Aug 07 09:35:07 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 207533,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 5767,
+        "statusesCount": 108540,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1982680659702452320"
+        ],
+        "profile_bio": {
+          "description": "I live the DREAM 🌟PFP by  @ohHungryArtist",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    26,
+                    41
+                  ],
+                  "name": "",
+                  "screen_name": "ohHungryArtist"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "zippy-oboe-b90.notion.site/RiRi_LotusQuee…",
+                  "expanded_url": "https://zippy-oboe-b90.notion.site/RiRi_LotusQueen-Artwork-for-Sale-28c2b89fd5b78067aa49c956885a68f2",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/ZEyd0QYskc"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/3pQcwV0wQm",
+            "expanded_url": "https://x.com/RiRi_LotusQueen/status/1869301453631959438/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "all": {
+                "tags": [
+                  {
+                    "name": "Rekt Coin",
+                    "screen_name": "RektCoin",
+                    "type": "user",
+                    "user_id": "1813899682323509248"
+                  }
+                ]
+              },
+              "large": {
+                "faces": [
+                  {
+                    "h": 37,
+                    "w": 37,
+                    "x": 252,
+                    "y": 179
+                  },
+                  {
+                    "h": 41,
+                    "w": 41,
+                    "x": 15,
+                    "y": 378
+                  },
+                  {
+                    "h": 72,
+                    "w": 72,
+                    "x": 536,
+                    "y": 243
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 37,
+                    "w": 37,
+                    "x": 252,
+                    "y": 179
+                  },
+                  {
+                    "h": 41,
+                    "w": 41,
+                    "x": 15,
+                    "y": 378
+                  },
+                  {
+                    "h": 72,
+                    "w": 72,
+                    "x": 536,
+                    "y": 243
+                  }
+                ]
+              }
+            },
+            "id_str": "1869300749139853312",
+            "indices": [
+              283,
+              306
+            ],
+            "media_key": "3_1869300749139853312",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARnxFyCa2kAACgACGfEXxKHasY4AAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABGfEXIJraQAAKAAIZ8RfEodqxjgAA",
+                "media_key": "3_1869300749139853312"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/GfEXIJraQAAPX-o.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 531,
+                  "w": 948,
+                  "x": 2,
+                  "y": 0
+                },
+                {
+                  "h": 531,
+                  "w": 531,
+                  "x": 419,
+                  "y": 0
+                },
+                {
+                  "h": 531,
+                  "w": 466,
+                  "x": 484,
+                  "y": 0
+                },
+                {
+                  "h": 531,
+                  "w": 266,
+                  "x": 602,
+                  "y": 0
+                },
+                {
+                  "h": 531,
+                  "w": 950,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 531,
+              "width": 950
+            },
+            "sizes": {
+              "large": {
+                "h": 531,
+                "w": 950
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/3pQcwV0wQm"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [
+          {
+            "indices": [
+              193,
+              198
+            ],
+            "text": "REKT"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1262318982704566273",
+      "url": "https://x.com/EmperorBTC/status/1262318982704566273",
+      "twitterUrl": "https://twitter.com/EmperorBTC/status/1262318982704566273",
+      "text": "@papertradr All the best young lad. Good Job.\n\nLet me warn you of the incoming 'Sir I got rekt, 90% portfolio lost'",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 2,
+      "likeCount": 6,
+      "quoteCount": 0,
+      "viewCount": 0,
+      "createdAt": "Mon May 18 09:47:52 +0000 2020",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1262318608224530435",
+      "displayTextRange": [
+        12,
+        115
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "EmperorBTC",
+        "url": "https://x.com/EmperorBTC",
+        "twitterUrl": "https://twitter.com/EmperorBTC",
+        "id": "183951857",
+        "name": "Emperor👑",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1255553321768636416/rVficlRs_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/183951857/1628519454",
+        "description": "",
+        "location": "",
+        "followers": 437684,
+        "following": 766,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Sat Aug 28 08:49:50 +0000 2010",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 14120,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 2301,
+        "statusesCount": 8991,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1808133253737451566"
+        ],
+        "profile_bio": {
+          "description": "YouTube - https://t.co/qhTcw1MRlx",
+          "entities": {
+            "description": {
+              "urls": [
+                {
+                  "display_url": "youtu.be/1EdQGLR6SA0?si…",
+                  "expanded_url": "https://youtu.be/1EdQGLR6SA0?si=M9-zGwvYc9puUGfW",
+                  "indices": [
+                    10,
+                    33
+                  ],
+                  "url": "https://t.co/qhTcw1MRlx"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "1883631093670109186",
+            "indices": [
+              0,
+              11
+            ],
+            "name": "PaperTradr",
+            "screen_name": "papertradr"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2032389593027272910",
+      "url": "https://x.com/tallxyyy/status/2032389593027272910",
+      "twitterUrl": "https://twitter.com/tallxyyy/status/2032389593027272910",
+      "text": "I got rekt on both random CAs and CAs of coins that my own homies deployed in group chats. \n\nlost money with and without the alpha. \n\ni guess im supposed to sell on them? idk. \n\nholy cow the trenches are savage. \n\nyou eventually lose your dignity and sanity by trenching. \n\nif I had been trenching 24/7 for the last week NATURALY my instinct would have been to dump on them like they dumped on me last night. \n\nit’s a dump or be dumped on world. \n\nenjoy your gay and retarded trenches LMAO. \n\nwere building instead.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 4,
+      "replyCount": 40,
+      "likeCount": 64,
+      "quoteCount": 0,
+      "viewCount": 1483,
+      "createdAt": "Fri Mar 13 09:33:33 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2032389593027272910",
+      "displayTextRange": [
+        0,
+        278
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "tallxyyy",
+        "url": "https://x.com/tallxyyy",
+        "twitterUrl": "https://twitter.com/tallxyyy",
+        "id": "1065277854924066817",
+        "name": "Tally ꨄ︎",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1995177674872954881/iDrWudsP_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1065277854924066817/1764695037",
+        "description": "",
+        "location": "",
+        "followers": 9066,
+        "following": 666,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Wed Nov 21 16:16:47 +0000 2018",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 16967,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1492,
+        "statusesCount": 14889,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2037932895210213472"
+        ],
+        "profile_bio": {
+          "description": "gym and crypto ⤷ 🇵🇸 ⋆",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "t.me/TallyBunkerr",
+                  "expanded_url": "https://t.me/TallyBunkerr",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/0Qj8m0IrCV"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1827739903767298263",
+      "url": "https://x.com/touchey_phoenix/status/1827739903767298263",
+      "twitterUrl": "https://twitter.com/touchey_phoenix/status/1827739903767298263",
+      "text": "Recently, I got rekt.😢\n\nERC20 assets stolen, precious NFTs got sold at cheap prices.\nTo my analysis lost around $500 alone in this wallet on polygon.\n\nTo whoever tells you they can recover your funds in web3, beware!\n\nhttps://t.co/OCku32jvNj https://t.co/gE339MIcYb",
+      "source": "Twitter for iPhone",
+      "retweetCount": 1,
+      "replyCount": 74,
+      "likeCount": 4,
+      "quoteCount": 6,
+      "viewCount": 567,
+      "createdAt": "Sun Aug 25 16:08:45 +0000 2024",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1827739903767298263",
+      "displayTextRange": [
+        0,
+        241
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "touchey_phoenix",
+        "url": "https://x.com/touchey_phoenix",
+        "twitterUrl": "https://twitter.com/touchey_phoenix",
+        "id": "2253716034",
+        "name": "abhinil",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1885729542884806656/jxUgSwk2_normal.png",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/2253716034/1732572731",
+        "description": "",
+        "location": "Bangaluru",
+        "followers": 493,
+        "following": 665,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Thu Dec 19 15:57:17 +0000 2013",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 6636,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 352,
+        "statusesCount": 2085,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1881857187158626431"
+        ],
+        "profile_bio": {
+          "description": "🚵‍♂️Explorer of Worlds | Free Spirit 🎨Passionate about Art, Music, Culture and Sports 🧑‍💻Blockchain Developer | Entrepreneur | Innovating from Laptop.",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "abhinil.in",
+                  "expanded_url": "http://www.abhinil.in",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/znOSsTquES"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/gE339MIcYb",
+            "expanded_url": "https://x.com/touchey_phoenix/status/1827739903767298263/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "1827739106044166144",
+            "indices": [
+              242,
+              265
+            ],
+            "media_key": "3_1827739106044166144",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARldbwh92kAACgACGV1vwjnbQNcAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABGV1vCH3aQAAKAAIZXW/COdtA1wAA",
+                "media_key": "3_1827739106044166144"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/GV1vCH3aQAAWcWS.png",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 200,
+                  "w": 358,
+                  "x": 0,
+                  "y": 55
+                },
+                {
+                  "h": 358,
+                  "w": 358,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 408,
+                  "w": 358,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 567,
+                  "w": 284,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 567,
+                  "w": 358,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 567,
+              "width": 358
+            },
+            "sizes": {
+              "large": {
+                "h": 567,
+                "w": 358
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/gE339MIcYb"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "urls": [
+          {
+            "display_url": "debank.com/profile/0x081c…",
+            "expanded_url": "https://debank.com/profile/0x081c72c22ca0b69b0a047877318637e8254febfc/history?mode=analysis",
+            "indices": [
+              218,
+              241
+            ],
+            "url": "https://t.co/OCku32jvNj"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1975202453705417214",
+      "url": "https://x.com/rcethomas37/status/1975202453705417214",
+      "twitterUrl": "https://twitter.com/rcethomas37/status/1975202453705417214",
+      "text": "Like many others I got Rekt in my first crypto cycle.\n\nNow in my 2nd crypto cycle I got $REKT and will ride it to World Domination.\n\nI would trade worthlees meme coins in the past only to watch my bags go to Zero.\n\nNow I am much smarter and chose to go with the number 1 Brand coin in Crypto.\n\n$REKT is going to billions\n\nDon't be like first cycle me, Be like a winner and grab a big bag of $REKT.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 18,
+      "replyCount": 23,
+      "likeCount": 103,
+      "quoteCount": 1,
+      "viewCount": 4253,
+      "createdAt": "Mon Oct 06 14:12:17 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1975202453705417214",
+      "displayTextRange": [
+        0,
+        276
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "rcethomas37",
+        "url": "https://x.com/rcethomas37",
+        "twitterUrl": "https://twitter.com/rcethomas37",
+        "id": "54353968",
+        "name": "rcethomas",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2085903671146033152/c5OekNlq_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/54353968/1676603562",
+        "description": "",
+        "location": "Pennsylvania, USA",
+        "followers": 2677,
+        "following": 1269,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Jul 06 22:22:19 +0000 2009",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 58213,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 4628,
+        "statusesCount": 37340,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2089065297814728831"
+        ],
+        "profile_bio": {
+          "description": "Expert at buying and selling at the absolute worse time to make money!! Key Holder @Loti_nft and everything $Pengu, $REKT and $UFD",
+          "entities": {
+            "description": {
+              "symbols": [
+                {
+                  "indices": [
+                    108,
+                    114
+                  ],
+                  "text": "Pengu"
+                },
+                {
+                  "indices": [
+                    116,
+                    121
+                  ],
+                  "text": "REKT"
+                },
+                {
+                  "indices": [
+                    126,
+                    130
+                  ],
+                  "text": "UFD"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    83,
+                    92
+                  ],
+                  "name": "",
+                  "screen_name": "Loti_nft"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.x.com/aVMaGJSAG1",
+            "expanded_url": "https://x.com/rcethomas37/status/1975202453705417214/photo/1",
+            "ext_alt_text": "Drunk Skull GIF",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "id_str": "1975202446918971392",
+            "indices": [
+              277,
+              300
+            ],
+            "media_key": "16_1975202446918971392",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAgoAARtpVCkQFnAACgACG2lUKqSXYf4AAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAACCgABG2lUKRAWcAAKAAIbaVQqpJdh/gAA",
+                "media_key": "16_1975202446918971392"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/G2lUKRAWcAARZV0.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 480,
+              "width": 480
+            },
+            "sizes": {
+              "large": {
+                "h": 480,
+                "w": 480
+              }
+            },
+            "type": "animated_gif",
+            "url": "https://t.co/aVMaGJSAG1",
+            "video_info": {
+              "aspect_ratio": [
+                1,
+                1
+              ],
+              "variants": [
+                {
+                  "bitrate": 0,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/tweet_video/G2lUKRAWcAARZV0.mp4"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [
+          {
+            "indices": [
+              88,
+              93
+            ],
+            "text": "REKT"
+          },
+          {
+            "indices": [
+              294,
+              299
+            ],
+            "text": "REKT"
+          },
+          {
+            "indices": [
+              391,
+              396
+            ],
+            "text": "REKT"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1995717665739157684",
+      "url": "https://x.com/rexliu/status/1995717665739157684",
+      "twitterUrl": "https://twitter.com/rexliu/status/1995717665739157684",
+      "text": "How I Got REKT in Crypto🧵\n\nI've lost over $150,000 in crypto since 2017.\n\nNot from hacks or scams.\n\nFrom being \"smart.\"\n\nHere's every stupid decision I made so you don't have to:\n\nThread of pain 👇",
+      "source": "Twitter for iPhone",
+      "retweetCount": 29,
+      "replyCount": 27,
+      "likeCount": 128,
+      "quoteCount": 2,
+      "viewCount": 10427,
+      "createdAt": "Tue Dec 02 04:52:24 +0000 2025",
+      "lang": "en",
+      "bookmarkCount": 18,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1995717665739157684",
+      "displayTextRange": [
+        0,
+        196
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "rexliu",
+        "url": "https://x.com/rexliu",
+        "twitterUrl": "https://twitter.com/rexliu",
+        "id": "806674518504636416",
+        "name": "Rex Liu",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1973190500388839428/z_Cr65_Z_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/806674518504636416/1773723581",
+        "description": "",
+        "location": "",
+        "followers": 6350,
+        "following": 3990,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Thu Dec 08 01:39:27 +0000 2016",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 41692,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 6705,
+        "statusesCount": 27686,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {
+          "label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/2040094963178901504/8hlcOMHQ_bigger.jpg"
+            },
+            "description": "Snek",
+            "url": {
+              "url": "https://twitter.com/snek",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "💎 '17 Crypto Survivor | EN/CN Bridge\n🧵 Daily: Learn, Write, Build in Public\n🐍 Real-time @snek Community Watch\n🤝 DMs Open: Collabs, Tips & Alpha",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    88,
+                    93
+                  ],
+                  "name": "",
+                  "screen_name": "snek"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "rexliu.io",
+                  "expanded_url": "http://rexliu.io",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/69UaDRe6wz"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.x.com/ZQ2CmoazOx",
+            "expanded_url": "https://x.com/rexliu/status/1995717665739157684/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "1995716583080296451",
+            "indices": [
+              197,
+              220
+            ],
+            "media_key": "3_1995716583080296451",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARuyNaiW24ADCgACG7I2pKpasLQAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABG7I1qJbbgAMKAAIbsjakqlqwtAAA",
+                "media_key": "3_1995716583080296451"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/G7I1qJbbgAMcItE.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 1453,
+                  "w": 2594,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1456,
+                  "w": 1456,
+                  "x": 569,
+                  "y": 0
+                },
+                {
+                  "h": 1456,
+                  "w": 1277,
+                  "x": 659,
+                  "y": 0
+                },
+                {
+                  "h": 1456,
+                  "w": 728,
+                  "x": 933,
+                  "y": 0
+                },
+                {
+                  "h": 1456,
+                  "w": 2594,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1456,
+              "width": 2594
+            },
+            "sizes": {
+              "large": {
+                "h": 1150,
+                "w": 2048
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/ZQ2CmoazOx"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1695479765933633986",
+      "url": "https://x.com/metalioness/status/1695479765933633986",
+      "twitterUrl": "https://twitter.com/metalioness/status/1695479765933633986",
+      "text": "@lilclearpill I did the same thing yesterday but i typed the wrong number on unibot and sold the wrong token. Now it’s going only up … Fck me… that was about 10x ago.\nThen I got rekt on another and lost of all that. \n\n I hate crypto now too",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 6,
+      "likeCount": 3,
+      "quoteCount": 2,
+      "viewCount": 323,
+      "createdAt": "Sat Aug 26 16:54:11 +0000 2023",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1695214702547050748",
+      "displayTextRange": [
+        14,
+        240
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "metalioness",
+        "url": "https://x.com/metalioness",
+        "twitterUrl": "https://twitter.com/metalioness",
+        "id": "1471432459631968260",
+        "name": "Adonis",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1691456708026286080/qv3Xy4_C_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1471432459631968260/1656788204",
+        "description": "",
+        "location": "",
+        "followers": 18,
+        "following": 239,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": false,
+        "createdAt": "Thu Dec 16 10:50:21 +0000 2021",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 5610,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 84,
+        "statusesCount": 6401,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "1982184798853701632",
+            "indices": [
+              0,
+              13
+            ],
+            "name": "lilclearpill",
+            "screen_name": "lilclearpill"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2054634140712997335",
+      "url": "https://x.com/kirby999x/status/2054634140712997335",
+      "twitterUrl": "https://twitter.com/kirby999x/status/2054634140712997335",
+      "text": "Guys as u seen i got rekt yesterday , lost 2500e.\nIm going big bet on Manchester City now to recover loss.\nIf u dont understand this means Manchester City will score 2 goals atleast.\nGL ME. https://t.co/c13RbNZJ93",
+      "source": "Twitter for iPhone",
+      "retweetCount": 2,
+      "replyCount": 28,
+      "likeCount": 39,
+      "quoteCount": 0,
+      "viewCount": 597,
+      "createdAt": "Wed May 13 18:45:27 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2054634140712997335",
+      "displayTextRange": [
+        0,
+        189
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "kirby999x",
+        "url": "https://x.com/kirby999x",
+        "twitterUrl": "https://twitter.com/kirby999x",
+        "id": "2051800965821403136",
+        "name": "Kirby",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2051801017138688004/HItdjDL6_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/2051800965821403136/1778146329",
+        "description": "",
+        "location": "",
+        "followers": 1819,
+        "following": 472,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Tue May 05 23:07:30 +0000 2026",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 3716,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 180,
+        "statusesCount": 873,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2053078361858007537"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/c13RbNZJ93",
+            "expanded_url": "https://x.com/kirby999x/status/2054634140712997335/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "2054633964619300864",
+            "indices": [
+              190,
+              213
+            ],
+            "media_key": "3_2054633964619300864",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARyDhrR0lgAACgACHIOG3XSWkdcAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHIOGtHSWAAAKAAIcg4bddJaR1wAA",
+                "media_key": "3_2054633964619300864"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HIOGtHSWAAA5hoN.png",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 164,
+                  "w": 293,
+                  "x": 479,
+                  "y": 0
+                },
+                {
+                  "h": 164,
+                  "w": 164,
+                  "x": 543,
+                  "y": 0
+                },
+                {
+                  "h": 164,
+                  "w": 144,
+                  "x": 553,
+                  "y": 0
+                },
+                {
+                  "h": 164,
+                  "w": 82,
+                  "x": 584,
+                  "y": 0
+                },
+                {
+                  "h": 164,
+                  "w": 808,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 164,
+              "width": 808
+            },
+            "sizes": {
+              "large": {
+                "h": 164,
+                "w": 808
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/c13RbNZJ93"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2027604203582202113",
+      "url": "https://x.com/Crypto_Zh0u/status/2027604203582202113",
+      "twitterUrl": "https://twitter.com/Crypto_Zh0u/status/2027604203582202113",
+      "text": "Not a fan of them adding a gambling element to @xeetdotai\n\nI lost everything\n\nHad the impression of myself doing well at the start, then I start to go down the rabbit hole again\n\nThis is the exact same feeling I had when I did leverage & I got rekt\n\nOh well, all the best to you guys. \n\nI'm staying away for now, I got nothing left anyways",
+      "source": "Twitter for iPhone",
+      "retweetCount": 1,
+      "replyCount": 96,
+      "likeCount": 131,
+      "quoteCount": 10,
+      "viewCount": 17114,
+      "createdAt": "Sat Feb 28 04:38:07 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2027604203582202113",
+      "displayTextRange": [
+        0,
+        282
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "Crypto_Zh0u",
+        "url": "https://x.com/Crypto_Zh0u",
+        "twitterUrl": "https://twitter.com/Crypto_Zh0u",
+        "id": "1739107604931166208",
+        "name": "Zh0u",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2047711081066565632/g-F1nYMG_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1739107604931166208/1777052149",
+        "description": "",
+        "location": "Malaysia",
+        "followers": 9348,
+        "following": 3204,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Mon Dec 25 02:15:48 +0000 2023",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 289254,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 8298,
+        "statusesCount": 176843,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {
+          "label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/2008462108682227712/6fK5CCPz_bigger.jpg"
+            },
+            "description": "Lunar Strategy",
+            "url": {
+              "url": "https://twitter.com/LunarStrategy",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2096584086492209492"
+        ],
+        "profile_bio": {
+          "description": "• Exploring DeFi Alphas\n• Daily Tips & Airdrop Guides\n• PFP @deadpixels_club\n• BD @LunarStrategy",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    60,
+                    76
+                  ],
+                  "name": "",
+                  "screen_name": "deadpixels_club"
+                },
+                {
+                  "id_str": "",
+                  "indices": [
+                    82,
+                    96
+                  ],
+                  "name": "",
+                  "screen_name": "LunarStrategy"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.x.com/95JCCrIJ9e",
+            "expanded_url": "https://x.com/Crypto_Zh0u/status/2027604203582202113/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "2027604200809750528",
+            "indices": [
+              283,
+              306
+            ],
+            "media_key": "3_2027604200809750528",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARwjf0cmWuAACgACHCN/R8ubIQEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHCN/RyZa4AAKAAIcI39Hy5shAQAA",
+                "media_key": "3_2027604200809750528"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HCN_RyZa4AAHcbK.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 1004,
+                  "w": 1792,
+                  "x": 0,
+                  "y": 675
+                },
+                {
+                  "h": 1792,
+                  "w": 1792,
+                  "x": 0,
+                  "y": 256
+                },
+                {
+                  "h": 2043,
+                  "w": 1792,
+                  "x": 0,
+                  "y": 5
+                },
+                {
+                  "h": 2048,
+                  "w": 1024,
+                  "x": 768,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1792,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 2048,
+              "width": 1792
+            },
+            "sizes": {
+              "large": {
+                "h": 2048,
+                "w": 1792
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/95JCCrIJ9e"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": [
+          {
+            "id_str": "1878166794130923520",
+            "indices": [
+              47,
+              57
+            ],
+            "name": "xeet",
+            "screen_name": "xeetdotai"
+          }
+        ]
+      },
+      "quoted_tweet": {
+        "type": "tweet",
+        "id": "2027600675748905007",
+        "url": "https://x.com/Crypto_Zh0u/status/2027600675748905007",
+        "twitterUrl": "https://twitter.com/Crypto_Zh0u/status/2027600675748905007",
+        "text": "Pons rugged me 😭\n\nGame over for me. Nice knowing you guys. https://t.co/3ye9zKY7U6",
+        "source": "Twitter for iPhone",
+        "retweetCount": 0,
+        "replyCount": 47,
+        "likeCount": 76,
+        "quoteCount": 2,
+        "viewCount": 10107,
+        "createdAt": "Sat Feb 28 04:24:06 +0000 2026",
+        "lang": "en",
+        "bookmarkCount": 0,
+        "isReply": false,
+        "inReplyToId": null,
+        "conversationId": "2027600675748905007",
+        "displayTextRange": [
+          0,
+          58
+        ],
+        "inReplyToUserId": null,
+        "inReplyToUsername": null,
+        "author": {
+          "type": "user",
+          "userName": "Crypto_Zh0u",
+          "url": "https://x.com/Crypto_Zh0u",
+          "twitterUrl": "https://twitter.com/Crypto_Zh0u",
+          "id": "1739107604931166208",
+          "name": "Zh0u",
+          "isVerified": false,
+          "isBlueVerified": true,
+          "verifiedType": null,
+          "profilePicture": "https://pbs.twimg.com/profile_images/2047711081066565632/g-F1nYMG_normal.jpg",
+          "coverPicture": "https://pbs.twimg.com/profile_banners/1739107604931166208/1777052149",
+          "description": "",
+          "location": "Malaysia",
+          "followers": 9348,
+          "following": 3204,
+          "status": "",
+          "canDm": true,
+          "canMediaTag": false,
+          "createdAt": "Mon Dec 25 02:15:48 +0000 2023",
+          "entities": {
+            "description": {
+              "urls": []
+            },
+            "url": {}
+          },
+          "fastFollowersCount": 0,
+          "favouritesCount": 289254,
+          "hasCustomTimelines": true,
+          "isTranslator": false,
+          "mediaCount": 8298,
+          "statusesCount": 176843,
+          "withheldInCountries": [],
+          "affiliatesHighlightedLabel": {
+            "label": {
+              "badge": {
+                "url": "https://pbs.twimg.com/profile_images/2008462108682227712/6fK5CCPz_bigger.jpg"
+              },
+              "description": "Lunar Strategy",
+              "url": {
+                "url": "https://twitter.com/LunarStrategy",
+                "url_type": "DeepLink"
+              },
+              "user_label_display_type": "Badge",
+              "user_label_type": "BusinessLabel"
+            }
+          },
+          "possiblySensitive": false,
+          "pinnedTweetIds": [
+            "2096584086492209492"
+          ],
+          "profile_bio": {
+            "description": "• Exploring DeFi Alphas\n• Daily Tips & Airdrop Guides\n• PFP @deadpixels_club\n• BD @LunarStrategy",
+            "entities": {
+              "description": {
+                "user_mentions": [
+                  {
+                    "id_str": "",
+                    "indices": [
+                      60,
+                      76
+                    ],
+                    "name": "",
+                    "screen_name": "deadpixels_club"
+                  },
+                  {
+                    "id_str": "",
+                    "indices": [
+                      82,
+                      96
+                    ],
+                    "name": "",
+                    "screen_name": "LunarStrategy"
+                  }
+                ]
+              }
+            }
+          },
+          "isAutomated": false,
+          "automatedBy": null
+        },
+        "extendedEntities": {
+          "media": [
+            {
+              "display_url": "pic.x.com/3ye9zKY7U6",
+              "expanded_url": "https://x.com/Crypto_Zh0u/status/2027600675748905007/photo/1",
+              "ext_master_playlist_only": [],
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "ext_playlists": [],
+              "features": {
+                "large": {
+                  "faces": []
+                },
+                "orig": {
+                  "faces": []
+                }
+              },
+              "id_str": "2027600672326352896",
+              "indices": [
+                59,
+                82
+              ],
+              "media_key": "3_2027600672326352896",
+              "media_results": {
+                "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARwjfBGcWwAACgACHCN8EmhbAC8AAA==",
+                "result": {
+                  "__typename": "ApiMedia",
+                  "id": "QXBpTWVkaWE6DAABCgABHCN8EZxbAAAKAAIcI3wSaFsALwAA",
+                  "media_key": "3_2027600672326352896"
+                }
+              },
+              "media_url_https": "https://pbs.twimg.com/media/HCN8EZxbAAAHst2.jpg",
+              "original_info": {
+                "focus_rects": [
+                  {
+                    "h": 1004,
+                    "w": 1792,
+                    "x": 0,
+                    "y": 982
+                  },
+                  {
+                    "h": 1792,
+                    "w": 1792,
+                    "x": 0,
+                    "y": 256
+                  },
+                  {
+                    "h": 2043,
+                    "w": 1792,
+                    "x": 0,
+                    "y": 5
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1024,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1792,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 2048,
+                "width": 1792
+              },
+              "sizes": {
+                "large": {
+                  "h": 2048,
+                  "w": 1792
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/3ye9zKY7U6"
+            }
+          ]
+        },
+        "card": null,
+        "place": {},
+        "entities": {},
+        "quoted_tweet": {
+          "type": "tweet",
+          "id": "2027593714684796950",
+          "url": "",
+          "twitterUrl": "",
+          "text": "",
+          "source": "Twitter for iPhone",
+          "retweetCount": 0,
+          "replyCount": 0,
+          "likeCount": 0,
+          "quoteCount": 0,
+          "viewCount": 0,
+          "createdAt": "",
+          "lang": "",
+          "bookmarkCount": 0,
+          "isReply": false,
+          "inReplyToId": null,
+          "conversationId": "",
+          "displayTextRange": [],
+          "inReplyToUserId": null,
+          "inReplyToUsername": null,
+          "author": {},
+          "extendedEntities": {},
+          "card": null,
+          "place": {},
+          "entities": {},
+          "quoted_tweet": null,
+          "retweeted_tweet": null,
+          "isLimitedReply": false,
+          "communityInfo": null,
+          "article": null
+        },
+        "retweeted_tweet": null,
+        "isLimitedReply": false,
+        "communityInfo": null,
+        "article": null
+      },
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2074882333904138630",
+      "url": "https://x.com/_StudioSam/status/2074882333904138630",
+      "twitterUrl": "https://twitter.com/_StudioSam/status/2074882333904138630",
+      "text": "🗣️: How's your day going Sam ?\n\nSam: Well, I woke up sick this morning, after shouting MESSI throughout last night.\n\nI didn't have the energy to really edit anything so i did something else instead \n\nI open up @GetRektApp, Placed a long on sol immediately and got nuked,I lost 0.4% of my money 😮‍💨\n\nBut all hope wasn't lost, cause i went in again, this time with a short and i hit  +1.4%, Just after i thought i got rekt 😂😂\n\nI'm still recovering though, i hope I'm back to full strength this night, cause those Bounty videos aren't going to edit themselves.\n\nHere's my referral link if you feel like experiencing rekt too 😂:\n\nhttps://t.co/Bislqy65Mv",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 68,
+      "likeCount": 64,
+      "quoteCount": 0,
+      "viewCount": 381,
+      "createdAt": "Wed Jul 08 15:44:32 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2074882333904138630",
+      "displayTextRange": [
+        0,
+        276
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "_StudioSam",
+        "url": "https://x.com/_StudioSam",
+        "twitterUrl": "https://twitter.com/_StudioSam",
+        "id": "1994341196483964928",
+        "name": "Studio Sam",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1994352860864106496/iwO4h43Y_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1994341196483964928/1764325749",
+        "description": "",
+        "location": "",
+        "followers": 366,
+        "following": 318,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Fri Nov 28 09:43:18 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 5909,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 288,
+        "statusesCount": 2192,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "Video editor | Content Creator \nDon't get addicted to my videos",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "StudioSam.netlify.app",
+                  "expanded_url": "http://StudioSam.netlify.app",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/qEWUiWRvxM"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.x.com/nXz1LDt5Hb",
+            "expanded_url": "https://x.com/_StudioSam/status/2074882333904138630/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "all": {
+                "tags": [
+                  {
+                    "name": "Rekt 🔥",
+                    "screen_name": "GetRektApp",
+                    "type": "user",
+                    "user_id": "1923793172389359616"
+                  },
+                  {
+                    "name": "Liam 🔥",
+                    "screen_name": "liamdig",
+                    "type": "user",
+                    "user_id": "1141815561526976512"
+                  }
+                ]
+              },
+              "large": {
+                "faces": [
+                  {
+                    "h": 149,
+                    "w": 149,
+                    "x": 33,
+                    "y": 294
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 149,
+                    "w": 149,
+                    "x": 33,
+                    "y": 294
+                  }
+                ]
+              }
+            },
+            "id_str": "2074882158745829376",
+            "indices": [
+              277,
+              300
+            ],
+            "media_key": "3_2074882158745829376",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARzLdlSG10AACgACHMt2fU8W8YYAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHMt2VIbXQAAKAAIcy3Z9TxbxhgAA",
+                "media_key": "3_2074882158745829376"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HMt2VIbXQAAAfPd.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 768,
+                  "w": 1371,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 768,
+                  "w": 768,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 768,
+                  "w": 674,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 768,
+                  "w": 384,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 768,
+                  "w": 1376,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 768,
+              "width": 1376
+            },
+            "sizes": {
+              "large": {
+                "h": 768,
+                "w": 1376
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/nXz1LDt5Hb"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [
+          {
+            "display_url": "app.rekt.money/ref/StudioSam",
+            "expanded_url": "https://app.rekt.money/ref/StudioSam",
+            "indices": [
+              626,
+              649
+            ],
+            "url": "https://t.co/Bislqy65Mv"
+          }
+        ],
+        "user_mentions": [
+          {
+            "id_str": "1923793172389359616",
+            "indices": [
+              210,
+              221
+            ],
+            "name": "Rekt 🔥",
+            "screen_name": "GetRektApp"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2080971732899266881",
+      "url": "https://x.com/franklinblinksX/status/2080971732899266881",
+      "twitterUrl": "https://twitter.com/franklinblinksX/status/2080971732899266881",
+      "text": "casually woke this morning and pulled this \n\ngambled and went in with just $0.99 cus i got rekt yesterday\n\nfeel so bad i didn't ape with good liquidity \n\nwould be up crazy numbers rn\n\nonly in degen!!! https://t.co/AZwPUQ0wp2",
+      "source": "Twitter for iPhone",
+      "retweetCount": 1,
+      "replyCount": 3,
+      "likeCount": 4,
+      "quoteCount": 0,
+      "viewCount": 58,
+      "createdAt": "Sat Jul 25 11:01:38 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2080971732899266881",
+      "displayTextRange": [
+        0,
+        200
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "franklinblinksX",
+        "url": "https://x.com/franklinblinksX",
+        "twitterUrl": "https://twitter.com/franklinblinksX",
+        "id": "1820602763451277312",
+        "name": "𝐁𝐥𝐢𝐧𝐤𝐬𝟒𝐫𝐞𝐚𝐥✰🦅",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2078504030645501952/7q2C6SZw_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1820602763451277312/1786658354",
+        "description": "",
+        "location": "web3📍",
+        "followers": 1299,
+        "following": 1184,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Mon Aug 05 23:29:00 +0000 2024",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 74226,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 3042,
+        "statusesCount": 52150,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "prolific • figuring shii out • dey wii me♡∞",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "t.me/franklinblinksx",
+                  "expanded_url": "http://t.me/franklinblinksx",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/BoI4Js9MJ2"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "display_url": "pic.x.com/AZwPUQ0wp2",
+            "expanded_url": "https://x.com/franklinblinksX/status/2080971732899266881/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 106,
+                    "w": 106,
+                    "x": 275,
+                    "y": 913
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 106,
+                    "w": 106,
+                    "x": 275,
+                    "y": 913
+                  }
+                ]
+              }
+            },
+            "id_str": "2080971722015072257",
+            "indices": [
+              201,
+              224
+            ],
+            "media_key": "3_2080971722015072257",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARzhGMF2V2ABCgACHOEYw/8XAUEAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHOEYwXZXYAEKAAIc4RjD/xcBQQAA",
+                "media_key": "3_2080971722015072257"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HOEYwXZXYAEjs1k.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 1075,
+                  "w": 1920,
+                  "x": 0,
+                  "y": 525
+                },
+                {
+                  "h": 1600,
+                  "w": 1600,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1600,
+                  "w": 1404,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1600,
+                  "w": 800,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1600,
+                  "w": 1920,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1600,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1600,
+                "w": 1920
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/AZwPUQ0wp2"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "1533584277245394945",
+      "url": "https://x.com/coldxbt/status/1533584277245394945",
+      "twitterUrl": "https://twitter.com/coldxbt/status/1533584277245394945",
+      "text": "backstory: faded tf out of apes for .3 while I was at ATH portfolio value from degen leverage trading. Got slaughtered trading and watched apes go to Valhalla so I came to NFT’s. Then I got rekt here, so it only felt right to buy some goblins.\n\nAnd that’s how I became a goblin 🍔",
+      "source": "Twitter for iPhone",
+      "retweetCount": 47,
+      "replyCount": 79,
+      "likeCount": 685,
+      "quoteCount": 5,
+      "viewCount": 0,
+      "createdAt": "Sun Jun 05 22:59:18 +0000 2022",
+      "lang": "en",
+      "bookmarkCount": 14,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "1533584277245394945",
+      "displayTextRange": [
+        0,
+        279
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "coldxbt",
+        "url": "https://x.com/coldxbt",
+        "twitterUrl": "https://twitter.com/coldxbt",
+        "id": "1451969934473539596",
+        "name": "Cold",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2070386794781138944/tybcGhVU_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1451969934473539596/1743847911",
+        "description": "",
+        "location": "",
+        "followers": 23852,
+        "following": 18595,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Sat Oct 23 17:53:13 +0000 2021",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 259545,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 3833,
+        "statusesCount": 16940,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2032387715803582909",
+      "url": "https://x.com/slingoorio/status/2032387715803582909",
+      "twitterUrl": "https://twitter.com/slingoorio/status/2032387715803582909",
+      "text": "i got rekt on both random CAs and CAs of coins that my own homies deployed in group chats. \n\nlost money with and without the alpha. \n\ni guess im supposed to sell on them? idk. \n\nholy cow the trenches are savage. \n\nyou eventually lose your dignity and sanity by trenching. \n\nif I had been trenching 24/7 for the last week NATURALY my instinct would have been to dump on them like they dumped on me last night. \n\nit’s a dump or be dumped on world. \n\nenjoy your gay and retarded trenches LMAO. \n\nwere building instead.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 2,
+      "replyCount": 35,
+      "likeCount": 70,
+      "quoteCount": 0,
+      "viewCount": 4439,
+      "createdAt": "Fri Mar 13 09:26:06 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 3,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2032387715803582909",
+      "displayTextRange": [
+        0,
+        278
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "slingoorio",
+        "url": "https://x.com/slingoorio",
+        "twitterUrl": "https://twitter.com/slingoorio",
+        "id": "1509239489021030405",
+        "name": "sling",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2096073099582283776/-rhjafVv_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1509239489021030405/1788350802",
+        "description": "",
+        "location": "clussyville",
+        "followers": 104176,
+        "following": 1896,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": false,
+        "createdAt": "Wed Mar 30 18:42:27 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 164339,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 20587,
+        "statusesCount": 142925,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2094403298291790096"
+        ],
+        "profile_bio": {
+          "description": "fulltime trader // NFA - do not copy trade - dev of things",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "slingoor.io",
+                  "expanded_url": "https://slingoor.io/",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/cVljuiPl5V"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAACCgACHRjZwxyAJxAKAAMdGNnDHH_Y8AgABAAAAAILAAUAAAEwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJvY3REeXozZGRCeUJySjUybDYybUJ5SE9yVDNxb1dFWFFYeXFMenNWWndGaGhSNXpHU0d6SDZIRFIva1JtWFlNNGN5M1o5VHhieGhoR0VxRzA5VnBBQkdGSUVPdlVXMFdVYzRSakQveGNCUVJkbUd2amltNUFBSENOL1I4dWJJUUVic2pha3FscXd0QmxkYjhJNTIwRFhGNGVOM1RSV01jSWNOSDNjQmxjUnZSbkVqc2lXRnZGQ0cybFVLcVNYWWY0YzZwbytpQmFoQXhueEY4U2gyckdPR2NTeGRlK1cwVHNYeXFGanZSZlF2eG5Fc1pWaVZoQmJGVWhpeGw1V0FBRWNnNGJkZEphUjF4ZGxpS0RGMW5BQQgABgAAAAAIAAcAAAAADAAICgABEYSobT1WkAEAAAA"
+}

@@ -1,0 +1,39 @@
+{
+  "day": 2,
+  "week": "week-01",
+  "theme": "How bags actually happen (useful)",
+  "vertical": "token-ceo",
+  "product_hint": "token-ceo",
+  "format": "edu_thread",
+  "intensity": "savage",
+  "audience": "ct",
+  "template_category": "Dumb - Genius",
+  "template_keywords": [
+    "genius",
+    "dumb",
+    "chart",
+    "ape"
+  ],
+  "hook": "Unpopular but true: your bags aren't a personality.",
+  "body": "1/ Unpopular but true: your bags aren't a personality.\n\n2/ Most bags start the same way — you bought the story before you bought the chart. Influencer heat. Timeline FOMO. Zero plan for the quiet hour after the candle.\n\n3/ Second classic: rails confusion. You move money like it's a religion instead of a route. Base or Solana isn't a personality either — it's how you get there.\n\n4/ Third: you held the cope longer than the thesis. That's not diamond hands. That's unpaid emotional labor for a ticker.\n\n5/ Fix isn't \"never ape.\" Fix is own the next move like a CEO — rails clear, size sane, culture > chase.\n\nStill scrolling? Get on the rails → https://www.rektceo.club/buy-ceo",
+  "alt_reply": "Gas fees roasting your exit is the original meme. Learn it once.",
+  "discord_tg": "Bags = receipt for how you paid attention. Story before chart. Cope after thesis. Rails aren't religion.\n→ https://www.rektceo.club/buy-ceo",
+  "visual_concept": "Dumb/Genius split vibe — one side ape brain, one side checklist energy. Subtle $CEO marks.",
+  "caption_context": "Bought the story vs checked the rails. CT savage. Short.",
+  "cta": {
+    "template_id": "soft_scroll",
+    "label": "Get on the rails",
+    "url": "https://www.rektceo.club/buy-ceo",
+    "line": "Still scrolling? Get on the rails → https://www.rektceo.club/buy-ceo"
+  },
+  "inject": null,
+  "override": null,
+  "skip_generate": false,
+  "idea": {
+    "title": "Unpopular but true: your bags aren't a personality.",
+    "suggested_day": 2,
+    "angle": "Bought the story vs checked the rails. CT savage. Short.",
+    "cta": "https://www.rektceo.club/buy-ceo"
+  },
+  "generated_at": "2026-09-06T17:22:17.361Z"
+}

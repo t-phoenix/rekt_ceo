@@ -1,0 +1,32 @@
+{
+  "lane": "C",
+  "poster": {
+    "path": "packages/week-01/day-06/memetic-poster.png",
+    "brief": "packages/week-01/day-06/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "receipt-ticket",
+    "selected_form": "receipt_ticket",
+    "selection_reason": "Hook is literally 'keep receipts' — format IS the joke+info. Fresh vs Day 5 split. Harvest clarity high without XP chrome.",
+    "engagement_hooks": {
+      "stop": "Off-white ticket object on navy + Impact KEEP RECEIPTS",
+      "stay": "Monkas stamp + line items (show-up / missions / timeline)",
+      "interact": "Quote with last thing you finished · 🔥 vs 💀 in replies",
+      "cta": "Complete the mission — Show up → https://www.rektceo.club/launch"
+    },
+    "brand_budget": [
+      "rekt_logo",
+      "happy_glass"
+    ],
+    "generated_at": "2026-09-08T14:02:12.462Z",
+    "headline": "KEEP RECEIPTS.",
+    "support": "the ones who make it show up daily",
+    "sticker_caption": "almost lurked…",
+    "key_points": [
+      "daily show-up",
+      "missions done",
+      "timeline receipts",
+      "not bookmarks"
+    ],
+    "concept_id": "show-up-receipts-ticket-v1"
+  }
+}

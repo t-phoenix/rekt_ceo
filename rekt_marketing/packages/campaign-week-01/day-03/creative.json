@@ -1,0 +1,19 @@
+{
+  "lane": "B",
+  "poster": {
+    "path": "packages/campaign-week-01/day-03/poster.png",
+    "brief": "packages/campaign-week-01/day-03/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "culture-stamp",
+    "generated_at": "2026-09-08T12:34:02.869Z",
+    "headline": "POST IT.",
+    "support": "or the timeline didn't happen",
+    "sticker_caption": "still in drafts…",
+    "key_points": [
+      "one punchline",
+      "one image",
+      "mention the room"
+    ],
+    "concept_id": "culture-engine-stamp-v1"
+  }
+}

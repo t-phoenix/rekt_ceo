@@ -1,0 +1,17 @@
+{
+  "lane": "B",
+  "poster": {
+    "path": "packages/campaign-week-01/day-02/poster.png",
+    "brief": "packages/campaign-week-01/day-02/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "generated_at": "2026-09-07T09:19:23.583Z",
+    "headline": "CLOCK IN.",
+    "support": "keep the day honest",
+    "sticker_caption": "one more refresh…",
+    "key_points": [
+      "streak > lottery",
+      "shift ≠ refresh",
+      "leave a receipt"
+    ]
+  }
+}

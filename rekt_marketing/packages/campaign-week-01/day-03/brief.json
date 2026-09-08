@@ -1,0 +1,23 @@
+{
+  "day": 3,
+  "week": "campaign-week-01",
+  "theme": "Meme is the culture engine",
+  "loop": "daily_x_mission",
+  "creative_lane": "B",
+  "layout": "culture-stamp",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "If you didn't post it, the timeline didn't happen.",
+  "body": "If you didn't post it, the timeline didn't happen.\n\nOne punchline. One image. Mention the room.\nThat's how a season gets a face — not how a quest log gets cleared.\n\nMake it. Ship it. Leave a receipt.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Ship one punchline today. Board: /launch",
+  "visual_concept": "Pink asymmetric culture-stamp board. POST IT. hero. Horizontal recipe cards. Clown Wojak drafts joke. Happy-glass accent. Quiet /launch footer.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "note": "Calendar suggested Lane A meme; shipped Lane B culture-stamp poster so the creative itself is attachable culture for the Daily X Mission.",
+  "generated_at": "2026-09-08T12:20:00.000Z"
+}

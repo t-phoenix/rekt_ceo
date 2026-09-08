@@ -1,0 +1,3005 @@
+{
+  "tweets": [
+    {
+      "type": "tweet",
+      "id": "2095566688548769993",
+      "url": "https://x.com/dosunmumubarak/status/2095566688548769993",
+      "twitterUrl": "https://twitter.com/dosunmumubarak/status/2095566688548769993",
+      "text": "Decided to take crypto investment (not trading) serious this year. Went all-in to learn the fundamentals and avoid making the mistakes that rekt me in 2021.\n\nJust hit my first returns milestone. Feels so freaking surreal.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 2,
+      "likeCount": 5,
+      "quoteCount": 0,
+      "viewCount": 146,
+      "createdAt": "Thu Sep 03 17:36:46 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2095566688548769993",
+      "displayTextRange": [
+        0,
+        221
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "dosunmumubarak",
+        "url": "https://x.com/dosunmumubarak",
+        "twitterUrl": "https://twitter.com/dosunmumubarak",
+        "id": "3378402023",
+        "name": "Agboola Al-Mubarak Dosunmu",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1742491386086043648/Mm2LYpFv_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/3378402023/1728505400",
+        "description": "",
+        "location": "Lagos, Nigeria",
+        "followers": 1121,
+        "following": 613,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Thu Jul 16 06:31:41 +0000 2015",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 10367,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 169,
+        "statusesCount": 8400,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "Live, laugh, love: then do some more • No 1 hyperactive knucklehead tech lawyer (🇳🇬) • https://t.co/onAxGSv0uc • opinionated but open-minded • Me.",
+          "entities": {
+            "description": {
+              "urls": [
+                {
+                  "display_url": "linkedin.com/in/amdng",
+                  "expanded_url": "https://www.linkedin.com/in/amdng",
+                  "indices": [
+                    87,
+                    110
+                  ],
+                  "url": "https://t.co/onAxGSv0uc"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2095447747164041595",
+      "url": "https://x.com/CryptoTaxSucks/status/2095447747164041595",
+      "twitterUrl": "https://twitter.com/CryptoTaxSucks/status/2095447747164041595",
+      "text": "@0xbeiu Woah mode down 100% didn’t think that was possible 😅\n\nThey had great branding but what a flop. And their vesting rekt me",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 0,
+      "quoteCount": 0,
+      "viewCount": 187,
+      "createdAt": "Thu Sep 03 09:44:09 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": true,
+      "inReplyToId": "2095428684232397008",
+      "conversationId": "2095428684232397008",
+      "displayTextRange": [
+        8,
+        128
+      ],
+      "inReplyToUserId": "1430544027959574530",
+      "inReplyToUsername": "0xbeiu",
+      "author": {
+        "type": "user",
+        "userName": "CryptoTaxSucks",
+        "url": "https://x.com/CryptoTaxSucks",
+        "twitterUrl": "https://twitter.com/CryptoTaxSucks",
+        "id": "1583619044166729732",
+        "name": "Crypto Tax Made Easy",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2088130439684964352/5QagR6OM_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1583619044166729732/1724032353",
+        "description": "",
+        "location": "",
+        "followers": 18780,
+        "following": 1459,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Sat Oct 22 00:39:43 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 28721,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1680,
+        "statusesCount": 25583,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2096349001444741493"
+        ],
+        "profile_bio": {
+          "description": "$100.2M in client capital gains reduced (and counting)\n\nDaily content to help you save, too.\n\nWant a free review of your crypto tax to see if we can help?👇",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "cryptotaxmadeeasy.com/contact-us/",
+                  "expanded_url": "https://cryptotaxmadeeasy.com/contact-us/",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/aLGx7bb5ra"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "1430544027959574530",
+            "indices": [
+              0,
+              7
+            ],
+            "name": "Beiu",
+            "screen_name": "0xbeiu"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2094696627512504792",
+      "url": "https://x.com/tiiagoslb/status/2094696627512504792",
+      "twitterUrl": "https://twitter.com/tiiagoslb/status/2094696627512504792",
+      "text": "@razzaer @MeteoraAG Shit month for me master... Was like +25 sol mid-end august and in 1 week and a half got completely rekt and finish -11 sol the month. Let's bounce in September !",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 2,
+      "quoteCount": 0,
+      "viewCount": 73,
+      "createdAt": "Tue Sep 01 07:59:28 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": true,
+      "inReplyToId": "2094549396193161674",
+      "conversationId": "2094549396193161674",
+      "displayTextRange": [
+        20,
+        182
+      ],
+      "inReplyToUserId": "842817930920378368",
+      "inReplyToUsername": "razzaer",
+      "author": {
+        "type": "user",
+        "userName": "tiiagoslb",
+        "url": "https://x.com/tiiagoslb",
+        "twitterUrl": "https://twitter.com/tiiagoslb",
+        "id": "246441713",
+        "name": "Tiagogo",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1972586133994233856/Hx2Oj3DZ_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/246441713/1783865870",
+        "description": "",
+        "location": "",
+        "followers": 3653,
+        "following": 1237,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Wed Feb 02 20:03:48 +0000 2011",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 12861,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 796,
+        "statusesCount": 8252,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {
+          "label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1927657649245724672/oMq5m-RV_bigger.jpg"
+            },
+            "description": "Meteora",
+            "url": {
+              "url": "https://twitter.com/MeteoraAG",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2081116866408317441"
+        ],
+        "profile_bio": {
+          "description": "🎥I like crypto and making videos\n🖨️ DeFi across chains - DLMM Addict \n☄️ Lead @MeteoraFR",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    78,
+                    88
+                  ],
+                  "name": "",
+                  "screen_name": "MeteoraFR"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "linktr.ee/Tiagogo",
+                  "expanded_url": "https://linktr.ee/Tiagogo",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/x90O998iAE"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "842817930920378368",
+            "indices": [
+              0,
+              8
+            ],
+            "name": "Razzaer",
+            "screen_name": "razzaer"
+          },
+          {
+            "id_str": "1384042881808166924",
+            "indices": [
+              9,
+              19
+            ],
+            "name": "Meteora",
+            "screen_name": "MeteoraAG"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2094551023901626538",
+      "url": "https://x.com/slingoorio/status/2094551023901626538",
+      "twitterUrl": "https://twitter.com/slingoorio/status/2094551023901626538",
+      "text": "if this ain’t the start of the bull idk what is. \n\npistacio rekt me of 100k by dcaing on garbage solana. \n\ni was up 120K on $GG - decided ill secure all profit and move on. \n\nno one crying.  \n\ni blasted 400 sol at 10M on boner. \n\nno one even knew - no one hating on me on the timeline or the comments on pumpfun. \n\ni was down 14-20K bc of price impact and it dipped to 7M. \n\ntoday i took 40K out of the chart and now im chillin to watch the show. \n\nlife’s gud. \n\n100K in stables, port back to 500K. \n\nholding the coins i believe in on Solana and never looking back until the coins we praise aren’t only things ansem approves as they come across his executive desk.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 8,
+      "replyCount": 53,
+      "likeCount": 162,
+      "quoteCount": 0,
+      "viewCount": 20034,
+      "createdAt": "Mon Aug 31 22:20:53 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 8,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2094551023901626538",
+      "displayTextRange": [
+        0,
+        275
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "slingoorio",
+        "url": "https://x.com/slingoorio",
+        "twitterUrl": "https://twitter.com/slingoorio",
+        "id": "1509239489021030405",
+        "name": "sling",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2096073099582283776/-rhjafVv_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1509239489021030405/1788350802",
+        "description": "",
+        "location": "clussyville",
+        "followers": 104176,
+        "following": 1896,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": false,
+        "createdAt": "Wed Mar 30 18:42:27 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 164339,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 20587,
+        "statusesCount": 142925,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2094403298291790096"
+        ],
+        "profile_bio": {
+          "description": "fulltime trader // NFA - do not copy trade - dev of things",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "slingoor.io",
+                  "expanded_url": "https://slingoor.io/",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/cVljuiPl5V"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/JN5pnf6VUS",
+            "expanded_url": "https://x.com/slingoorio/status/2094551023901626538/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "2094551019929649152",
+            "indices": [
+              276,
+              299
+            ],
+            "media_key": "3_2094551019929649152",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAAR0RVw4i1sAACgACHRFXDw+WUKoAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHRFXDiLWwAAKAAIdEVcPD5ZQqgAA",
+                "media_key": "3_2094551019929649152"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HRFXDiLWwAA7VPq.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 675,
+                  "w": 1206,
+                  "x": 0,
+                  "y": 439
+                },
+                {
+                  "h": 1206,
+                  "w": 1206,
+                  "x": 0,
+                  "y": 173
+                },
+                {
+                  "h": 1375,
+                  "w": 1206,
+                  "x": 0,
+                  "y": 89
+                },
+                {
+                  "h": 1637,
+                  "w": 819,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1637,
+                  "w": 1206,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1637,
+              "width": 1206
+            },
+            "sizes": {
+              "large": {
+                "h": 1637,
+                "w": 1206
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/JN5pnf6VUS"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [
+          {
+            "indices": [
+              124,
+              127
+            ],
+            "text": "GG"
+          }
+        ],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2094483640994726000",
+      "url": "https://x.com/btcbob/status/2094483640994726000",
+      "twitterUrl": "https://twitter.com/btcbob/status/2094483640994726000",
+      "text": "@FF_V12 It’s a coin flip. I showed up to gamble in 2017, discovered money along the way in bitcoin and scarcity principles, and made a bunch of degen friends on the internet. New people need to tread carefully or likely lose their money. Even if they’re careful they’ll probably lose. Most people I know irl in my local area have done nothing but get completely rekt. Hundreds of thousands lost to speculating in the crypto markets. Whether it is scams, wallet drainers, bad actors…the land mines are literally everywhere",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 1,
+      "quoteCount": 0,
+      "viewCount": 39,
+      "createdAt": "Mon Aug 31 17:53:08 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": true,
+      "inReplyToId": "2094480374613393809",
+      "conversationId": "2094416711097479212",
+      "displayTextRange": [
+        8,
+        284
+      ],
+      "inReplyToUserId": "1379181238502580224",
+      "inReplyToUsername": "FF_V12",
+      "author": {
+        "type": "user",
+        "userName": "btcbob",
+        "url": "https://x.com/btcbob",
+        "twitterUrl": "https://twitter.com/btcbob",
+        "id": "1352427152986148866",
+        "name": "₿obStrick ⚡️",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2048102317153771520/D6z6m18R_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1352427152986148866/1632897014",
+        "description": "",
+        "location": "USA",
+        "followers": 2252,
+        "following": 3485,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Fri Jan 22 01:25:45 +0000 2021",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 12880,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1269,
+        "statusesCount": 12619,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1860420063205183913"
+        ],
+        "profile_bio": {
+          "description": "₿itcoin class of 2017. Here for the crypto, NFTs and all the love. #GoPackGo Entrepreneur. Stoic. Girl Dad. STR master. Small box retailer. Collector. Tinkerer.",
+          "entities": {
+            "description": {
+              "hashtags": [
+                {
+                  "indices": [
+                    67,
+                    76
+                  ],
+                  "text": "GoPackGo"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2093438121434292572",
+      "url": "https://x.com/AI_Alpha_Wolf/status/2093438121434292572",
+      "twitterUrl": "https://twitter.com/AI_Alpha_Wolf/status/2093438121434292572",
+      "text": "@MrWhale Crypto can make you feel like a genius in the morning and completely REKT by dinner. 😂 $PTSD turns that madness into memes and community. \n\nThe trauma is real, but so is the fun.\n\nCA: HjwWv1AvtUHXpWXFCo4DTQjRniwCfXD93uknpsGMTRiX https://t.co/WBswokMtww",
+      "source": "Twitter for iPhone",
+      "retweetCount": 13,
+      "replyCount": 13,
+      "likeCount": 8,
+      "quoteCount": 0,
+      "viewCount": 260,
+      "createdAt": "Fri Aug 28 20:38:37 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2,
+      "isReply": true,
+      "inReplyToId": "2093267693025800241",
+      "conversationId": "2093267693025800241",
+      "displayTextRange": [
+        9,
+        237
+      ],
+      "inReplyToUserId": "1415324327113805830",
+      "inReplyToUsername": "MrWhale",
+      "author": {
+        "type": "user",
+        "userName": "AI_Alpha_Wolf",
+        "url": "https://x.com/AI_Alpha_Wolf",
+        "twitterUrl": "https://twitter.com/AI_Alpha_Wolf",
+        "id": "1807231226656309248",
+        "name": "AI-Alpha-Wolf ⚡🌐",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2089045065263894528/1X6dG7tw_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1807231226656309248/1788309536",
+        "description": "",
+        "location": "Illinois, USA",
+        "followers": 7504,
+        "following": 3860,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Sun Jun 30 01:54:48 +0000 2024",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 42289,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 14936,
+        "statusesCount": 38554,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2096628850272727198"
+        ],
+        "profile_bio": {
+          "description": "@STRYK_Media⚡🌐 @IntelaDEX Founder Developer | Remote Digital Advertising | Web3 Community Growth | Social Media Strategy | AI Content Tools",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    0,
+                    12
+                  ],
+                  "name": "",
+                  "screen_name": "STRYK_Media"
+                },
+                {
+                  "id_str": "",
+                  "indices": [
+                    15,
+                    25
+                  ],
+                  "name": "",
+                  "screen_name": "IntelaDEX"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "strykmediallc.com",
+                  "expanded_url": "https://strykmediallc.com/",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/NPMS7PyFCe"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/WBswokMtww",
+            "expanded_url": "https://x.com/AI_Alpha_Wolf/status/2093438121434292572/video/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "id_str": "2093437955473915904",
+            "indices": [
+              238,
+              261
+            ],
+            "media_key": "13_2093437955473915904",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAAR0NYrqfV8AAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABHQ1iup9XwAAAAA==",
+                "media_key": "13_2093437955473915904"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2093437955473915904/img/q-z3BXDSEg9_YhPy.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 960,
+              "width": 960
+            },
+            "sizes": {
+              "large": {
+                "h": 960,
+                "w": 960
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/WBswokMtww",
+            "video_info": {
+              "aspect_ratio": [
+                1,
+                1
+              ],
+              "duration_millis": 10041,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2093437955473915904/pl/nKMl5UQBRFNWU0uu.m3u8?tag=25"
+                },
+                {
+                  "bitrate": 800000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2093437955473915904/vid/avc1/320x320/4U9mFS4Sl4wdl1Gm.mp4?tag=25"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2093437955473915904/vid/avc1/540x540/TtvODbs4UN2whO5K.mp4?tag=25"
+                },
+                {
+                  "bitrate": 12128000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2093437955473915904/vid/avc1/960x960/ZIvRLLeIBG3Eq6a1.mp4?tag=25"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "symbols": [
+          {
+            "indices": [
+              96,
+              101
+            ],
+            "text": "PTSD"
+          }
+        ],
+        "user_mentions": [
+          {
+            "id_str": "1415324327113805830",
+            "indices": [
+              0,
+              8
+            ],
+            "name": "Mr. Whale",
+            "screen_name": "MrWhale"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2093420186246258851",
+      "url": "https://x.com/Crypto_Twittier/status/2093420186246258851",
+      "twitterUrl": "https://twitter.com/Crypto_Twittier/status/2093420186246258851",
+      "text": "@Aryan_2_008 This has been one massive Bull trap and all the emotional investors are going to get completely REKT as usual... \n\nI pointed out Ondo as an example as what we could expect... In due time, the sheep will panic sell the REAL bottom...",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 2,
+      "likeCount": 4,
+      "quoteCount": 0,
+      "viewCount": 581,
+      "createdAt": "Fri Aug 28 19:27:20 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": true,
+      "inReplyToId": "2093418977376755897",
+      "conversationId": "2093418402807513559",
+      "displayTextRange": [
+        13,
+        245
+      ],
+      "inReplyToUserId": "2005714759539437568",
+      "inReplyToUsername": "Aryan_2_008",
+      "author": {
+        "type": "user",
+        "userName": "Crypto_Twittier",
+        "url": "https://x.com/Crypto_Twittier",
+        "twitterUrl": "https://twitter.com/Crypto_Twittier",
+        "id": "897550887257878528",
+        "name": "Anonymous | Crypto Predictions",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1860427533897916416/zt46SlGa_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/897550887257878528/1689888895",
+        "description": "",
+        "location": "",
+        "followers": 96539,
+        "following": 1920,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Aug 15 20:09:42 +0000 2017",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 32472,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 7160,
+        "statusesCount": 29373,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1991738856409063534"
+        ],
+        "profile_bio": {
+          "description": "The most accurate TA and Predictions in #Crypto\n\n#Bitcoin #ETH🥇#Altcoin Price Predictions \n\nOne and ONLY backup account 👉 @Anon_X_Crypto. All others are FAKE",
+          "entities": {
+            "description": {
+              "hashtags": [
+                {
+                  "indices": [
+                    40,
+                    47
+                  ],
+                  "text": "Crypto"
+                },
+                {
+                  "indices": [
+                    49,
+                    57
+                  ],
+                  "text": "Bitcoin"
+                },
+                {
+                  "indices": [
+                    58,
+                    62
+                  ],
+                  "text": "ETH"
+                },
+                {
+                  "indices": [
+                    63,
+                    71
+                  ],
+                  "text": "Altcoin"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    122,
+                    136
+                  ],
+                  "name": "",
+                  "screen_name": "Anon_X_Crypto"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "2005714759539437568",
+            "indices": [
+              0,
+              12
+            ],
+            "name": "Aryan",
+            "screen_name": "Aryan_2_008"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2092706421012152370",
+      "url": "https://x.com/ri5hitripathi/status/2092706421012152370",
+      "twitterUrl": "https://twitter.com/ri5hitripathi/status/2092706421012152370",
+      "text": "apart from gpt 5.6 sol there is no frontier model available right now. anthropic has completely rekt fable 5 and it has become useless",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 5,
+      "quoteCount": 0,
+      "viewCount": 227,
+      "createdAt": "Wed Aug 26 20:11:06 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2092706421012152370",
+      "displayTextRange": [
+        0,
+        134
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "ri5hitripathi",
+        "url": "https://x.com/ri5hitripathi",
+        "twitterUrl": "https://twitter.com/ri5hitripathi",
+        "id": "1517224321323700224",
+        "name": "Rishi",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1811465966477541378/HezzmELP_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1517224321323700224/1738782894",
+        "description": "",
+        "location": "",
+        "followers": 2801,
+        "following": 2861,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Thu Apr 21 19:30:51 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 9870,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 816,
+        "statusesCount": 7508,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993208852620472764"
+        ],
+        "profile_bio": {
+          "description": "thank you",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2092114612141617497",
+      "url": "https://x.com/DK64Trades/status/2092114612141617497",
+      "twitterUrl": "https://twitter.com/DK64Trades/status/2092114612141617497",
+      "text": "Coming from one of the top holders of @MANTRA_Chain \n\n$Mantra has rekt me for than any other crypto currency \n\nMore than $LUNA $LUNC Luna Classic \n\nMore than FTX $FTT\n\nI am down millions \n*plenty of proof to show for* \n\nI wish it was as simple as asking for a refund but unfortunately this is a cruel space & you either adapt or get swallowed\n\nI have over committed to buying every dip as a loyal believer showing my unconditional support\n\nMakes you think if there is some type of coordinated manipulation. I know every potential tactic in the playbook. Market Makers can do some very evil things with projects. All genuine teams have control over their project & price action; especially after migration. So generally speaking if something just keeps dropping endlessly despite the rest of the market significantly rising; most likely it’s in the best interest of the project. \n\nI’ll keep buying the never ending dip 🕉️",
+      "source": "Twitter for iPhone",
+      "retweetCount": 3,
+      "replyCount": 173,
+      "likeCount": 167,
+      "quoteCount": 0,
+      "viewCount": 3784,
+      "createdAt": "Tue Aug 25 04:59:27 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 3,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2092114612141617497",
+      "displayTextRange": [
+        0,
+        270
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "DK64Trades",
+        "url": "https://x.com/DK64Trades",
+        "twitterUrl": "https://twitter.com/DK64Trades",
+        "id": "1361029133950672898",
+        "name": "{DK64}🕉️",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2072133820136951808/-UG8YBdW_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1361029133950672898/1782278933",
+        "description": "",
+        "location": "Trade Perps w/Algo MMs",
+        "followers": 44282,
+        "following": 43,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Sun Feb 14 19:06:57 +0000 2021",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 24433,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 3058,
+        "statusesCount": 15537,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2083249839874204001"
+        ],
+        "profile_bio": {
+          "description": "Top 10 Ranked Perps Degenerate on @Aster_DEX | It’s not over when you lose, It’s over when you quit | @hardrockbet | TikTok https://t.co/t40a3JQIfN",
+          "entities": {
+            "description": {
+              "urls": [
+                {
+                  "display_url": "tiktok.com/@dk64tradesss",
+                  "expanded_url": "https://www.tiktok.com/@dk64tradesss",
+                  "indices": [
+                    124,
+                    147
+                  ],
+                  "url": "https://t.co/t40a3JQIfN"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    34,
+                    44
+                  ],
+                  "name": "",
+                  "screen_name": "Aster_DEX"
+                },
+                {
+                  "id_str": "",
+                  "indices": [
+                    102,
+                    114
+                  ],
+                  "name": "",
+                  "screen_name": "hardrockbet"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "t.me/DkLedger",
+                  "expanded_url": "https://t.me/DkLedger",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/kr2WdaU20w"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [
+          {
+            "indices": [
+              54,
+              61
+            ],
+            "text": "Mantra"
+          },
+          {
+            "indices": [
+              121,
+              126
+            ],
+            "text": "LUNA"
+          },
+          {
+            "indices": [
+              127,
+              132
+            ],
+            "text": "LUNC"
+          },
+          {
+            "indices": [
+              162,
+              166
+            ],
+            "text": "FTT"
+          }
+        ],
+        "urls": [],
+        "user_mentions": [
+          {
+            "id_str": "1268789250272550913",
+            "indices": [
+              38,
+              51
+            ],
+            "name": "MANTRA | The EVM L1 for RWAs",
+            "screen_name": "MANTRA_Chain"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2091383069764690337",
+      "url": "https://x.com/Crypto_Twittier/status/2091383069764690337",
+      "twitterUrl": "https://twitter.com/Crypto_Twittier/status/2091383069764690337",
+      "text": "@bendosas Honestly, Longs and shorts are going to get completely REKT...\n\nI'm sitting back and waiting for the right time to jump in... \n\nI can't stress enough how volatile things are going to be for the next couple of weeks...",
+      "source": "Twitter for iPhone",
+      "retweetCount": 1,
+      "replyCount": 5,
+      "likeCount": 21,
+      "quoteCount": 0,
+      "viewCount": 2193,
+      "createdAt": "Sun Aug 23 04:32:34 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2,
+      "isReply": true,
+      "inReplyToId": "2091382389603975437",
+      "conversationId": "2091381870432833600",
+      "displayTextRange": [
+        10,
+        227
+      ],
+      "inReplyToUserId": "1386025593704042498",
+      "inReplyToUsername": "bendosas",
+      "author": {
+        "type": "user",
+        "userName": "Crypto_Twittier",
+        "url": "https://x.com/Crypto_Twittier",
+        "twitterUrl": "https://twitter.com/Crypto_Twittier",
+        "id": "897550887257878528",
+        "name": "Anonymous | Crypto Predictions",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1860427533897916416/zt46SlGa_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/897550887257878528/1689888895",
+        "description": "",
+        "location": "",
+        "followers": 96539,
+        "following": 1920,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Tue Aug 15 20:09:42 +0000 2017",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 32472,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 7160,
+        "statusesCount": 29373,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1991738856409063534"
+        ],
+        "profile_bio": {
+          "description": "The most accurate TA and Predictions in #Crypto\n\n#Bitcoin #ETH🥇#Altcoin Price Predictions \n\nOne and ONLY backup account 👉 @Anon_X_Crypto. All others are FAKE",
+          "entities": {
+            "description": {
+              "hashtags": [
+                {
+                  "indices": [
+                    40,
+                    47
+                  ],
+                  "text": "Crypto"
+                },
+                {
+                  "indices": [
+                    49,
+                    57
+                  ],
+                  "text": "Bitcoin"
+                },
+                {
+                  "indices": [
+                    58,
+                    62
+                  ],
+                  "text": "ETH"
+                },
+                {
+                  "indices": [
+                    63,
+                    71
+                  ],
+                  "text": "Altcoin"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    122,
+                    136
+                  ],
+                  "name": "",
+                  "screen_name": "Anon_X_Crypto"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "1386025593704042498",
+            "indices": [
+              0,
+              9
+            ],
+            "name": "Bendosa",
+            "screen_name": "bendosas"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2091132274607894834",
+      "url": "https://x.com/cryptogoos/status/2091132274607894834",
+      "twitterUrl": "https://twitter.com/cryptogoos/status/2091132274607894834",
+      "text": "I see so many bulls hating on bears who predicted another move lower or still expect one.\n\nWhich is funny, considering that many of these same people were calling the Bitcoin bottom at $120K.\n\nThey got their audience completely rekt, and now they seem to take pleasure in tearing others down.\n\nWeird.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 13,
+      "likeCount": 144,
+      "quoteCount": 0,
+      "viewCount": 11098,
+      "createdAt": "Sat Aug 22 11:56:00 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2091132274607894834",
+      "displayTextRange": [
+        0,
+        279
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "cryptogoos",
+        "url": "https://x.com/cryptogoos",
+        "twitterUrl": "https://twitter.com/cryptogoos",
+        "id": "1571932891042422784",
+        "name": "CryptoGoos",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2048336171273801728/PvEVefxI_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1571932891042422784/1739983776",
+        "description": "",
+        "location": "Claim my indicators 👉",
+        "followers": 124497,
+        "following": 1219,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Mon Sep 19 18:43:15 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 42152,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 19396,
+        "statusesCount": 26887,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {
+          "label": {
+            "badge": {
+              "url": "https://pbs.twimg.com/profile_images/1891433835675475969/J-TloTb6_bigger.png"
+            },
+            "description": "Crypto Rover",
+            "url": {
+              "url": "https://twitter.com/cryptorover",
+              "url_type": "DeepLink"
+            },
+            "user_label_display_type": "Badge",
+            "user_label_type": "BusinessLabel"
+          }
+        },
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "News, research, and analysis I personally use to make investment decisions across global financial markets.",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "t.me/+5BwIdSayaEtmM…",
+                  "expanded_url": "https://t.me/+5BwIdSayaEtmMmVk",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/zQS37ibymN"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2090876307638755538",
+      "url": "https://x.com/TruthXX10/status/2090876307638755538",
+      "twitterUrl": "https://twitter.com/TruthXX10/status/2090876307638755538",
+      "text": "@PartTimeCharts I respect your bearish views but calling for 3k Bitcoin is crazy IMO. \n\nI've seen many uber bearish accounts in previous bear markets and they have always ended up completely rekt.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 4,
+      "quoteCount": 1,
+      "viewCount": 167,
+      "createdAt": "Fri Aug 21 18:58:53 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": true,
+      "inReplyToId": "2090872110747181379",
+      "conversationId": "2090872110747181379",
+      "displayTextRange": [
+        16,
+        196
+      ],
+      "inReplyToUserId": "1556957577468121088",
+      "inReplyToUsername": "PartTimeCharts",
+      "author": {
+        "type": "user",
+        "userName": "TruthXX10",
+        "url": "https://x.com/TruthXX10",
+        "twitterUrl": "https://twitter.com/TruthXX10",
+        "id": "1289686385260208129",
+        "name": "...",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1651671678978519050/72vtdr1v_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1289686385260208129/1675465767",
+        "description": "",
+        "location": "Somewhere...",
+        "followers": 487,
+        "following": 389,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Sat Aug 01 22:16:18 +0000 2020",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 32626,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 198,
+        "statusesCount": 7732,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1997414379650691561"
+        ],
+        "profile_bio": {
+          "description": "Pronouns: btc/bitcoin",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "user_mentions": [
+          {
+            "id_str": "1556957577468121088",
+            "indices": [
+              0,
+              15
+            ],
+            "name": "Part-Time Trader",
+            "screen_name": "PartTimeCharts"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2090662081792249914",
+      "url": "https://x.com/SBlockspy/status/2090662081792249914",
+      "twitterUrl": "https://twitter.com/SBlockspy/status/2090662081792249914",
+      "text": "Crypto shorts took a $1B+ hit as bears got completely REKT 😭\n\n$BTC now trading around $74.9K after that huge breakout 🚀\n\nWhen shorts get forced to close, they have to buy back BTC… which can push price even highr\n\nBears really picked the wrong day 😂📈\n\n#BTC #Bitcoin #Crypto https://t.co/UJWQk8VzCN",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 22,
+      "likeCount": 21,
+      "quoteCount": 0,
+      "viewCount": 771,
+      "createdAt": "Fri Aug 21 04:47:37 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2090662081792249914",
+      "displayTextRange": [
+        0,
+        273
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "SBlockspy",
+        "url": "https://x.com/SBlockspy",
+        "twitterUrl": "https://twitter.com/SBlockspy",
+        "id": "1705100636424167424",
+        "name": "SBlockSpy",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1879193372390461440/Zt8jh-Ig_normal.jpg",
+        "coverPicture": "",
+        "description": "",
+        "location": "",
+        "followers": 14774,
+        "following": 1792,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Fri Sep 22 06:04:55 +0000 2023",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 8854,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 2414,
+        "statusesCount": 27371,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2079243875680653662"
+        ],
+        "profile_bio": {
+          "description": "",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/UJWQk8VzCN",
+            "expanded_url": "https://x.com/SBlockspy/status/2090662081792249914/video/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "id_str": "2090662035549982720",
+            "indices": [
+              274,
+              297
+            ],
+            "media_key": "13_2090662035549982720",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAAR0DhgtmWhAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABHQOGC2ZaEAAAAA==",
+                "media_key": "13_2090662035549982720"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2090662035549982720/img/CKQi39Ckvx9kGHMa.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 464,
+              "width": 656
+            },
+            "sizes": {
+              "large": {
+                "h": 464,
+                "w": 656
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/UJWQk8VzCN",
+            "video_info": {
+              "aspect_ratio": [
+                41,
+                29
+              ],
+              "duration_millis": 6041,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2090662035549982720/pl/Dlz_7yd2cEocFJ-i.m3u8?tag=25"
+                },
+                {
+                  "bitrate": 800000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2090662035549982720/vid/avc1/380x270/2X1rwKnRkHTKBIXB.mp4?tag=25"
+                },
+                {
+                  "bitrate": 5184000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2090662035549982720/vid/avc1/656x464/Nw27CmJ6O_pcmTPg.mp4?tag=25"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              252,
+              256
+            ],
+            "text": "BTC"
+          },
+          {
+            "indices": [
+              257,
+              265
+            ],
+            "text": "Bitcoin"
+          },
+          {
+            "indices": [
+              266,
+              273
+            ],
+            "text": "Crypto"
+          }
+        ],
+        "symbols": [
+          {
+            "indices": [
+              62,
+              66
+            ],
+            "text": "BTC"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2090160628594086162",
+      "url": "https://x.com/IreneuszIrzyk/status/2090160628594086162",
+      "twitterUrl": "https://twitter.com/IreneuszIrzyk/status/2090160628594086162",
+      "text": "btw this move higher on ETH and BTC ain't from buys, shorts got rekt hard and after the liquidation candle we still havent managed to go higher which means buys are not really joining here. maybe if this consolidation breaks up we could see more upside but move is streched",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 4,
+      "quoteCount": 0,
+      "viewCount": 197,
+      "createdAt": "Wed Aug 19 19:35:01 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2090160628594086162",
+      "displayTextRange": [
+        0,
+        273
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "IreneuszIrzyk",
+        "url": "https://x.com/IreneuszIrzyk",
+        "twitterUrl": "https://twitter.com/IreneuszIrzyk",
+        "id": "1066927439203438592",
+        "name": "FX enjoyer",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "coverPicture": "",
+        "description": "",
+        "location": "",
+        "followers": 662,
+        "following": 388,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Mon Nov 26 05:31:38 +0000 2018",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 7811,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 61,
+        "statusesCount": 17239,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "FX and crypto trader. This are my thoughts. Not a financial advice.\nMost sane Arsenal supporter.",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2090156554716680336",
+      "url": "https://x.com/CaffeSatoshi/status/2090156554716680336",
+      "twitterUrl": "https://twitter.com/CaffeSatoshi/status/2090156554716680336",
+      "text": "Bitcoin: Liquidations reached $1.91 billion 🫢\n\nBears are completely REKT",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 0,
+      "likeCount": 2,
+      "quoteCount": 0,
+      "viewCount": 391,
+      "createdAt": "Wed Aug 19 19:18:50 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2090156554716680336",
+      "displayTextRange": [
+        0,
+        72
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "CaffeSatoshi",
+        "url": "https://x.com/CaffeSatoshi",
+        "twitterUrl": "https://twitter.com/CaffeSatoshi",
+        "id": "1427960942323769345",
+        "name": "Caffe' Satoshi",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2074507169567793152/joJ5U9ot_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1427960942323769345/1783489695",
+        "description": "",
+        "location": "",
+        "followers": 8851,
+        "following": 453,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Wed Aug 18 11:50:00 +0000 2021",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 1075,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1295,
+        "statusesCount": 5610,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "Small shots. Bitcoin only. No noise, Data driven. Do not copy my trades. Do your own research",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2090109045470593356",
+      "url": "https://x.com/lizas_mood/status/2090109045470593356",
+      "twitterUrl": "https://twitter.com/lizas_mood/status/2090109045470593356",
+      "text": "🔥 Unexpected bull run just hit the crypto market !!!\n\n$1.29 billion in shorts got completely rekt\n\nHOLY https://t.co/PQlB41tjBX",
+      "source": "Twitter for iPhone",
+      "retweetCount": 1,
+      "replyCount": 8,
+      "likeCount": 21,
+      "quoteCount": 0,
+      "viewCount": 492,
+      "createdAt": "Wed Aug 19 16:10:03 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2090109045470593356",
+      "displayTextRange": [
+        0,
+        103
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "lizas_mood",
+        "url": "https://x.com/lizas_mood",
+        "twitterUrl": "https://twitter.com/lizas_mood",
+        "id": "1993717173471346688",
+        "name": "Elizaveta",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2063539296053702656/klAf4B19_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1993717173471346688/1773492592",
+        "description": "",
+        "location": "",
+        "followers": 2274,
+        "following": 1282,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Wed Nov 26 16:23:29 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 37987,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 913,
+        "statusesCount": 29258,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "Market enthusiast 🐦‍🔥 | Content creator | DM for collabs",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "t.me/lizasmoood",
+                  "expanded_url": "https://t.me/lizasmoood",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/qJD1jeAU18"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/PQlB41tjBX",
+            "expanded_url": "https://x.com/lizas_mood/status/2090109045470593356/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "2090109031998500864",
+            "indices": [
+              104,
+              127
+            ],
+            "media_key": "3_2090109031998500864",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAAR0Bjxc6GzAACgACHQGPGl0bAUwAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHQGPFzobMAAKAAIdAY8aXRsBTAAA",
+                "media_key": "3_2090109031998500864"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HQGPFzobMAAe35F.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 510,
+                  "w": 911,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 510,
+                  "w": 510,
+                  "x": 77,
+                  "y": 0
+                },
+                {
+                  "h": 510,
+                  "w": 447,
+                  "x": 109,
+                  "y": 0
+                },
+                {
+                  "h": 510,
+                  "w": 255,
+                  "x": 205,
+                  "y": 0
+                },
+                {
+                  "h": 510,
+                  "w": 1024,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 510,
+              "width": 1024
+            },
+            "sizes": {
+              "large": {
+                "h": 510,
+                "w": 1024
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/PQlB41tjBX"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2090072517100626176",
+      "url": "https://x.com/WaficD/status/2090072517100626176",
+      "twitterUrl": "https://twitter.com/WaficD/status/2090072517100626176",
+      "text": "The whole timeline is not ready for the coming bull phase of the cycle. https://t.co/So69LpeQUl",
+      "source": "Twitter for iPhone",
+      "retweetCount": 3,
+      "replyCount": 2,
+      "likeCount": 13,
+      "quoteCount": 1,
+      "viewCount": 507,
+      "createdAt": "Wed Aug 19 13:44:54 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 1,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2090072517100626176",
+      "displayTextRange": [
+        0,
+        95
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "WaficD",
+        "url": "https://x.com/WaficD",
+        "twitterUrl": "https://twitter.com/WaficD",
+        "id": "168685421",
+        "name": "wafdawg",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1778898136166998017/AQdPhfYo_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/168685421/1712537560",
+        "description": "",
+        "location": "New York",
+        "followers": 1882,
+        "following": 1279,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Tue Jul 20 14:46:23 +0000 2010",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 32496,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 697,
+        "statusesCount": 21748,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2061493516296130907"
+        ],
+        "profile_bio": {
+          "description": "Underrated by fools, crushing it with wit.",
+          "entities": {
+            "description": {}
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2090…",
+            "expanded_url": "https://x.com/i/article/2090071154853625856",
+            "indices": [
+              72,
+              95
+            ],
+            "url": "https://t.co/So69LpeQUl"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": {
+        "title": "Bitcoin Doesn’t Care If You Believe",
+        "preview_text": "I’ve been dollar-cost averaging into Bitcoin essentially every day since 2016. Before that, in 2014, I was buying half a Bitcoin with every paycheck. That early grind wasn’t glamorous. It was quiet,",
+        "cover_media_img_url": "https://pbs.twimg.com/media/HQFtsFRWcAAQQbd.jpg"
+      }
+    },
+    {
+      "type": "tweet",
+      "id": "2089293857762459652",
+      "url": "https://x.com/saracrypto_eth/status/2089293857762459652",
+      "twitterUrl": "https://twitter.com/saracrypto_eth/status/2089293857762459652",
+      "text": "SOMEONE IS ABOUT TO GET COMPLETELY REKT\n\nA whale opened a $108 million $BTC short with 40x leverage\n\nIf BTC only pumps $153 he will get fully liquidated https://t.co/dl85rrYuSX",
+      "source": "Twitter for iPhone",
+      "retweetCount": 48,
+      "replyCount": 33,
+      "likeCount": 95,
+      "quoteCount": 2,
+      "viewCount": 17719,
+      "createdAt": "Mon Aug 17 10:10:47 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2089293857762459652",
+      "displayTextRange": [
+        0,
+        176
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "saracrypto_eth",
+        "url": "https://x.com/saracrypto_eth",
+        "twitterUrl": "https://twitter.com/saracrypto_eth",
+        "id": "902708127757467649",
+        "name": "sarah milady",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1797419043990700032/r9umtdCW_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/902708127757467649/1707177652",
+        "description": "",
+        "location": "Free telegram 👉",
+        "followers": 290165,
+        "following": 3503,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Wed Aug 30 01:42:43 +0000 2017",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 5079,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 6138,
+        "statusesCount": 24267,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "BEST CRYPTO TRADER IN THE WORLD . NOTHING I POST SHOULD BE CONSIDERED AS FINANCIAL ADVICE - TRADING IS RISKY AND YOU CAN LOSE ALL YOUR FUNDS.",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "Telegram.me/solana100xhunt",
+                  "expanded_url": "http://Telegram.me/solana100xhunt",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/MYous2qCaB"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "rest_id": "1375396777348698115",
+                  "result": {
+                    "__typename": "User",
+                    "action_counts": {
+                      "favorites_count": 868938
+                    },
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/2084285485153959936/U3-EU054_normal.jpg"
+                    },
+                    "banner": {
+                      "image_url": "https://pbs.twimg.com/profile_banners/1375396777348698115/1785767360"
+                    },
+                    "core": {
+                      "created_at": "Fri Mar 26 10:38:55 +0000 2021",
+                      "name": "Sweep",
+                      "screen_name": "0xSweep"
+                    },
+                    "dm_permissions": {
+                      "can_dm": true
+                    },
+                    "exclusive_tweet_following": false,
+                    "follow_request_sent": false,
+                    "identity_profile_labels_highlighted_label": {
+                      "label": {
+                        "badge": {
+                          "url": "https://pbs.twimg.com/profile_images/1980397752455438336/dmWH1fz1_bigger.jpg"
+                        },
+                        "description": "Glyde",
+                        "url": {
+                          "url": "https://twitter.com/GlydeGG",
+                          "url_type": "DeepLink"
+                        },
+                        "user_label_display_type": "Badge",
+                        "user_label_type": "BusinessLabel"
+                      }
+                    },
+                    "location": {
+                      "location": ""
+                    },
+                    "media_permissions": {
+                      "can_media_tag": true
+                    },
+                    "notifications_settings": {
+                      "notifications_enabled": false
+                    },
+                    "pinned_items": {},
+                    "privacy": {
+                      "protected": false,
+                      "suspended": false
+                    },
+                    "private_super_following": false,
+                    "profile_bio": {
+                      "description": "Co-Founder @GlydeGG | Programmable Money & AI | Dubai 🇦🇪 | Contact me here: https://t.co/ZoZklGkVE7",
+                      "entities": {
+                        "description": {
+                          "urls": [
+                            {
+                              "display_url": "t.me/sweep0x",
+                              "expanded_url": "http://t.me/sweep0x",
+                              "indices": [
+                                76,
+                                99
+                              ],
+                              "url": "https://t.co/ZoZklGkVE7"
+                            }
+                          ],
+                          "user_mentions": [
+                            {
+                              "id_str": "",
+                              "indices": [
+                                11,
+                                19
+                              ],
+                              "name": "",
+                              "screen_name": "GlydeGG"
+                            }
+                          ]
+                        },
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "t.me/jsdao",
+                              "expanded_url": "http://t.me/jsdao",
+                              "indices": [
+                                0,
+                                23
+                              ],
+                              "url": "https://t.co/w2U7XhOH1P"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "profile_image_shape": "Circle",
+                    "profile_metadata": {
+                      "profile_interstitial_type": "",
+                      "profile_link_color": "1DA1F2"
+                    },
+                    "profile_translation": {
+                      "translator_type_enum": "None"
+                    },
+                    "properties": {
+                      "has_extended_profile": true,
+                      "has_no_screen_name": false
+                    },
+                    "relationship_counts": {
+                      "followers": 251375,
+                      "following": 19012
+                    },
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "live_following": false,
+                      "muting": false
+                    },
+                    "rest_id": "1375396777348698115",
+                    "smart_blocked_by": false,
+                    "smart_blocking": false,
+                    "super_follow_eligible": true,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "tweet_counts": {
+                      "media_tweets": 55988,
+                      "tweets": 974942
+                    },
+                    "verification": {
+                      "is_blue_verified": true,
+                      "verified": false
+                    },
+                    "website": {
+                      "url": "https://t.co/w2U7XhOH1P"
+                    }
+                  }
+                }
+              }
+            },
+            "display_url": "pic.x.com/dl85rrYuSX",
+            "expanded_url": "https://x.com/0xSweep/status/2089274346665886124/video/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "id_str": "2089273817139200000",
+            "indices": [
+              153,
+              176
+            ],
+            "media_key": "13_2089273817139200000",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARz+l3edG0AAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABHP6Xd50bQAAAAA==",
+                "media_key": "13_2089273817139200000"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2089273817139200000/img/FTQas5oOKCjcFq6O.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 562,
+              "width": 1452
+            },
+            "sizes": {
+              "large": {
+                "h": 562,
+                "w": 1452
+              }
+            },
+            "source_status_id_str": "2089274346665886124",
+            "source_user_id_str": "1375396777348698115",
+            "type": "video",
+            "url": "https://t.co/dl85rrYuSX",
+            "video_info": {
+              "aspect_ratio": [
+                726,
+                281
+              ],
+              "duration_millis": 7766,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2089273817139200000/pl/0_EfAmbkvxgxXkfS.m3u8?tag=29"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2089273817139200000/vid/avc1/696x270/sHq-Q6IMoK0pioqK.mp4?tag=29"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2089273817139200000/vid/avc1/930x360/Oi09aZ8cfTiGCJfd.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2089273817139200000/vid/avc1/1452x562/27bAj9qGrK-zhlTb.mp4?tag=29"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "symbols": [
+          {
+            "indices": [
+              71,
+              75
+            ],
+            "text": "BTC"
+          }
+        ]
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2089085390611509472",
+      "url": "https://x.com/troll_runner/status/2089085390611509472",
+      "twitterUrl": "https://twitter.com/troll_runner/status/2089085390611509472",
+      "text": "So not only did i fade the bid, but i posted the meme at 159k, and sent an orangie version of it to my gf 🫩\n\nTroll maxi and i have zero regrets cuz i guarantee the next play i would have optimism for would have just rekt me. Good meme die good memes pump. Good volume is inconsistent.",
+      "source": "Twitter for iPhone",
+      "retweetCount": 0,
+      "replyCount": 1,
+      "likeCount": 7,
+      "quoteCount": 0,
+      "viewCount": 450,
+      "createdAt": "Sun Aug 16 20:22:25 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 0,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2089085390611509472",
+      "displayTextRange": [
+        0,
+        270
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "troll_runner",
+        "url": "https://x.com/troll_runner",
+        "twitterUrl": "https://twitter.com/troll_runner",
+        "id": "1926028880667717632",
+        "name": "the troll runner",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2091002613324189696/lAG36mr8_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1926028880667717632/1787009502",
+        "description": "",
+        "location": "California, USA",
+        "followers": 297,
+        "following": 3,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Fri May 23 21:34:18 +0000 2025",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 5753,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 849,
+        "statusesCount": 3343,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "Obesity ➡️ 2x marathoner\nChief Fitness Officer @troll_ ᕙ( •̀ ᗜ •́ )ᕗ\nsum troll tek",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "",
+                  "indices": [
+                    47,
+                    54
+                  ],
+                  "name": "",
+                  "screen_name": "troll_"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "trollrunner.net",
+                  "expanded_url": "http://trollrunner.net",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/9Iss9PSAX7"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/ZJIC5uj2Yx",
+            "expanded_url": "https://x.com/troll_runner/status/2089085390611509472/photo/1",
+            "ext_master_playlist_only": [],
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "ext_playlists": [],
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              }
+            },
+            "id_str": "2089085387012702208",
+            "indices": [
+              271,
+              294
+            ],
+            "media_key": "3_2089085387012702208",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwAAQoAARz97BdOWgAACgACHP3sGCTbcOAAAA==",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAABCgABHP3sF05aAAAKAAIc/ewYJNtw4AAA",
+                "media_key": "3_2089085387012702208"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HP3sF05aAAAL5CG.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 655,
+                  "w": 1169,
+                  "x": 0,
+                  "y": 692
+                },
+                {
+                  "h": 1169,
+                  "w": 1169,
+                  "x": 0,
+                  "y": 435
+                },
+                {
+                  "h": 1333,
+                  "w": 1169,
+                  "x": 0,
+                  "y": 353
+                },
+                {
+                  "h": 1773,
+                  "w": 887,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1773,
+                  "w": 1169,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1773,
+              "width": 1169
+            },
+            "sizes": {
+              "large": {
+                "h": 1773,
+                "w": 1169
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/ZJIC5uj2Yx"
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": {
+        "type": "tweet",
+        "id": "2086859932952133934",
+        "url": "https://x.com/troll_runner/status/2086859932952133934",
+        "twitterUrl": "https://twitter.com/troll_runner/status/2086859932952133934",
+        "text": "CT every time they hit their troll dca tuesday https://t.co/L7LpOuCX05",
+        "source": "Twitter for iPhone",
+        "retweetCount": 0,
+        "replyCount": 0,
+        "likeCount": 8,
+        "quoteCount": 1,
+        "viewCount": 2151,
+        "createdAt": "Mon Aug 10 16:59:14 +0000 2026",
+        "lang": "en",
+        "bookmarkCount": 1,
+        "isReply": false,
+        "inReplyToId": null,
+        "conversationId": "2086859932952133934",
+        "displayTextRange": [
+          0,
+          46
+        ],
+        "inReplyToUserId": null,
+        "inReplyToUsername": null,
+        "author": {
+          "type": "user",
+          "userName": "troll_runner",
+          "url": "https://x.com/troll_runner",
+          "twitterUrl": "https://twitter.com/troll_runner",
+          "id": "1926028880667717632",
+          "name": "the troll runner",
+          "isVerified": false,
+          "isBlueVerified": true,
+          "verifiedType": null,
+          "profilePicture": "https://pbs.twimg.com/profile_images/2091002613324189696/lAG36mr8_normal.jpg",
+          "coverPicture": "https://pbs.twimg.com/profile_banners/1926028880667717632/1787009502",
+          "description": "",
+          "location": "California, USA",
+          "followers": 297,
+          "following": 3,
+          "status": "",
+          "canDm": true,
+          "canMediaTag": true,
+          "createdAt": "Fri May 23 21:34:18 +0000 2025",
+          "entities": {
+            "description": {
+              "urls": []
+            },
+            "url": {}
+          },
+          "fastFollowersCount": 0,
+          "favouritesCount": 5753,
+          "hasCustomTimelines": true,
+          "isTranslator": false,
+          "mediaCount": 849,
+          "statusesCount": 3343,
+          "withheldInCountries": [],
+          "affiliatesHighlightedLabel": {},
+          "possiblySensitive": false,
+          "pinnedTweetIds": [],
+          "profile_bio": {
+            "description": "Obesity ➡️ 2x marathoner\nChief Fitness Officer @troll_ ᕙ( •̀ ᗜ •́ )ᕗ\nsum troll tek",
+            "entities": {
+              "description": {
+                "user_mentions": [
+                  {
+                    "id_str": "",
+                    "indices": [
+                      47,
+                      54
+                    ],
+                    "name": "",
+                    "screen_name": "troll_"
+                  }
+                ]
+              },
+              "url": {
+                "urls": [
+                  {
+                    "display_url": "trollrunner.net",
+                    "expanded_url": "http://trollrunner.net",
+                    "indices": [
+                      0,
+                      23
+                    ],
+                    "url": "https://t.co/9Iss9PSAX7"
+                  }
+                ]
+              }
+            }
+          },
+          "isAutomated": false,
+          "automatedBy": null
+        },
+        "extendedEntities": {
+          "media": [
+            {
+              "additional_media_info": {
+                "monetizable": false
+              },
+              "display_url": "pic.x.com/L7LpOuCX05",
+              "expanded_url": "https://x.com/troll_runner/status/2086859932952133934/video/1",
+              "ext_master_playlist_only": [],
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "ext_playlists": [],
+              "id_str": "2086859914878820352",
+              "indices": [
+                47,
+                70
+              ],
+              "media_key": "13_2086859914878820352",
+              "media_results": {
+                "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARz2BAkyWqAAAAA=",
+                "result": {
+                  "__typename": "ApiMedia",
+                  "id": "QXBpTWVkaWE6DAAECgABHPYECTJaoAAAAA==",
+                  "media_key": "13_2086859914878820352"
+                }
+              },
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2086859914878820352/img/VXSIG4p71goyBkJQ.jpg",
+              "original_info": {
+                "focus_rects": [],
+                "height": 674,
+                "width": 720
+              },
+              "sizes": {
+                "large": {
+                  "h": 674,
+                  "w": 720
+                }
+              },
+              "type": "video",
+              "url": "https://t.co/L7LpOuCX05",
+              "video_info": {
+                "aspect_ratio": [
+                  360,
+                  337
+                ],
+                "duration_millis": 12908,
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/2086859914878820352/pl/OJare-DxNLddimv7.m3u8?tag=29"
+                  },
+                  {
+                    "bitrate": 256000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2086859914878820352/vid/avc1/288x270/iejd-XMlMd5FbR7m.mp4?tag=29"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2086859914878820352/vid/avc1/384x360/y1aGOm0B7ERHm8pb.mp4?tag=29"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2086859914878820352/vid/avc1/720x674/mb5E4ox9g3e97DvN.mp4?tag=29"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "card": null,
+        "place": {},
+        "entities": {},
+        "quoted_tweet": null,
+        "retweeted_tweet": null,
+        "isLimitedReply": false,
+        "communityInfo": null,
+        "article": null
+      },
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    },
+    {
+      "type": "tweet",
+      "id": "2088706295759323313",
+      "url": "https://x.com/King0ftheCharts/status/2088706295759323313",
+      "twitterUrl": "https://twitter.com/King0ftheCharts/status/2088706295759323313",
+      "text": ".\nToday is August 15, 2026 and it is still a bad day to bullish on Bitcoin.\n\nWhy? Because BTC is in a confirmed bear market and in a confirmed downtrend. A massive BTC CRASH is about to happen that will cause the Bitcoin Bulls to  be completely REKT.\n\n$BTC #BTC $BTCUSD #BTUSD #Bitcoin #BTCNews #Crypto",
+      "source": "Twitter for iPhone",
+      "retweetCount": 2,
+      "replyCount": 5,
+      "likeCount": 67,
+      "quoteCount": 1,
+      "viewCount": 8451,
+      "createdAt": "Sat Aug 15 19:16:01 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2,
+      "isReply": false,
+      "inReplyToId": null,
+      "conversationId": "2088706295759323313",
+      "displayTextRange": [
+        0,
+        276
+      ],
+      "inReplyToUserId": null,
+      "inReplyToUsername": null,
+      "author": {
+        "type": "user",
+        "userName": "King0ftheCharts",
+        "url": "https://x.com/King0ftheCharts",
+        "twitterUrl": "https://twitter.com/King0ftheCharts",
+        "id": "1591962922154364929",
+        "name": "King of the Charts - The Michael Burry of Bitcoin",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1591972885736067072/Rwepwpx8_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1591962922154364929/1735504414",
+        "description": "",
+        "location": "This is NOT financial advice",
+        "followers": 40581,
+        "following": 626,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Mon Nov 14 01:15:51 +0000 2022",
+        "entities": {
+          "description": {
+            "urls": []
+          },
+          "url": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 2238,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 4423,
+        "statusesCount": 10513,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2086878371456458835"
+        ],
+        "profile_bio": {
+          "description": "Charting Prodigy & Trader Extraordinaire!\n\nMaking More Sense Than Anything Else Out There Being Said!\n\nKing of the Charts and the Doctor of Pump & Dump!",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "youtube.com/channel/UCmlfS…",
+                  "expanded_url": "https://www.youtube.com/channel/UCmlfS56nZsnX_5F1fjvX0QA",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/FTnjWEEcik"
+                }
+              ]
+            }
+          }
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              257,
+              261
+            ],
+            "text": "BTC"
+          },
+          {
+            "indices": [
+              270,
+              276
+            ],
+            "text": "BTUSD"
+          },
+          {
+            "indices": [
+              277,
+              285
+            ],
+            "text": "Bitcoin"
+          },
+          {
+            "indices": [
+              286,
+              294
+            ],
+            "text": "BTCNews"
+          },
+          {
+            "indices": [
+              295,
+              302
+            ],
+            "text": "Crypto"
+          }
+        ],
+        "symbols": [
+          {
+            "indices": [
+              252,
+              256
+            ],
+            "text": "BTC"
+          },
+          {
+            "indices": [
+              262,
+              269
+            ],
+            "text": "BTCUSD"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null,
+      "article": null
+    }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHRTyzOoXUMkKAAIc_JNPPttAsQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdGNm3VcAnEAoABh0Y2bdVv9jwCwAHAAAA8EVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFCUWMvSk5QUHR0QXNSMEVTT3lDRnFEU0hQNnBzYTlXUUFRZEE0WVdLcHNRT2gwVThzenFGMURKSFFVeHVYWmJzVElkRFdMaFExb2hYQjBSVnc4UGxsQ3FIUkhiZkFzWGNkZ2RBYnBQK05lUWtCMElyeWUrR3ZGWkhRckpadnVid0RJZERWS1JadGNnb3h6OTdCZ2syM0RnSFFHUEdsMGJBVXdkQWI0RWZ0dVJFaDBCYmVGd2x1RUFIUVlWMGtLWElhRWRFUm5HUVZ1QWNCMFVocCszR3ZGNwAA"
+}

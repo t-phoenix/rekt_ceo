@@ -1,0 +1,127 @@
+{
+  "day": 5,
+  "week": "campaign-week-01",
+  "lane": "C",
+  "creative_lane": "C",
+  "concept_id": "vibes-dont-verify-split-v1",
+  "layout": "memetic-split",
+  "selected_form": "split_verdict",
+  "selection_reason": "Contrast hook + comment bait + quote line beat all other forms; fresh vs Day 2 ritual and Day 3 culture-stamp; Angry-Wicked pair on hand.",
+  "form_options": [
+    {
+      "form": "meme_led_frame",
+      "scores": {
+        "pattern_interrupt": 2,
+        "dwell": 1,
+        "quote_rt": 2,
+        "comment_bait": 1,
+        "show_up_clarity": 1,
+        "vision_fit": 1,
+        "asset_fit": 2,
+        "freshness": 1
+      },
+      "total": 11,
+      "note": "Strong stop, weaker 'which side' interact"
+    },
+    {
+      "form": "poster_led_stage",
+      "scores": {
+        "pattern_interrupt": 1,
+        "dwell": 2,
+        "quote_rt": 1,
+        "comment_bait": 1,
+        "show_up_clarity": 2,
+        "vision_fit": 2,
+        "asset_fit": 1,
+        "freshness": 1
+      },
+      "total": 11,
+      "note": "Clear show-up, less CT interrupt for this hook"
+    },
+    {
+      "form": "split_verdict",
+      "scores": {
+        "pattern_interrupt": 2,
+        "dwell": 2,
+        "quote_rt": 2,
+        "comment_bait": 2,
+        "show_up_clarity": 2,
+        "vision_fit": 2,
+        "asset_fit": 2,
+        "freshness": 2
+      },
+      "total": 16,
+      "note": "Winner — dialectic matches 'vibes vs missions'"
+    },
+    {
+      "form": "receipt_ticket",
+      "scores": {
+        "pattern_interrupt": 1,
+        "dwell": 2,
+        "quote_rt": 1,
+        "comment_bait": 0,
+        "show_up_clarity": 2,
+        "vision_fit": 2,
+        "asset_fit": 1,
+        "freshness": 2
+      },
+      "total": 11,
+      "note": "Save for Day 7 season receipts"
+    },
+    {
+      "form": "evidence_board",
+      "scores": {
+        "pattern_interrupt": 1,
+        "dwell": 2,
+        "quote_rt": 2,
+        "comment_bait": 1,
+        "show_up_clarity": 1,
+        "vision_fit": 2,
+        "asset_fit": 1,
+        "freshness": 2
+      },
+      "total": 12,
+      "note": "Flagship energy; slower for daily contrast hook"
+    }
+  ],
+  "engagement_hooks": {
+    "stop": "Split faces + Impact punch VIBES DON'T VERIFY",
+    "stay": "Second panel MISSIONS DO + two soft facts",
+    "interact": "Which side are you — GM theater or board?",
+    "cta": "Show up → https://www.rektceo.club/launch"
+  },
+  "brand_budget": ["adpr_frame", "rekt_logo"],
+  "vision_whisper": "every holder is CEO — not exit liquidity for vibes",
+  "cd_thesis": "Vibes/GM theater vs finishing missions on the board. Humor is the contrast; campaign truth is show-up without XP.",
+  "job": "Drive /launch → Live Campaigns (verify when eligible) via quoteable savage take.",
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "chip_secondary": "BOARD",
+  "brand_mark": "REKT CEO",
+  "punch_top": "VIBES DON'T VERIFY",
+  "punch_bottom": "MISSIONS DO",
+  "panels": {
+    "left": { "label": "VIBES", "micro": "gm forever" },
+    "right": { "label": "MISSIONS", "micro": "open the board" }
+  },
+  "key_points": [
+    "board leaves receipts",
+    "season > mood boards"
+  ],
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker_left": "assets/sticker-vibes.png",
+    "sticker_right": "assets/sticker-missions.png",
+    "badge": "assets/rekt-badge-220.png",
+    "frame": "assets/frame-01.png",
+    "sticker_left_source": "rekt_brandify/.../Angry - Wicked/Homer angry.jpg",
+    "sticker_right_source": "rekt_brandify/.../Angry - Wicked/John Wick.jpg"
+  },
+  "constraints": [
+    "No XP numbers",
+    "No /launch UI screenshot",
+    "Max 3 brand signals (using 2)",
+    "CTA in post text only"
+  ],
+  "output": "memetic-poster.png"
+}

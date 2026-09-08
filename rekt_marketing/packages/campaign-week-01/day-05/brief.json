@@ -1,0 +1,23 @@
+{
+  "day": 5,
+  "week": "campaign-week-01",
+  "theme": "Live campaigns as proof of work",
+  "loop": "live_campaigns",
+  "creative_lane": "C",
+  "selected_form": "split_verdict",
+  "layout": "memetic-split",
+  "format": "memetic_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "Vibes don't verify.",
+  "body": "Vibes don't verify.\n\nAnyone can type GM.\nThe season is for people who open the board and finish what's on it.\n\nMissions > mood boards.\nEvery holder is CEO — not exit liquidity for vibes.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Missions > mood boards. → /launch",
+  "visual_concept": "Lane C split_verdict — Homer wojak-eyes (VIBES/gm forever) vs John Wick laser-eyes (MISSIONS/open the board). Punch: VIBES DON'T VERIFY / MISSIONS DO. ADPR frame + REKT seal.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-08T13:50:00.000Z"
+}

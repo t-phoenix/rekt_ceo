@@ -1,0 +1,43 @@
+# rekt_marketing — local / heavy / secrets (never push)
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Composer / tool scratch
+**/.poster-artboard.html
+**/.caption-job-*.json
+**/.dl-*.png
+**/tmp/
+**/*.tmp
+
+# Intermediate Brandify output (final creatives: meme.png / poster.png / memetic-poster.png)
+packages/**/branded.png
+
+# Heavy agency archive (local only — use brand/canon for production assets)
+brand/archive/
+
+# Huge motion / keynote masters (if ever outside archive)
+brand/**/*.mp4
+brand/**/*.key
+brand/**/*.pptx
+brand/**/*Showreel*
+brand/**/*showreel*
+
+# Optional: keep research screenshots local if they bloat PRs (summary + corpus stay tracked)
+# research/rekt-stories/screenshots/
+# research/rekt-stories/raw/
+
+# Playwright / caches
+playwright-report/
+test-results/
+.cache/

@@ -1,0 +1,56 @@
+{
+  "day": 3,
+  "week": "campaign-week-01",
+  "lane": "B",
+  "creative_lane": "B",
+  "layout": "culture-stamp",
+  "concept_id": "culture-engine-stamp-v1",
+  "cd_thesis": "Daily X Mission reframed as culture contribution. Pink stamp board (not Day 2 gold ritual). Clown Wojak = drafts forever, never posts — the anti-hero of the timeline.",
+  "job": "Make people attach/ship a meme today → /launch Daily X Mission. Asset can double as the culture they post.",
+  "vs_day_02": [
+    "Pink-forward hero + square 1:1 attach canvas vs gold centered 4:5 ritual",
+    "Diagonal slash + corner brackets vs thin gold double frame",
+    "Horizontal 01/02/03 recipe cards vs vertical teal bullets",
+    "Lower stage: stacked ship lines + Clown Wojak panel vs corner Monkas",
+    "Happy-glass brand accent + dashed CULTURE stamp"
+  ],
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "chip_secondary": "CULTURE",
+  "brand_mark": "REKT CEO",
+  "kicker": "the culture engine",
+  "headline": "POST IT.",
+  "support": "or the timeline didn't happen",
+  "stamp_line": "culture ≠ quest log",
+  "closing_line": "make it · ship it · leave a receipt",
+  "closing_lines": ["make it", "ship it", "leave a receipt"],
+  "key_points": [
+    "one punchline",
+    "one image",
+    "mention the room"
+  ],
+  "sticker_caption": "still in drafts…",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-clown-wojak-cut.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-180.png",
+    "sticker_source": "rekt_brandify/brand_assets/meme_templates/Funny - Not funny/Clown Wojak.jpg",
+    "sticker_why": "Clown Wojak = bookmarking lurker with 47 drafts who never ships. Maps to Day 3 'post the culture' beat."
+  },
+  "palette": {
+    "navy": "#0D0E1A",
+    "gold": "#F5C518",
+    "pink": "#E8307A",
+    "teal": "#4DBFBF",
+    "offwhite": "#F5F5F0"
+  },
+  "constraints": [
+    "No XP numbers",
+    "No /launch UI screenshot",
+    "Max 3 key points",
+    "Must feel visually distinct from Day 2 ritual layout",
+    "CTA URL quiet footer only"
+  ],
+  "output": "poster.png"
+}

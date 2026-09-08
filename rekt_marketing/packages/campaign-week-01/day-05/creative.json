@@ -1,0 +1,29 @@
+{
+  "lane": "C",
+  "poster": {
+    "path": "packages/campaign-week-01/day-05/memetic-poster.png",
+    "brief": "packages/campaign-week-01/day-05/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "memetic-split",
+    "selected_form": "split_verdict",
+    "selection_reason": "Contrast hook + comment bait + quote line beat all other forms; fresh vs Day 2 ritual and Day 3 culture-stamp; Angry-Wicked pair on hand.",
+    "engagement_hooks": {
+      "stop": "Split faces + Impact punch VIBES DON'T VERIFY",
+      "stay": "Second panel MISSIONS DO + two soft facts",
+      "interact": "Which side are you — GM theater or board?",
+      "cta": "Show up → https://www.rektceo.club/launch"
+    },
+    "brand_budget": [
+      "adpr_frame",
+      "rekt_logo"
+    ],
+    "generated_at": "2026-09-08T13:51:55.779Z",
+    "headline": "VIBES DON'T VERIFY",
+    "support": "MISSIONS DO",
+    "key_points": [
+      "board leaves receipts",
+      "season > mood boards"
+    ],
+    "concept_id": "vibes-dont-verify-split-v1"
+  }
+}

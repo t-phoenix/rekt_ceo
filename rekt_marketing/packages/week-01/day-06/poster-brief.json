@@ -1,0 +1,123 @@
+{
+  "day": 6,
+  "week": "week-01",
+  "lane": "C",
+  "creative_lane": "C",
+  "concept_id": "show-up-receipts-ticket-v1",
+  "layout": "receipt-ticket",
+  "selected_form": "receipt_ticket",
+  "selection_reason": "Hook is literally 'keep receipts' — format IS the joke+info. Fresh vs Day 5 split. Harvest clarity high without XP chrome.",
+  "form_options": [
+    {
+      "form": "meme_led_frame",
+      "scores": {
+        "pattern_interrupt": 2,
+        "dwell": 1,
+        "quote_rt": 2,
+        "comment_bait": 1,
+        "show_up_clarity": 1,
+        "vision_fit": 1,
+        "asset_fit": 2,
+        "freshness": 1
+      },
+      "total": 11,
+      "note": "Strong meme day, weaker 'receipts' object metaphor"
+    },
+    {
+      "form": "poster_led_stage",
+      "scores": {
+        "pattern_interrupt": 1,
+        "dwell": 2,
+        "quote_rt": 1,
+        "comment_bait": 1,
+        "show_up_clarity": 2,
+        "vision_fit": 2,
+        "asset_fit": 2,
+        "freshness": 1
+      },
+      "total": 12,
+      "note": "Clear show-up; less quote-object energy"
+    },
+    {
+      "form": "split_verdict",
+      "scores": {
+        "pattern_interrupt": 2,
+        "dwell": 2,
+        "quote_rt": 2,
+        "comment_bait": 2,
+        "show_up_clarity": 2,
+        "vision_fit": 1,
+        "asset_fit": 2,
+        "freshness": 0
+      },
+      "total": 13,
+      "note": "🔥/💀 sides fit — vetoed freshness (Day 5 was split)"
+    },
+    {
+      "form": "receipt_ticket",
+      "scores": {
+        "pattern_interrupt": 2,
+        "dwell": 2,
+        "quote_rt": 2,
+        "comment_bait": 2,
+        "show_up_clarity": 2,
+        "vision_fit": 2,
+        "asset_fit": 2,
+        "freshness": 2
+      },
+      "total": 16,
+      "note": "Winner — receipt object = theme + harvest CTA"
+    },
+    {
+      "form": "evidence_board",
+      "scores": {
+        "pattern_interrupt": 1,
+        "dwell": 2,
+        "quote_rt": 2,
+        "comment_bait": 1,
+        "show_up_clarity": 1,
+        "vision_fit": 2,
+        "asset_fit": 1,
+        "freshness": 2
+      },
+      "total": 12,
+      "note": "Quote essay energy; slower for challenge bait"
+    }
+  ],
+  "engagement_hooks": {
+    "stop": "Off-white ticket object on navy + Impact KEEP RECEIPTS",
+    "stay": "Monkas stamp + line items (show-up / missions / timeline)",
+    "interact": "Quote with last thing you finished · 🔥 vs 💀 in replies",
+    "cta": "Complete the mission — Show up → https://www.rektceo.club/launch"
+  },
+  "brand_budget": ["rekt_logo", "happy_glass"],
+  "vision_whisper": "culture compounds for people who show up — not bookmarks",
+  "cd_thesis": "Show-up economy as a stamped season receipt. Sweat Monkas almost runs; the ticket says stay and leave a receipt.",
+  "job": "Primary culture-week harvest → /launch via quote challenge.",
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "WEEK 01",
+  "brand_mark": "REKT CEO",
+  "headline": "KEEP RECEIPTS.",
+  "support": "the ones who make it show up daily",
+  "sticker_caption": "almost lurked…",
+  "key_points": [
+    "daily show-up",
+    "missions done",
+    "timeline receipts",
+    "not bookmarks"
+  ],
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-sweat.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-160.png",
+    "sticker_source": "rekt_brandify/.../Sweat - Run away/Pepe.jpg"
+  },
+  "constraints": [
+    "No XP / farm language",
+    "No UI screenshot",
+    "Max 3 brand signals (using 2)",
+    "CTA in post text only"
+  ],
+  "output": "memetic-poster.png"
+}

@@ -1,0 +1,24 @@
+{
+  "day": 6,
+  "week": "week-01",
+  "theme": "Show-up economy (missions without saying campaign)",
+  "vertical": "launch-hub",
+  "product_hint": "launch-hub",
+  "creative_lane": "C",
+  "selected_form": "receipt_ticket",
+  "layout": "receipt-ticket",
+  "format": "challenge_quote",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "The ones who make it keep receipts.",
+  "body": "The ones who make it keep receipts.\n\nNot vibes. Not \"I'll join later.\"\nDaily show-up. Missions done. Timeline receipts.\n\nQuote this with the last thing you actually finished this week —\nthen prove you're not just a lurker with a bullish bio.\n\nComplete the mission — Show up → https://www.rektceo.club/launch",
+  "discord_tg": "Keep receipts. Show up daily. Missions > bookmarks.\n→ https://www.rektceo.club/launch",
+  "visual_concept": "Lane C receipt_ticket — off-white season receipt, Monkas sweat stamp 'almost lurked…', line items for show-up economy. REKT seal + happy-glass.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Complete the mission — Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-08T14:00:00.000Z"
+}

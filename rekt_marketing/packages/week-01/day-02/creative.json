@@ -1,0 +1,56 @@
+{
+  "template": {
+    "id": "dumb-genius-brainlet-7",
+    "name": "Brainlet 7",
+    "category": "Dumb - Genius",
+    "filename": "Brainlet 7.jpg",
+    "relativePath": "Dumb - Genius/Brainlet 7.jpg"
+  },
+  "dryRun": false,
+  "brandify": {
+    "sessionId": "135dc8b1-3446-41b9-9065-40111321fef7",
+    "generatedImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/generated/9d48c954-407d-4d15-bfe7-9084d79888ab.png",
+    "engineUsed": "flux-2-pro",
+    "originalImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/uploads/1e2b421b-5f1d-4d0d-8ff1-819805d23ec3/cmo-tpl-eeee601c-d6d7-41ce-a4c0-cfc70680380c.jpg"
+  },
+  "caption": {
+    "top_text": "BAGS AREN'T A PERSONALITY",
+    "bottom_text": "THEY'RE A RECEIPT",
+    "humor_tag": "teach_twist",
+    "reason": "Day 2 closer — story vs rails",
+    "source": "editorial_day02_hook",
+    "note": "Reburned with Pillow+Impact for readable on-image captions",
+    "options": [
+      {
+        "top_text": "BOUGHT THE STORY",
+        "bottom_text": "SKIPPED THE CHART",
+        "humor_tag": "teach_twist",
+        "reason": "Day 2 closer — story vs rails"
+      },
+      {
+        "top_text": "BAGS AREN'T A PERSONALITY",
+        "bottom_text": "THEY'RE A RECEIPT",
+        "humor_tag": "unpopular",
+        "reason": "Primary hook as meme text"
+      },
+      {
+        "top_text": "TIMELINE SAID APE",
+        "bottom_text": "BRAIN SAID OKAY",
+        "humor_tag": "savage",
+        "reason": "Brainlet energy on-template"
+      }
+    ],
+    "run_id": null
+  },
+  "week": "week-01",
+  "day": 2,
+  "generated_at": "2026-09-06T17:23:15.859Z",
+  "caption_editorial_at": "2026-09-06T17:24:28.125Z",
+  "meme": {
+    "path": "packages/week-01/day-02/meme.png",
+    "captionsBurned": true,
+    "top_text": "BAGS AREN'T A PERSONALITY",
+    "bottom_text": "THEY'RE A RECEIPT",
+    "updated_at": "2026-09-06T19:07:18.561Z"
+  }
+}

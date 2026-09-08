@@ -1,0 +1,46 @@
+{
+  "day": 4,
+  "week": "week-01",
+  "theme": "Live trend / news reactive",
+  "vertical": "news",
+  "product_hint": "memes",
+  "format": "reactive_meme",
+  "intensity": "savage",
+  "audience": "ct",
+  "template_category": "WTF",
+  "template_keywords": [
+    "wtf",
+    "shocked",
+    "news",
+    "timeline"
+  ],
+  "hook": "CT discovers yet another 'this time is different' candle — and somehow CT is still surprised.",
+  "body": "CT discovers yet another 'this time is different' candle\n\nEvery cycle recycles the same cope — the edge is extracting one rule, not one more essay.\n\nShocked face watching the same movie with a new title card\n\nThe move isn't to scream louder than the timeline.\nIt's to turn the noise into a punchline people actually remember.\n\nQuote this with your take, then Make yours → https://www.rektceo.club/memes",
+  "alt_reply": "",
+  "discord_tg": "CT discovers yet another 'this time is different' candle — Every cycle recycles the same cope — the edge is extracting one rule, not one more essay.. One joke > one essay.\n→ https://www.rektceo.club/memes",
+  "visual_concept": "Shocked face watching the same movie with a new title card\n\nWTF / Angry-Wicked depending on inject `emotion_category`. Reactive face, ambient brand.",
+  "caption_context": "CT discovers yet another 'this time is different' candle — Shocked face watching the same movie with a new title card. CT reactive savage.",
+  "cta": {
+    "template_id": "quote_energy",
+    "label": "Make yours",
+    "url": "https://www.rektceo.club/memes",
+    "line": "Quote this with your take, then Make yours → https://www.rektceo.club/memes"
+  },
+  "inject": {
+    "kind": "trend",
+    "path": "inbox/trends/2026-09-05-example-this-time-is-different.md",
+    "headline": "CT discovers yet another 'this time is different' candle",
+    "why_it_matters": "Every cycle recycles the same cope — the edge is extracting one rule, not one more essay.",
+    "meme_angle": "Shocked face watching the same movie with a new title card",
+    "emotion_category": "WTF"
+  },
+  "override": null,
+  "skip_generate": false,
+  "idea": {
+    "title": "CT discovers yet another 'this time is different' candle — and somehow CT is still surprised.",
+    "suggested_day": 4,
+    "angle": "CT discovers yet another 'this time is different' candle — Shocked face watching the same movie with a new title card. CT reactive savage.",
+    "cta": "https://www.rektceo.club/memes"
+  },
+  "generated_at": "2026-09-05T17:12:26.400Z"
+}

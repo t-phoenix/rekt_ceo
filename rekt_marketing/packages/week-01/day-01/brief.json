@@ -1,0 +1,39 @@
+{
+  "day": 1,
+  "week": "week-01",
+  "theme": "Rekt → CEO origin (story earn)",
+  "vertical": "culture-rekt",
+  "product_hint": "memes",
+  "format": "hero_meme",
+  "intensity": "savage",
+  "audience": "ct",
+  "template_category": "Sad - Oof - Lose",
+  "template_keywords": [
+    "rekt",
+    "sad",
+    "bags",
+    "cope"
+  ],
+  "hook": "Stop calling it unlucky. You got rekt. Own the chapter.",
+  "body": "Stop calling it unlucky. You got rekt. Own the chapter.\n\nThe ones who make it past the dump aren't the ones who never lost —\nthey're the ones who turned the loss into a look, a laugh, and a next move.\n\nRekt to CEO isn't a slogan. It's a refusal to stay stuck in the screenshot.\n\nMake yours → https://www.rektceo.club/memes",
+  "alt_reply": "Trust your gut. Back yourself. Enjoy the ride — even when the ride is ugly.",
+  "discord_tg": "Got rekt? Own the chapter. Then make the timeline remember you for the punchline, not the dump.\n→ https://www.rektceo.club/memes",
+  "visual_concept": "Character mid-loss / oof energy, subtle brand marks, no text on image. Mood: sad but about to stand up — not despair porn.",
+  "caption_context": "Rekt bags to CEO energy — loss chapter, not permanent identity. Savage CT, short top/bottom.",
+  "cta": {
+    "template_id": "ugc_make",
+    "label": "Make yours",
+    "url": "https://www.rektceo.club/memes",
+    "line": "Make yours → https://www.rektceo.club/memes"
+  },
+  "inject": null,
+  "override": null,
+  "skip_generate": false,
+  "idea": {
+    "title": "Stop calling it unlucky. You got rekt. Own the chapter.",
+    "suggested_day": 1,
+    "angle": "Rekt bags to CEO energy — loss chapter, not permanent identity. Savage CT, short top/bottom.",
+    "cta": "https://www.rektceo.club/memes"
+  },
+  "generated_at": "2026-09-06T09:29:19.502Z"
+}

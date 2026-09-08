@@ -1,0 +1,40 @@
+{
+  "day": 3,
+  "week": "week-01",
+  "theme": "Identity > anon cope",
+  "vertical": "pfp-identity",
+  "product_hint": "pfp",
+  "format": "hero_meme",
+  "intensity": "savage",
+  "audience": "ct",
+  "template_category": "Yes - Win - Love",
+  "template_keywords": [
+    "win",
+    "love",
+    "yes",
+    "flex",
+    "face"
+  ],
+  "hook": "CT reads your PFP before your bio. Always has.",
+  "body": "CT reads your PFP before your bio. Always has.\n\nYou can stay a silhouette in the replies —\nor look like you actually live on this timeline.\n\nIdentity > anon cope.\nFace of the movement > lurker energy.\n\nProve it — Claim the face → https://www.rektceo.club/pfp",
+  "alt_reply": "You don't need a whitepaper on your forehead. You need a look that says you meant to be here.",
+  "discord_tg": "PFP before bio. Identity > anon cope.\n→ https://www.rektceo.club/pfp",
+  "visual_concept": "Win/love/yes energy — celebration of belonging. Subtle brand. No mint text on image.",
+  "caption_context": "Identity over anon cope. Face of the movement. Savage short.",
+  "cta": {
+    "template_id": "challenge",
+    "label": "Claim the face",
+    "url": "https://www.rektceo.club/pfp",
+    "line": "Prove it — Claim the face → https://www.rektceo.club/pfp"
+  },
+  "inject": null,
+  "override": null,
+  "skip_generate": false,
+  "idea": {
+    "title": "CT reads your PFP before your bio. Always has.",
+    "suggested_day": 3,
+    "angle": "Identity over anon cope. Face of the movement. Savage short.",
+    "cta": "https://www.rektceo.club/pfp"
+  },
+  "generated_at": "2026-09-06T19:09:08.054Z"
+}
