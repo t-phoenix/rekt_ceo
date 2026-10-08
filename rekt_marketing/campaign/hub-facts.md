@@ -43,7 +43,12 @@ So growth posts that earn a follow are not vanity — they unlock the hub.
 | Make meme | https://www.rektceo.club/memes |
 | Discord | https://discord.gg/tzUrNgehZd |
 
+## Season stake (copy source of truth)
+**1,000,000 $CEO** Season 1 chest — full framing in [`season-prize.md`](season-prize.md).
+
+Soft names for posts: season chest · bag on the board · 1M $CEO · up for the ones who leave receipts.
+
 ## Language rules for campaign week
-**Do say:** show up · clock in · keep receipts · missions · the ones who meme daily · unlock the board  
-**Don't say as hero:** farm XP · airdrop · free money · join our campaign · grind tasks for rewards  
+**Do say:** show up · clock in · keep receipts · missions · the ones who meme daily · unlock the board · season chest · 1M $CEO  
+**Don't say as hero:** farm XP · airdrop · free money · join our campaign · grind tasks for rewards · complete quests for tokens  
 **CTA label:** `Show up → https://www.rektceo.club/launch`

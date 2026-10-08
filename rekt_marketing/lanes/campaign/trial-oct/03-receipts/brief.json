@@ -1,0 +1,23 @@
+{
+  "layout": "receipt-hero",
+  "frame": "both",
+  "kicker": "TOP 5",
+  "mark": "$50 TRIAL",
+  "brand": "REKT CEO",
+  "hero": "RECEIPTS",
+  "sub": "The board does not pay speeches.",
+  "stamps": [
+    { "t": "Clock in", "d": "A quiet day still counts." },
+    { "t": "Post the meme", "d": "Tag @rekt_ceo. Link or it didn’t happen." },
+    { "t": "Bring one", "d": "One open code. One friend who finishes." }
+  ],
+  "sticker_caption": "receipts speak louder",
+  "footer": "rektceo.club/launch · this month only",
+  "badge": "../../../shared/rekt-logo.png",
+  "sticker": "assets/meme-branded.png",
+  "brandify": {
+    "template_id": "yes-win-love-he-is-speaking-the-language-of-the-gods",
+    "thesis": "Gods language = board truth / receipts speak louder than speeches"
+  },
+  "output": "poster.png"
+}

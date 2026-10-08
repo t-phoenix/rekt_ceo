@@ -1,0 +1,23 @@
+{
+  "layout": "crew-spotlight",
+  "frame": "both",
+  "kicker": "BRING ONE",
+  "mark": "3 LIVE CODES",
+  "brand": "REKT CEO",
+  "hero": "TAG THEM",
+  "sub": "Your invite codes are already on the hub. Unused is the same as shy.",
+  "keys": [
+    { "t": "Open /launch", "d": "Invite Codes · grab one still open" },
+    { "t": "Tag the friend", "d": "Name them. Don’t bury the code." },
+    { "t": "They finish the gate", "d": "Wallet · follow @rekt_ceo · code lands" }
+  ],
+  "sticker_tag": "CREW",
+  "footer": "Codes live in the hub — not in this image",
+  "badge": "../../../shared/rekt-logo.png",
+  "sticker": "assets/meme-branded.png",
+  "brandify": {
+    "template_id": "yes-win-love-hey-king-you-dropped-this",
+    "thesis": "King drop = handing someone their invite — character offers the key"
+  },
+  "output": "poster.png"
+}

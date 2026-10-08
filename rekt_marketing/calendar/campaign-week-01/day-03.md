@@ -5,6 +5,7 @@ day: 3
 week: campaign-week-01
 theme: Post the culture (Daily X Mission)
 loop: daily_x_mission
+stake_beat: whisper
 creative_lane: B
 layout: culture-stamp
 # note: was Lane A in first draft; shipped as attachable culture-stamp poster
@@ -17,7 +18,7 @@ cta_url: https://www.rektceo.club/launch
 ```
 
 ## Objective
-Make the Daily X Mission feel like **culture contribution**, not a task. This meme is designed to be the one they attach.
+Make the Daily X Mission feel like **culture contribution**, not a task. This meme is designed to be the one they attach. Whisper: culture posts are how you leave receipts toward the season chest.
 
 ## Value
 Meme literacy tip + invitation to ship one today.
@@ -33,6 +34,7 @@ One punchline. One image. Mention the room.
 That's how a season gets a face — not how a quest log gets cleared.
 
 Make it. Ship it. Leave a receipt.
+The bag on the board isn’t for draft folders.
 
 Show up → https://www.rektceo.club/launch  
 (Meme studio if you need the forge → https://www.rektceo.club/memes)
@@ -41,7 +43,7 @@ Show up → https://www.rektceo.club/launch
 Optional: tag friends who actually meme · `#RektCEO` once, max.
 
 ## Discord / TG
-Ship one punchline today. Board: /launch
+Ship one punchline today. Receipts > drafts. Board: /launch
 
 ## Creative brief (Lane B — culture-stamp poster)
 ```
@@ -54,6 +56,7 @@ Stamp: culture ≠ quest log
 Recipe cards: one punchline · one image · mention the room
 Sticker: Clown Wojak top-right + “still in drafts…”
 Badge + happy-glass bottom-left · footer rektceo.club/launch
+No prize number on the stamp — culture leads.
 ```
 Output: `packages/campaign-week-01/day-03/poster.png`  
 Compose: `node scripts/compose-campaign-poster.mjs --day 3`  

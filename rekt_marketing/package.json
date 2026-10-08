@@ -12,7 +12,16 @@
     "week:dry": "node scripts/generate-week.mjs --dry-run",
     "export": "node scripts/export-posts.mjs",
     "poster": "node scripts/compose-campaign-poster.mjs",
+    "poster:sticker": "node scripts/prepare-poster-sticker.mjs",
     "research:rekt-stories": "node scripts/research-rekt-stories.mjs",
-    "research:screenshots": "node scripts/screenshot-rekt-stories.mjs"
+    "research:screenshots": "node scripts/screenshot-rekt-stories.mjs",
+    "auth:x": "node scripts/publish/auth-x.mjs",
+    "auth:linkedin": "node scripts/publish/auth-linkedin.mjs",
+    "publish:status": "node scripts/publish/status.mjs",
+    "publish:preview": "node scripts/publish/preview.mjs",
+    "publish:x": "node scripts/publish/x.mjs",
+    "publish:linkedin": "node scripts/publish/linkedin.mjs",
+    "publish:mark": "node scripts/publish/mark.mjs",
+    "publish:telegram": "node scripts/publish/telegram.mjs"
   }
 }

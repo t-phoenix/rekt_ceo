@@ -2,6 +2,8 @@
 
 Three creative lanes for campaign week. All must feel **designed**, not “AI dumped a poster.”
 
+Season stake copy: [`season-prize.md`](season-prize.md) — **1M $CEO** Season 1 chest (whisper → named → full across the week).
+
 ## Lane A — Brandified meme (existing pipeline)
 Same as culture week: pick template → Brandify → burn Impact captions.  
 Best for: scroll-stoppers, quote bait, Daily X Mission energy.

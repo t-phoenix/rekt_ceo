@@ -1,0 +1,18 @@
+{
+  "pipeline": "prepare-poster-sticker.mjs",
+  "template_id": "yes-win-love-thank-you-random-citizen",
+  "brandify": {
+    "sessionId": "0090e9ff-26e3-460f-8b2a-048a3e65fab8",
+    "engineUsed": "flux-2-pro",
+    "generatedImageUrl": "https://wgunica1uhl5nijm.public.blob.vercel-storage.com/generated/0ccae346-aa44-4ac3-a7df-8620781fbc9c.png"
+  },
+  "happy_glass": {
+    "cx": 0.505,
+    "cy": 0.255,
+    "w": 0.36,
+    "opacity": 0.92,
+    "tilt": -1
+  },
+  "prepared_at": "2026-09-24T00:00:00.000Z",
+  "note": "Full x402 Brandify after AgentCash top-up; DATABASE_URL skipped for local session persist"
+}

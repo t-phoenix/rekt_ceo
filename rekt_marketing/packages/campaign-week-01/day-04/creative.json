@@ -1,0 +1,23 @@
+{
+  "lane": "B",
+  "poster": {
+    "path": "packages/campaign-week-01/day-04/poster.png",
+    "brief": "packages/campaign-week-01/day-04/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "unlock-door",
+    "selected_form": null,
+    "selection_reason": null,
+    "engagement_hooks": null,
+    "brand_budget": null,
+    "generated_at": "2026-09-11T19:19:34.787Z",
+    "headline": "UNLOCK THE BOARD",
+    "support": "follow · link · clock in",
+    "sticker_caption": "not a lurker.",
+    "key_points": [
+      "follow",
+      "link",
+      "clock in"
+    ],
+    "concept_id": "unlock-the-board-door-v1"
+  }
+}

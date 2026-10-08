@@ -1,0 +1,23 @@
+{
+  "day": 2,
+  "week": "campaign-week-02",
+  "theme": "Live missions still beat vibes",
+  "loop": "live_campaigns",
+  "stake_beat": "soft_named",
+  "creative_lane": "B",
+  "layout": "board-pulse",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "The board didn't go quiet just because your timeline did.",
+  "body": "The board didn't go quiet just because your timeline did.\n\nMissions are still up.\nReceipts still count.\nOpinions still don't unlock anything.\n\nIf you opened the door last week —\nfinish what's on the board this week.\n\nSeason chest: 1M $CEO for the ones who leave receipts.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Board still live. Missions > mood. 1M $CEO season chest. → /launch",
+  "visual_concept": "board-pulse — pink radar rings, BOARD STILL LIVE, worth-it sticker, soft 1M chip.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-14T07:35:00.000Z"
+}

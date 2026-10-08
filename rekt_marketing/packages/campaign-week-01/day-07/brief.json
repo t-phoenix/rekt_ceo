@@ -1,0 +1,23 @@
+{
+  "day": 7,
+  "week": "campaign-week-01",
+  "theme": "Season receipts + invite energy",
+  "loop": "invite_leaderboard",
+  "stake_beat": "full",
+  "creative_lane": "B",
+  "layout": "crew-receipts",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "Seasons don't remember lurkers.",
+  "body": "Seasons don't remember lurkers.\n\nThey remember the crew that clocked in,\nmemed when it was quiet,\nand opened the door for the next one.\n\nSeason 1 chest: 1,000,000 $CEO —\nup for the ones who leave receipts, not opinions.\n\nBring the crew. Keep the receipts.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Bring the crew. 1M $CEO season chest. Keep the receipts. → /launch",
+  "visual_concept": "Lane B crew-receipts — gold+pink bars, BRING THE CREW, stake line 1,000,000 $CEO, dual Yes-Win faces flanking REKT badge.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-13T08:50:00.000Z"
+}

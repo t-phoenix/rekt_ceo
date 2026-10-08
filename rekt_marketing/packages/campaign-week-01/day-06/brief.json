@@ -1,0 +1,31 @@
+{
+  "day": 6,
+  "week": "campaign-week-01",
+  "theme": "Quote-bait into meme mission + follow",
+  "loop": "quote_plus_mission",
+  "stake_beat": "full",
+  "creative_lane": "A",
+  "layout": "quote-blank",
+  "format": "quote_blank_board",
+  "intensity": "savage",
+  "audience": "ct",
+  "template_category": "Yes - Win - Love",
+  "template_keywords": ["yes", "win", "quote", "crew"],
+  "hook": "The ones who make it…",
+  "body": "The ones who make it ___________.\n\nQuote with your real ending —\nnot the LinkedIn one.\n\nThen prove you're not just a quote guy:\nship the meme · mention the room · leave a receipt.\n\nShow up → https://www.rektceo.club/launch",
+  "alt_reply": "Best quote gets a reply from the account. No forms. No XP talk.\n\nSeason stakes (same thread): 1,000,000 $CEO Season 1 chest — for the crew that clocks in, not the quote-only accounts. Board → /launch",
+  "discord_tg": "Quote the blank. Then show up on the board. 1M $CEO season chest. → /launch",
+  "visual_concept": "quote-blank board — Impact THE ONES WHO MAKE IT + gold underline blank. King-drop sticker. Stake OFF image.",
+  "caption_context": "Quote-bait. Top energy: THE ONES WHO MAKE IT… Bottom: FINISH THE SENTENCE. Stake off-image.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "checkpoint": {
+    "reason": "Brandify blocked — AgentCash base < $0.10",
+    "fallback": "local quote-blank compose"
+  },
+  "generated_at": "2026-09-13T08:50:00.000Z"
+}

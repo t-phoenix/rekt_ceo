@@ -1,0 +1,39 @@
+{
+  "day": 2,
+  "week": "campaign-week-02",
+  "lane": "B",
+  "creative_lane": "B",
+  "layout": "board-pulse",
+  "concept_id": "board-still-live-v1",
+  "cd_thesis": "Board didn't freeze after Week 1. Missions still up. Fresh vs Day 5 vibes-split — pink pulse radar, not split faces.",
+  "job": "Drive /launch → Live Campaigns. Soft named 1M chip.",
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "chip_secondary": "1M $CEO",
+  "brand_mark": "REKT CEO",
+  "kicker": "still open",
+  "headline": "BOARD STILL LIVE",
+  "support": "missions > mood",
+  "key_points": [
+    "open board",
+    "finish one",
+    "leave receipt"
+  ],
+  "sticker_caption": "worth finishing…",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-worth.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-180.png",
+    "sticker_source": "rekt_brandify/.../Yes - Win - Love/Worth it.jpg",
+    "sticker_why": "Worth-it Yes-Win = finishing missions still pays. Maps to board-still-live."
+  },
+  "constraints": [
+    "No XP",
+    "No /launch UI screenshot",
+    "Not a Day 5 split remake",
+    "Packed — no empty flex pits",
+    "1M quiet chip only"
+  ],
+  "output": "poster.png"
+}

@@ -1,0 +1,16 @@
+{
+  "layout": "news",
+  "kicker": "REKT NEWS",
+  "mark": "PUBLIC · 2022",
+  "hero": "THE PEG LIED",
+  "sub": "UST was supposed to be a dollar. The market disagreed in public.",
+  "bits": [
+    { "k": "CLUE", "v": "A peg with no boring reserves is a story." },
+    { "k": "DO", "v": "Ask what holds the dollar up before you size the bag." },
+    { "k": "MEME", "v": "Then own the joke. Don’t let the chart own you." }
+  ],
+  "closer": "Rekt CEO starts where the screenshot ends.",
+  "footer": "History, not a call. NFA.",
+  "badge": "../../shared/rekt-logo.png",
+  "output": "poster.png"
+}

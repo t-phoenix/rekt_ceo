@@ -4,6 +4,7 @@
 .env
 .env.*
 !.env.example
+.secrets/
 
 # Dependencies
 node_modules/
@@ -15,10 +16,21 @@ Thumbs.db
 
 # Composer / tool scratch
 **/.poster-artboard.html
+**/.artboard.html
 **/.caption-job-*.json
 **/.dl-*.png
 **/tmp/
 **/*.tmp
+
+# Brandify pipeline intermediates (regenerate via brandify-chars / prepare-poster-sticker)
+**/assets/sticker-src*
+**/assets/brandify-meta.json
+**/brandify-run.json
+**/assets/sticker-branded.png
+
+# Lane packs: sticker.png is usually a duplicate of assets/meme-branded.png
+# Keep finals: poster.png, meme.png, memetic-poster.png, assets/meme-branded.png
+lanes/**/sticker.png
 
 # Intermediate Brandify output (final creatives: meme.png / poster.png / memetic-poster.png)
 packages/**/branded.png

@@ -10,13 +10,77 @@ _(promote to creative-system.md after 2+ confirmations)_
 3. RULE: Prefer real template-library cuts (Sweat / Wojak / Pepe) over generated characters for CT authenticity.
 4. RULE: Local HTML compose for typography-critical posters; don’t ask generative models to spell `CLOCK IN.` or the URL.
 5. RULE: No XP numbers, progress bars, or “claim” language on the image — ever.
-6. RULE: Consecutive campaign days must change **layout system**, not just headline color — use `layout` in poster-brief (`ritual` vs `culture-stamp`, etc.).
+6. RULE: Consecutive campaign days must change **layout system**, not just headline color — use `layout` in poster-brief (`ritual` vs `culture-stamp` vs `unlock-door` vs `quote-blank` vs `crew-receipts`, etc.).
+11. RULE: Quote-bait days can ship a designed `quote-blank` board when Brandify is blocked — blank must dominate; full stake stays in reply/pin.
+12. RULE: Week-closer invite days use `crew-receipts` (two faces + center badge) — never referral-% graphics or “invite for XP.”
 7. RULE: Day themes that are “the meme people attach” can ship as designed posters (Lane B) if the board itself is shareable culture — don’t force Brandify Lane A when poster energy is stronger.
 8. RULE: Never leave a tall empty region under content — shorten canvas, pack a lower stage, or grow real content into the gap (not a thin line floating in a huge box).
 9. RULE: Lane C must score all 5 forms and record `selected_form` + `selection_reason` + `engagement_hooks` before compose — never hard-lock a layout without the rubric.
 10. RULE: Lane C brand budget ≤3 signals (frame / logo / one wink). Vision from pitch stays a whisper in copy, not a deck dump on-image.
+13. RULE: Poster memes go through `prepare-poster-sticker.mjs` (Brandify x402 when funded). **Happy glasses on face/eyes only** via `glass_anchor` — never as a floating corner asset when the sticker carries the character.
+14. RULE: If AgentCash is underfunded, local-lite-brandify + face glasses still ships; re-run prep after Base top-up for full API brandify.
 
 ## Entries
+
+### 2026-09-16 — campaign-week-02 / day-03+04
+- artifacts: `day-03/poster.png` (`culture-broadcast`), `day-04/poster.png` (`spin-chamber`)
+- verdict: iterate-with-human
+- what worked:
+  - Quote/reply hooks in POST.md + poster `engagement_hooks`
+  - New layouts vs streak-rail / board-pulse
+  - Face-aligned happy glass pipeline (PIL overlay)
+- bugs / misses:
+  - Full Brandify blocked on low Base/Tempo balance — used local-lite fallback; re-run `poster:sticker` after top-up
+  - Human QA on glass placement per template (tweak `glass_anchor` if eyes miss)
+
+### 2026-09-14 — campaign-week-02 / day-01+02
+- artifacts: `day-01/poster.png` (`streak-rail`), `day-02/poster.png` (`board-pulse`)
+- verdict: iterate-with-human
+- what worked:
+  - Week 2 thesis = compound streak, not re-onboard
+  - New layouts vs entire Week 1 set
+  - Soft named 1M as quiet chip
+- bugs / misses:
+  - _(awaiting human density feedback)_
+
+### 2026-09-13 — campaign-week-01 / day-07 / bring-the-crew-receipts-v1
+- artifact: `packages/campaign-week-01/day-07/poster.png`
+- layout: `crew-receipts` (new — gold/pink bars + dual Yes-Win faces)
+- verdict: iterate-with-human
+- what worked:
+  - Full `1,000,000 $CEO` as readable stake box (not AIRDROP banner)
+  - Two-crew stage with center REKT badge
+  - Distinct from Days 2–6 layout systems
+- bugs / misses:
+  - _(awaiting human feedback)_
+
+### 2026-09-13 — campaign-week-01 / day-06 / quote-blank-finish-v1
+- artifact: `packages/campaign-week-01/day-06/meme.png`
+- layout: `quote-blank` (Brandify CHECKPOINT → local compose)
+- verdict: iterate-with-human
+- what worked:
+  - Blank underline dominates for quote RT
+  - Stake off-image (full number in reply) per calendar
+  - King-drop Yes-Win sticker maps to “best quote gets a reply”
+- bugs / misses:
+  - Brandify unpaid — optional polish after Base top-up
+- next rules:
+  - RULE: Quote-bait days can ship designed `quote-blank` when Brandify blocked
+  - RULE: Week-closer invite → `crew-receipts`, never referral-% chrome
+
+### 2026-09-12 — campaign-week-01 / day-04 / unlock-the-board-door-v1
+- artifact: `packages/campaign-week-01/day-04/poster.png`
+- layout: `unlock-door` (new Lane B system — teal threshold + gold arch)
+- verdict: iterate-with-human _(first unlock-door pass)_
+- what worked:
+  - Named stake as quiet `1M $CEO` chip (not hero)
+  - Door/keyhole via CSS geometry — no stock door photo
+  - Distinct from Day 2 ritual + Day 3 culture-stamp
+  - Morty "I'm in" + "not a lurker." micro caption
+- bugs / misses:
+  - _(awaiting human feedback)_
+- next rules:
+  - _(fill after review)_
 
 ### 2026-09-08 — week-01 / day-06 / show-up-receipts-ticket-v1
 - artifact: `packages/week-01/day-06/memetic-poster.png`

@@ -1,0 +1,59 @@
+{
+  "day": 7,
+  "week": "campaign-week-01",
+  "lane": "B",
+  "creative_lane": "B",
+  "layout": "crew-receipts",
+  "concept_id": "bring-the-crew-receipts-v1",
+  "cd_thesis": "Close the week on belonging + invites without MLM energy. Two crew faces flank REKT badge. Full stake readable but not an AIRDROP banner: 1,000,000 $CEO.",
+  "job": "Drive /launch → Invite Codes + soft season leaderboard glance. Identity: seasons remember crews.",
+  "vs_prior": [
+    "Gold+pink accent bars + dual stickers vs Day 4 single-door / Day 3 culture-stamp / Day 2 ritual",
+    "Full stake line (1,000,000 $CEO) — week closer weight",
+    "Crew stage center badge vs corner-only sticker days",
+    "No referral % / invite-for-XP chrome"
+  ],
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "brand_mark": "REKT CEO",
+  "kicker": "season closer",
+  "headline": "BRING THE CREW",
+  "support": "seasons keep receipts",
+  "stake_line": "1,000,000 $CEO",
+  "closing_line": "keep the receipts",
+  "key_points": [
+    "clock in",
+    "meme quiet days",
+    "open the door"
+  ],
+  "sticker_caption_left": "not a lone wolf",
+  "sticker_caption_right": "bring a friend",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-crew-a.png",
+    "sticker_right": "assets/sticker-crew-b.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-180.png",
+    "sticker_source_left": "rekt_brandify/.../Yes - Win - Love/Serrage de mains.jpg",
+    "sticker_source_right": "rekt_brandify/.../Yes - Win - Love/You son of a bitch I_m in Rick.jpg",
+    "sticker_why": "Handshake + Rick I'm-in = crew join energy without referral farm graphics."
+  },
+  "palette": {
+    "navy": "#0D0E1A",
+    "gold": "#F5C518",
+    "pink": "#E8307A",
+    "teal": "#4DBFBF",
+    "offwhite": "#F5F5F0"
+  },
+  "constraints": [
+    "No XP numbers",
+    "No referral % graphics",
+    "No invite for XP",
+    "No AIRDROP banner",
+    "Stake readable but not hero-screaming",
+    "Two meme faces + REKT badge — not sticker spam",
+    "Must feel visually distinct from Days 2–5 layouts",
+    "CTA URL quiet footer only"
+  ],
+  "output": "poster.png"
+}

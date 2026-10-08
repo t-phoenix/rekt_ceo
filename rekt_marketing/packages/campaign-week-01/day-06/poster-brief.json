@@ -1,0 +1,52 @@
+{
+  "day": 6,
+  "week": "campaign-week-01",
+  "lane": "A",
+  "creative_lane": "A",
+  "layout": "quote-blank",
+  "concept_id": "quote-blank-finish-v1",
+  "cd_thesis": "Quote RT bait: they finish the sentence. Humor is the blank + 'not the LinkedIn one.' Stake stays OFF image (full number in reply). Local compose — Brandify CHECKPOINT (wallet short).",
+  "job": "Max quote RTs → follow + Daily X Mission. Hero is a blank they co-author.",
+  "vs_prior": [
+    "Blank-line quote board vs Day 5 split verdict / Day 4 door",
+    "Impact headline energy without Brandify burn (AgentCash checkpoint)",
+    "Stake off-image (reply/pin) — first full-number day in thread, not on creative"
+  ],
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "brand_mark": "REKT CEO",
+  "kicker": "quote this",
+  "headline": "THE ONES WHO MAKE IT",
+  "blank_line": "_______________",
+  "support": "not the LinkedIn ending",
+  "prompt_line": "FINISH THE SENTENCE",
+  "sticker_caption": "your turn…",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-king.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-180.png",
+    "sticker_source": "rekt_brandify/brand_assets/meme_templates/Yes - Win - Love/Hey king you dropped this.jpg",
+    "sticker_why": "King drop = Yes-Win crown energy for quote winners. Maps to 'best quote gets a reply.'"
+  },
+  "palette": {
+    "navy": "#0D0E1A",
+    "gold": "#F5C518",
+    "pink": "#E8307A",
+    "teal": "#4DBFBF",
+    "offwhite": "#F5F5F0"
+  },
+  "constraints": [
+    "No XP numbers",
+    "No 1M / 1,000,000 on image — stake in reply only",
+    "No /launch UI screenshot",
+    "Blank line must dominate — they finish it",
+    "CTA URL quiet footer only"
+  ],
+  "checkpoint": {
+    "reason": "AgentCash base balance < Brandify gpt-4o ($0.10)",
+    "path": "local quote-blank compose instead of Brandify Lane A",
+    "next": "Top up Base USDC → optional re-run npm run generate -- --day 6 --week campaign-week-01"
+  },
+  "output": "meme.png"
+}

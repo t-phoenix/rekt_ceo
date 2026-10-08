@@ -1,0 +1,41 @@
+{
+  "day": 1,
+  "week": "campaign-week-02",
+  "lane": "B",
+  "creative_lane": "B",
+  "layout": "streak-rail",
+  "concept_id": "keep-the-streak-v1",
+  "cd_thesis": "Week 2 opener: one clock-in is a vibe; a streak is a receipt. Don't re-onboard — sell continuity.",
+  "job": "Drive /launch → Daily Check-In. Soft named stake as quiet chip.",
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "chip_secondary": "1M $CEO",
+  "brand_mark": "REKT CEO",
+  "kicker": "week 2",
+  "headline": "KEEP THE STREAK",
+  "support": "one day ≠ a season",
+  "streak_marks": ["D1", "D2", "D3", "D4", "D5", "D6", "D7"],
+  "streak_lit": 7,
+  "key_points": [
+    "clock in",
+    "keep quiet days",
+    "leave receipts"
+  ],
+  "sticker_caption": "almost logged off…",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-sweat.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-180.png",
+    "sticker_source": "rekt_brandify/.../Sweat - Run away/",
+    "sticker_why": "Sweat energy = almost quitting the streak. Maps to Week 2 continuity joke."
+  },
+  "constraints": [
+    "No XP counters / progress bars",
+    "No /launch UI screenshot",
+    "1M only as quiet chip",
+    "Packed layout — no tall empty flex pits",
+    "Distinct from Week 1 ritual CLOCK IN board"
+  ],
+  "output": "poster.png"
+}

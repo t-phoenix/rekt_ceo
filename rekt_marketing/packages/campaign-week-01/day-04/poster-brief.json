@@ -1,0 +1,62 @@
+{
+  "day": 4,
+  "week": "campaign-week-01",
+  "lane": "B",
+  "creative_lane": "B",
+  "layout": "unlock-door",
+  "concept_id": "unlock-the-board-door-v1",
+  "cd_thesis": "Identity unlock without KYC lecture. The board is a door — follow · link · clock in. Humor: Morty 'I'm in' for people who actually unlock. First named stake day: quiet 1M $CEO chip.",
+  "job": "Drive follow @rekt_ceo + /launch → Connect X so eligibility unlocks. Name Season 1 chest without sounding like onboarding docs.",
+  "vs_day_02": [
+    "Teal-forward threshold / arch door vs centered gold CLOCK IN ritual",
+    "Three horizontal unlock steps inside the arch vs vertical teal bullets",
+    "Quiet gold 1M $CEO chip (named stake) vs SEASON 1 only",
+    "Morty I'm-in sticker vs Monkas refresh sweat",
+    "Square 1:1 attach canvas vs 4:5 ritual"
+  ],
+  "vs_day_03": [
+    "Gold hairline door + teal accent vs pink slash culture-stamp",
+    "Unlock path steps vs culture recipe cards",
+    "Door/keyhole metaphor vs diagonal broadcast stage",
+    "Morty unlock energy vs Clown Wojak drafts"
+  ],
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "chip_secondary": "1M $CEO",
+  "brand_mark": "REKT CEO",
+  "kicker": "no essay · just the door",
+  "headline": "UNLOCK THE BOARD",
+  "support": "follow · link · clock in",
+  "key_points": [
+    "follow",
+    "link",
+    "clock in"
+  ],
+  "sticker_caption": "not a lurker.",
+  "footer": "rektceo.club/launch",
+  "assets": {
+    "sticker": "assets/sticker-im-in-cut.png",
+    "badge": "assets/rekt-badge-220.png",
+    "secondary": "assets/happy-glass-180.png",
+    "sticker_source": "rekt_brandify/brand_assets/meme_templates/Yes - Win - Love/You son of a bitch I_m in Morty.jpg",
+    "sticker_why": "Morty 'I'm in' = CT-native unlock energy. Maps to Day 4 identity door — lurkers stay outside; unlockers walk through."
+  },
+  "palette": {
+    "navy": "#0D0E1A",
+    "gold": "#F5C518",
+    "pink": "#E8307A",
+    "teal": "#4DBFBF",
+    "offwhite": "#F5F5F0"
+  },
+  "constraints": [
+    "No XP numbers",
+    "No /launch UI screenshot",
+    "No connect-wallet button mockups",
+    "No AIRDROP wordmark",
+    "1M $CEO only as quiet chip — not hero banner",
+    "Door/key metaphor via CSS geometry — no corporate stock door photo",
+    "Must feel visually distinct from Day 2 ritual and Day 3 culture-stamp",
+    "CTA URL quiet footer only"
+  ],
+  "output": "poster.png"
+}

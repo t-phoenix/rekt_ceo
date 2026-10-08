@@ -1,0 +1,26 @@
+{
+  "lane": "B",
+  "poster": {
+    "path": "packages/campaign-week-02/day-03/poster.png",
+    "brief": "packages/campaign-week-02/day-03/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "culture-broadcast",
+    "selected_form": null,
+    "selection_reason": null,
+    "engagement_hooks": [
+      "Quote: What did you ship on X this week? Link or it didn't happen.",
+      "Reply: worst post you almost sent (redact the names)."
+    ],
+    "brand_budget": null,
+    "generated_at": "2026-09-16T06:20:57.797Z",
+    "headline": "SHIP CULTURE",
+    "support": "post it or pretend you did",
+    "sticker_caption": "that post tho…",
+    "key_points": [
+      "one real post",
+      "no draft graveyard",
+      "tag the board"
+    ],
+    "concept_id": "ship-culture-again-v1"
+  }
+}

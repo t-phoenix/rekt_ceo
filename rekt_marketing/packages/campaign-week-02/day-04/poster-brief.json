@@ -1,0 +1,48 @@
+{
+  "day": 4,
+  "week": "campaign-week-02",
+  "lane": "B",
+  "creative_lane": "B",
+  "layout": "spin-chamber",
+  "concept_id": "spin-the-day-v1",
+  "cd_thesis": "Daily spin as permission slip — not casino, just one honest loop picked so you stop negotiating with yourself.",
+  "job": "Drive /launch → daily spin / pick one mission. Whisper stake.",
+  "canvas": { "width": 1080, "height": 1080 },
+  "chip": "SEASON 1",
+  "chip_secondary": "1M $CEO",
+  "brand_mark": "REKT CEO",
+  "kicker": "soft rng",
+  "headline": "SPIN THE DAY",
+  "support": "pick one loop · finish it",
+  "spin_hub": "GO",
+  "spin_highlight": 1,
+  "spin_segments": ["check-in", "mission", "quote", "crew", "board", "rest"],
+  "key_points": ["show up first", "let rng pick", "still leave receipt"],
+  "sticker_caption": "thanks rng…",
+  "footer": "rektceo.club/launch",
+  "engagement_hooks": [
+    "Reply: if the wheel landed on you — mission, quote, or check-in?",
+    "Quote: I don't need motivation. I need one honest task."
+  ],
+  "brandify": {
+    "template_id": "yes-win-love-thank-you-random-citizen",
+    "visual_target": "Rekt CEO ($CEO) — subtle gold/teal brand on shirt or badge. Keep grateful meme face clear. Poster sticker, no meme caption bars.",
+    "glass_anchor": { "cx": 0.505, "cy": 0.255, "w": 0.36, "opacity": 0.92, "tilt": -1 }
+  },
+  "assets": {
+    "sticker": "assets/sticker-spin.png",
+    "sticker_branded_rel": "assets/sticker-branded.png",
+    "sticker_source_rel": "assets/sticker-src-spin.jpg",
+    "badge": "assets/rekt-badge-220.png",
+    "happy_glass_on_face": true,
+    "glass_anchor": { "cx": 0.505, "cy": 0.255, "w": 0.36, "opacity": 0.92, "tilt": -1 },
+    "sticker_why": "Random citizen = soft daily spin energy. Brandify + blended face glasses."
+  },
+  "constraints": [
+    "No corner happy-glass decoration",
+    "No casino / airdrop copy",
+    "Wheel is soft priority picker",
+    "Brandify before compose"
+  ],
+  "output": "poster.png"
+}

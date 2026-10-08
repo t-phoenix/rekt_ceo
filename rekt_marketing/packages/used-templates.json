@@ -2,11 +2,22 @@
   "ids": [
     "sad-oof-lose-homer",
     "dumb-genius-brainlet-7",
-    "yes-win-love-sans-nom-3"
+    "yes-win-love-sans-nom-3",
+    "offend-that-shit-you-just-posted",
+    "yes-win-love-thank-you-random-citizen",
+    "yes-win-love-stonks",
+    "yes-win-love-hey-king-you-dropped-this",
+    "yes-win-love-he-is-speaking-the-language-of-the-gods",
+    "funny-not-funny-you-dropped-this"
   ],
   "byDay": {
     "day-01": "sad-oof-lose-homer",
     "day-02": "dumb-genius-brainlet-7",
-    "day-03": "yes-win-love-sans-nom-3"
+    "day-03": "offend-that-shit-you-just-posted",
+    "day-04": "yes-win-love-thank-you-random-citizen",
+    "trial-oct-01": "yes-win-love-stonks",
+    "trial-oct-02": "yes-win-love-hey-king-you-dropped-this",
+    "trial-oct-03": "yes-win-love-he-is-speaking-the-language-of-the-gods",
+    "trial-oct-04": "funny-not-funny-you-dropped-this"
   }
 }

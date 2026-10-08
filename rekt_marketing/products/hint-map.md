@@ -16,7 +16,7 @@ Full playbook: [`education/growth-0-to-2k.md`](../education/growth-0-to-2k.md)
 
 | Product | Never say | Hint language | Soft CTA label | URL |
 |---------|-----------|---------------|----------------|-----|
-| **Launch Hub / campaigns** *(primary harvest)* | "Join our campaign" / "earn XP" | missions, show up daily, the ones who keep receipts | Show up | https://www.rektceo.club/launch |
+| **Launch Hub / campaigns** *(primary harvest)* | "Join our campaign" / "earn XP" / "farm for airdrop" | missions, show up daily, season chest, 1M $CEO on the board, the ones who keep receipts | Show up | https://www.rektceo.club/launch |
 | $CEO / buy / bridge | "Buy our token" / "ape $CEO now" | bags, Base + Solana rails, "be your own CEO", rails that match how you move | Get on the rails | https://www.rektceo.club/buy-ceo |
 | AI Memes / Brandify | "Use our AI meme generator" | make it branded, turn the timeline into culture, meme literacy | Make yours | https://www.rektceo.club/memes |
 | PFP mint | "Mint our NFT" | face of the movement, identity > anon cope, look like you mean it | Claim the face | https://www.rektceo.club/pfp |

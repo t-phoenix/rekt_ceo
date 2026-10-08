@@ -1,0 +1,22 @@
+{
+  "layout": "keys-hero",
+  "frame": "both",
+  "kicker": "FOUNDER",
+  "mark": "3 OPEN",
+  "brand": "REKT CEO",
+  "hero": "THREE KEYS",
+  "sub": "One code. One wallet. Codes live in the caption — not on the art.",
+  "slots": [
+    { "n": "01", "t": "Open" },
+    { "n": "02", "t": "Open" },
+    { "n": "03", "t": "Open" }
+  ],
+  "footer": "rektceo.club/launch",
+  "badge": "../../../shared/rekt-logo.png",
+  "sticker": "assets/meme-branded.png",
+  "brandify": {
+    "template_id": "funny-not-funny-you-dropped-this",
+    "thesis": "You dropped this = founder key/token handoff — REKT chip in palm"
+  },
+  "output": "poster.png"
+}

@@ -1,0 +1,16 @@
+{
+  "layout": "info",
+  "kicker": "X402",
+  "mark": "PRODUCT",
+  "hero": "PAY PER MEME",
+  "sub": "No subscription. The wallet pays the call.",
+  "rows": [
+    { "t": "Pick", "d": "A template from the Rekt library. Face stays. Joke stays." },
+    { "t": "Brand", "d": "Gold, pink, teal. Logo in dead space. Not a watermark slab." },
+    { "t": "Pay", "d": "USDC on Base via x402. One call, one price, then the image." },
+    { "t": "Own it", "d": "Studio lives at rektceo.club/memes. The API is the same muscle." }
+  ],
+  "footer": "rektceo.club/memes",
+  "badge": "../../shared/rekt-logo.png",
+  "output": "poster.png"
+}

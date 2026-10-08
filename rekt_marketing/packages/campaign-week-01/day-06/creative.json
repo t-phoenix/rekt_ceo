@@ -1,0 +1,23 @@
+{
+  "lane": "A",
+  "checkpoint": {
+    "reason": "Brandify blocked — AgentCash base < $0.10 for gpt-4o",
+    "fallback": "local quote-blank compose",
+    "deposit_base": "https://agentcash.dev/deposit/0x054469C7Ed9560706148a37e75017FA9E08b3980?network=base"
+  },
+  "poster": {
+    "path": "packages/campaign-week-01/day-06/meme.png",
+    "brief": "packages/campaign-week-01/day-06/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "quote-blank",
+    "selected_form": null,
+    "selection_reason": null,
+    "engagement_hooks": null,
+    "brand_budget": null,
+    "generated_at": "2026-09-13T10:24:09.180Z",
+    "headline": "THE ONES WHO MAKE IT",
+    "support": "not the LinkedIn ending",
+    "sticker_caption": "your turn…",
+    "concept_id": "quote-blank-finish-v1"
+  }
+}

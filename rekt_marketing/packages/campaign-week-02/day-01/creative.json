@@ -1,0 +1,23 @@
+{
+  "lane": "B",
+  "poster": {
+    "path": "packages/campaign-week-02/day-01/poster.png",
+    "brief": "packages/campaign-week-02/day-01/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "streak-rail",
+    "selected_form": null,
+    "selection_reason": null,
+    "engagement_hooks": null,
+    "brand_budget": null,
+    "generated_at": "2026-09-14T07:42:40.484Z",
+    "headline": "KEEP THE STREAK",
+    "support": "one day ≠ a season",
+    "sticker_caption": "almost logged off…",
+    "key_points": [
+      "clock in",
+      "keep quiet days",
+      "leave receipts"
+    ],
+    "concept_id": "keep-the-streak-v1"
+  }
+}

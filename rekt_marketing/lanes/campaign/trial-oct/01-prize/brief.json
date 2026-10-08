@@ -1,0 +1,24 @@
+{
+  "layout": "prize-vault",
+  "frame": "both",
+  "kicker": "TRIAL · OCT",
+  "mark": "TOP 5",
+  "brand": "REKT CEO",
+  "hero": "$50",
+  "sub": "Five names on the season board. Split even. Not a raffle.",
+  "per": "10",
+  "pills": [
+    { "k": "$10 each", "v": "cash · five receipts" },
+    { "k": "This month", "v": "season leaderboard" },
+    { "k": "How", "v": "clock in · post · bring one" }
+  ],
+  "sticker_caption": "the bag has a receipt",
+  "footer": "rektceo.club/launch",
+  "badge": "../../../shared/rekt-logo.png",
+  "sticker": "assets/meme-branded.png",
+  "brandify": {
+    "template_id": "yes-win-love-stonks",
+    "thesis": "Stonks = the bag is real and climbing — prize as monument, meme as character"
+  },
+  "output": "poster.png"
+}

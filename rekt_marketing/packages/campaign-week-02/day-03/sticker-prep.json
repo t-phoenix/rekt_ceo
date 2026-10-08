@@ -1,0 +1,16 @@
+{
+  "pipeline": "prepare-poster-sticker.mjs",
+  "template_id": "offend-that-shit-you-just-posted",
+  "brandify": {
+    "error": "AgentCash underfunded — see POST.md",
+    "fallback": "local-lite-brandify"
+  },
+  "happy_glass": {
+    "cx": 0.52,
+    "cy": 0.34,
+    "w": 0.36,
+    "opacity": 0.86,
+    "tilt": -2
+  },
+  "prepared_at": "2026-09-16T06:20:00.000Z"
+}

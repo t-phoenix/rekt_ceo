@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-06T13:11:19.493Z",
+  "tracks": {
+    "week-01": {
+      "days": {}
+    },
+    "campaign-week-01": {
+      "days": {
+        "05": {
+          "x": {
+            "status": "posted",
+            "error": "X media upload 403: {\n  \"title\": \"Forbidden\",\n  \"type\": \"about:blank\",\n  \"status\": 403,\n  \"detail\": \"Forbidden\"\n}\nIf media upload fails on your X tier, post text-only or use OAuth 1.0a media (future).",
+            "failedAt": "2026-09-10T17:38:17.158Z",
+            "id": "2098105959675838566",
+            "url": "https://x.com/rekt_ceo/status/2098105959675838566",
+            "postedAt": "2026-09-10T17:46:56.696Z",
+            "media": "packages/campaign-week-01/day-05/memetic-poster.png",
+            "withMedia": true
+          },
+          "linkedin": {
+            "status": "failed",
+            "error": "Not authenticated — run: npm run auth:linkedin",
+            "failedAt": "2026-09-11T19:13:48.639Z"
+          }
+        },
+        "04": {
+          "x": {
+            "status": "posted",
+            "id": "2098740846476902735",
+            "url": "https://x.com/rekt_ceo/status/2098740846476902735",
+            "postedAt": "2026-09-12T11:49:45.493Z",
+            "media": "packages/campaign-week-01/day-04/poster.png",
+            "replyId": "2098740848934695233",
+            "replyUrl": "https://x.com/rekt_ceo/status/2098740848934695233"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "02": {
+          "x": {
+            "status": "posted",
+            "markedAt": "2026-09-13T10:30:03.729Z",
+            "manual": true,
+            "url": "manual",
+            "postedAt": "2026-09-13T10:30:03.729Z"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "03": {
+          "x": {
+            "status": "posted",
+            "markedAt": "2026-09-13T10:30:03.859Z",
+            "manual": true,
+            "url": "manual",
+            "postedAt": "2026-09-13T10:30:03.860Z"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "06": {
+          "x": {
+            "status": "posted",
+            "id": "2099083193072959557",
+            "url": "https://x.com/rekt_ceo/status/2099083193072959557",
+            "postedAt": "2026-09-13T10:30:07.273Z",
+            "media": "packages/campaign-week-01/day-06/meme.png",
+            "replyId": "2099083195585364145",
+            "replyUrl": "https://x.com/rekt_ceo/status/2099083195585364145"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "07": {
+          "x": {
+            "status": "posted",
+            "id": "2099362269482381787",
+            "url": "https://x.com/rekt_ceo/status/2099362269482381787",
+            "postedAt": "2026-09-14T04:59:04.269Z",
+            "media": "packages/campaign-week-01/day-07/poster.png",
+            "replyId": "2099362271961239732",
+            "replyUrl": "https://x.com/rekt_ceo/status/2099362271961239732"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        }
+      }
+    },
+    "campaign-week-02": {
+      "days": {
+        "01": {
+          "x": {
+            "status": "posted",
+            "id": "2099770779814768732",
+            "url": "https://x.com/rekt_ceo/status/2099770779814768732",
+            "postedAt": "2026-09-15T08:02:20.649Z",
+            "media": "packages/campaign-week-02/day-01/poster.png",
+            "replyId": "2099770782348128382",
+            "replyUrl": "https://x.com/rekt_ceo/status/2099770782348128382"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "02": {
+          "x": {
+            "status": "posted",
+            "id": "2100493686970941785",
+            "url": "https://x.com/rekt_ceo/status/2100493686970941785",
+            "postedAt": "2026-09-17T07:54:55.263Z",
+            "media": "packages/campaign-week-02/day-02/poster.png",
+            "replyId": "2100493689550475507",
+            "replyUrl": "https://x.com/rekt_ceo/status/2100493689550475507"
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "03": {
+          "x": {
+            "status": "posted",
+            "id": "2102873612311286157",
+            "url": "https://x.com/rekt_ceo/status/2102873612311286157",
+            "postedAt": "2026-09-23T21:31:53.670Z",
+            "media": "packages/campaign-week-02/day-03/poster.png",
+            "telegram": {
+              "status": "shared",
+              "messageId": 2114,
+              "sharedAt": "2026-09-24T11:39:01.905Z",
+              "chatId": -1003582781682
+            }
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "04": {
+          "x": {
+            "status": "posted",
+            "id": "2103854962681983288",
+            "url": "https://x.com/rekt_ceo/status/2103854962681983288",
+            "postedAt": "2026-09-26T14:31:25.909Z",
+            "media": "packages/campaign-week-02/day-04/poster.png",
+            "telegram": {
+              "status": "shared",
+              "messageId": 2117,
+              "sharedAt": "2026-09-26T14:31:26.815Z",
+              "chatId": -1003582781682
+            }
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        }
+      }
+    },
+    "trial-oct": {
+      "days": {
+        "04": {
+          "x": {
+            "status": "posted",
+            "id": "2105815549100126227",
+            "url": "https://x.com/rekt_ceo/status/2105815549100126227",
+            "postedAt": "2026-10-02T00:22:06.022Z",
+            "media": "lanes/campaign/trial-oct/04-keys/poster.png",
+            "note": "founder keys",
+            "telegram": {
+              "status": "shared",
+              "messageId": 2118,
+              "sharedAt": "2026-10-02T00:22:07.737Z"
+            }
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        },
+        "01": {
+          "x": {
+            "status": "posted",
+            "id": "2107458678135869724",
+            "url": "https://x.com/rekt_ceo/status/2107458678135869724",
+            "postedAt": "2026-10-06T13:11:18.549Z",
+            "media": "lanes/campaign/trial-oct/01-prize/poster.png",
+            "telegram": {
+              "status": "shared",
+              "messageId": 2121,
+              "sharedAt": "2026-10-06T13:11:19.491Z",
+              "chatId": -1003582781682
+            }
+          },
+          "linkedin": {
+            "status": "pending"
+          }
+        }
+      }
+    }
+  }
+}

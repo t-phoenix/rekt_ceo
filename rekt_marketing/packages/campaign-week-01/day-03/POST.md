@@ -30,6 +30,7 @@ One punchline. One image. Mention the room.
 That's how a season gets a face — not how a quest log gets cleared.
 
 Make it. Ship it. Leave a receipt.
+The bag on the board isn’t for draft folders.
 
 Show up → https://www.rektceo.club/launch
 

@@ -5,6 +5,7 @@ day: 5
 week: campaign-week-01
 theme: Live campaigns as proof of work
 loop: live_campaigns
+stake_beat: named
 creative_lane: C
 selected_form: split_verdict
 layout: memetic-split
@@ -17,7 +18,7 @@ cta_url: https://www.rektceo.club/launch
 ```
 
 ## Objective
-Contrast vibes-only CT with people who actually hit missions on the board.
+Contrast vibes-only CT with people who actually hit missions on the board. Named stake: the **1M** isn’t for mood boards.
 
 ## Value
 Sharp take they can quote — then a door to prove it.
@@ -33,12 +34,14 @@ Anyone can type GM.
 The season is for people who open the board and finish what's on it.
 
 Missions > mood boards.
+The Season 1 chest — **1M $CEO** — isn’t for screenshot accounts.
+
 Every holder is CEO — not exit liquidity for vibes.
 
 Show up → https://www.rektceo.club/launch
 
 ## Discord / TG
-Missions > mood boards. → /launch
+Missions > mood boards. 1M $CEO season chest. → /launch
 
 ## Creative brief (Lane C — memetic poster)
 ```
@@ -47,7 +50,7 @@ Layout: memetic-split
 Left: Homer angry/wojak-eyes · VIBES · gm forever
 Right: John Wick laser-eyes · MISSIONS · open the board
 Punch: VIBES DON'T VERIFY / MISSIONS DO
-Facts: board leaves receipts · season > mood boards
+Facts: board leaves receipts · season > mood boards · quiet 1M chip OK
 Brand budget: ADPR frame + REKT logo (2/3)
 ```
 Output: `packages/campaign-week-01/day-05/memetic-poster.png`  

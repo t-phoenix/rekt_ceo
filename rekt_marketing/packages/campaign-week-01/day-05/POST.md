@@ -33,6 +33,8 @@ Anyone can type GM.
 The season is for people who open the board and finish what's on it.
 
 Missions > mood boards.
+The Season 1 chest — **1M $CEO** — isn’t for screenshot accounts.
+
 Every holder is CEO — not exit liquidity for vibes.
 
 Show up → https://www.rektceo.club/launch
@@ -40,11 +42,11 @@ Show up → https://www.rektceo.club/launch
 **Attach:** `packages/campaign-week-01/day-05/memetic-poster.png`
 
 ### Optional reply
-Opinions are free. Missions leave receipts. Open Live Campaigns on the board when you're eligible.
+Opinions are free. Missions leave receipts. Season chest: 1M $CEO. Open Live Campaigns on the board when you're eligible.
 
 ## Discord / TG
 
-Missions > mood boards. → /launch
+Missions > mood boards. 1M $CEO season chest. → /launch
 
 Image: `memetic-poster.png`
 

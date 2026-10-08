@@ -1,0 +1,16 @@
+{
+  "layout": "edu",
+  "kicker": "MONEY",
+  "mark": "LEVERAGE",
+  "hero": "RENT ON A WICK",
+  "sub": "Borrowed size is not a personality.",
+  "bits": [
+    { "k": "FACT", "v": "10x means a 10% move against you can zero the margin." },
+    { "k": "TELL", "v": "If you can’t say the liquidation price out loud, you don’t have a trade." },
+    { "k": "USE", "v": "Size what you can hold while you sleep." }
+  ],
+  "closer": "Getting rich and getting flat are different sports.",
+  "footer": "Lesson, not a signal. NFA.",
+  "badge": "../../shared/rekt-logo.png",
+  "output": "poster.png"
+}

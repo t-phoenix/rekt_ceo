@@ -12,13 +12,26 @@ export function padDay(n) {
   return String(n).padStart(2, '0');
 }
 
+/** Lane packs that aren't under packages/{week}/day-NN */
+const LANE_DAY_DIRS = {
+  'trial-oct': {
+    1: 'lanes/campaign/trial-oct/01-prize',
+    2: 'lanes/campaign/trial-oct/02-crew',
+    3: 'lanes/campaign/trial-oct/03-receipts',
+    4: 'lanes/campaign/trial-oct/04-keys',
+  },
+};
+
 /**
  * Package output dir.
  * Culture:   packages/week-01/day-NN
  * Campaign:  packages/campaign-week-01/day-NN
+ * Trial:     lanes/campaign/trial-oct/0N-slug (via LANE_DAY_DIRS)
  */
 export function dayDir(day, week = 'week-01') {
   const w = week || 'week-01';
+  const laneRel = LANE_DAY_DIRS[w]?.[Number(day)];
+  if (laneRel) return path.join(ROOT, laneRel);
   return path.join(ROOT, 'packages', w, `day-${padDay(day)}`);
 }
 

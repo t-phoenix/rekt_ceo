@@ -1,0 +1,23 @@
+{
+  "day": 3,
+  "week": "campaign-week-02",
+  "theme": "Ship culture again — Daily X mission",
+  "loop": "daily_x_mission",
+  "stake_beat": "named_whisper",
+  "creative_lane": "B",
+  "layout": "culture-broadcast",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "Culture isn't something you announce once. It's what you post today.",
+  "body": "Culture isn't something you announce once.\nIt's what you post today.\n\nWeek 1 opened the door.\nWeek 2 is for the people who still ship when nobody's clapping.\n\nOne honest X post beats a thread about \"building in public\" with zero receipts.\n\nWhat did you ship this week?\nLink or it didn't happen.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Daily X mission live. Post > lurk. Season chest for receipts. → /launch",
+  "visual_concept": "culture-broadcast — pink ticker, SHIP CULTURE headline, brandified post-reaction sticker with face glasses.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-16T06:20:00.000Z"
+}

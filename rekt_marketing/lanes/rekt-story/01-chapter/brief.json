@@ -1,0 +1,16 @@
+{
+  "layout": "story",
+  "kicker": "REKT STORY",
+  "mark": "CHAPTER",
+  "hero": "I WAS THE EXIT",
+  "sub": "Not a whale. The liquidity they needed on the way out.",
+  "bits": [
+    { "k": "BEAT", "v": "Green candle. Group chat. I added." },
+    { "k": "CLUE", "v": "If everyone is early, you are the door." },
+    { "k": "NEXT", "v": "Write the rule down. Then post the meme." }
+  ],
+  "closer": "Own the chapter. That’s the CEO part.",
+  "footer": "A pattern, not a confession with a fake PnL.",
+  "badge": "../../shared/rekt-logo.png",
+  "output": "poster.png"
+}

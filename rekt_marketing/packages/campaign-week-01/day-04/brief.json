@@ -1,0 +1,23 @@
+{
+  "day": 4,
+  "week": "campaign-week-01",
+  "theme": "Identity unlock without KYC lecture",
+  "loop": "identity_x_follow",
+  "stake_beat": "named",
+  "creative_lane": "B",
+  "layout": "unlock-door",
+  "format": "campaign_poster",
+  "intensity": "medium",
+  "audience": "ct",
+  "hook": "The board doesn't open for lurkers with opinions.",
+  "body": "The board doesn't open for lurkers with opinions.\n\nWallet on. Timeline linked. Follow where the season lives.\nThen the missions show up — and so does the Season 1 chest:\n\n1M $CEO for the ones who actually unlock and show up.\n\nNo essay. Just the door.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Door first, missions second. Season chest: 1M $CEO. → /launch",
+  "visual_concept": "Lane B unlock-door — navy field, gold hairline arch, teal threshold + keyhole. UNLOCK THE BOARD. Three steps: follow · link · clock in. Quiet chips SEASON 1 + 1M $CEO. Morty I'm-in sticker. REKT badge + happy-glass. Quiet /launch footer.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-12T00:46:00.000Z"
+}

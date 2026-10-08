@@ -21,18 +21,18 @@ Degens who last treat the day like a shift —
 not a lottery ticket you refresh until it hits.
 
 Clock in. Keep the day honest.
-The board's waiting.
+The season chest doesn’t move for people who only show up once.
 
 Show up → https://www.rektceo.club/launch
 
 **Attach:** `packages/campaign-week-01/day-02/poster.png`
 
 ### Optional reply
-Daily check-in is hygiene, not a faucet. Open /launch and keep the day honest.
+Daily check-in is hygiene, not a faucet. Open /launch and keep the day honest. Real bag on the board (Season 1 chest).
 
 ## Discord / TG
 
-Clock in. Keep the day honest.
+Clock in. Keep the day honest. Season chest waits for the streak.
 → https://www.rektceo.club/launch
 
 Image: `poster.png`

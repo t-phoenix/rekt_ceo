@@ -9,7 +9,8 @@ Produce **Lane B posters** that feel art-directed: hierarchy, brand marks, one m
 ## When to use
 | Vibe | Lane | Tool |
 |------|------|------|
-| Ritual / clock-in / board unlock | **B poster** `layout: ritual` | `compose-campaign-poster.mjs` |
+| Ritual / clock-in | **B poster** `layout: ritual` | `compose-campaign-poster.mjs` |
+| Board unlock / identity door | **B poster** `layout: unlock-door` | compositor |
 | Culture engine / ship-the-meme days | **B poster** `layout: culture-stamp` (or A meme) | compositor · or Brandify if joke needs full-bleed template |
 | Pure scroll-stopper joke | A meme | existing `generate-day.mjs` Brandify path |
 
@@ -18,17 +19,29 @@ Produce **Lane B posters** that feel art-directed: hierarchy, brand marks, one m
 |----------|------|-------------|
 | `ritual` | Centered, calm discipline | Gold |
 | `culture-stamp` | Asymmetric stamp / broadcast | Hot pink |
+| `unlock-door` | Threshold / arch door + unlock steps | Teal + gold hairline |
+| `quote-blank` | Blank-line quote RT bait | Gold underline + pink prompt |
+| `crew-receipts` | Dual-crew stage + season closer | Gold + pink accent bars |
+| `streak-rail` | Week-2 streak continuity | Teal day marks + gold headline |
+| `board-pulse` | Live missions still open | Pink radar pulse |
+| `culture-broadcast` | Ship culture / X mission | Pink vertical ticker |
+| `spin-chamber` | Soft daily spin | Teal wheel + gold headline |
 
 ## Pipeline (Lane B)
 
 ```
 1. Read calendar day + hub-facts + creative-system
 2. Write CD decisions → packages/campaign-week-01/day-N/poster-brief.json
-3. Prep assets (real sticker cut + REKT badge) under day-N/assets/
-4. Compose: node scripts/compose-campaign-poster.mjs --day N
-5. Export POST.md (copy + attach poster.png)
-6. Human/agent critique → feedback log → iterate brief or layout
+3. Brandify sticker (x402) + face happy glasses:
+     node scripts/prepare-poster-sticker.mjs --week campaign-week-02 --day N
+   (poster-brief.brandify.template_id + assets.glass_anchor; no corner glasses)
+4. Copy REKT badge under day-N/assets/ if needed
+5. Compose: node scripts/compose-campaign-poster.mjs --week … --day N
+6. Export POST.md (copy + attach poster.png)
+7. Human/agent critique → feedback log → iterate brief or layout
 ```
+
+If AgentCash balance is low, `prepare-poster-sticker` falls back to **local-lite-brandify** (subtle badge + grade) but still applies **face-aligned happy glasses**. Re-run prep after topping up Base (~$0.10 per Brandify analyze).
 
 ```bash
 cd rekt_marketing

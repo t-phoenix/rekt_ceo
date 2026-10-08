@@ -1,0 +1,23 @@
+{
+  "day": 1,
+  "week": "campaign-week-02",
+  "theme": "Streak compounds after the door opened",
+  "loop": "daily_checkin",
+  "stake_beat": "soft_named",
+  "creative_lane": "B",
+  "layout": "streak-rail",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "One clock-in is a vibe. A streak is a receipt.",
+  "body": "One clock-in is a vibe.\nA streak is a receipt.\n\nWeek 1 opened the board.\nWeek 2 is for the ones who still show up when the timeline goes quiet.\n\nKeep the day honest.\nThe season chest doesn't move for one-day accounts.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Streak > one-day hype. Season chest waits for receipts. → /launch",
+  "visual_concept": "streak-rail — KEEP THE STREAK, teal day marks, soft 1M chip, sweat sticker.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-14T07:35:00.000Z"
+}

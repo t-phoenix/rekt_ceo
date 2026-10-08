@@ -1,0 +1,22 @@
+{
+  "lane": "B",
+  "poster": {
+    "path": "packages/campaign-week-01/day-07/poster.png",
+    "brief": "packages/campaign-week-01/day-07/poster-brief.json",
+    "engine": "compose-campaign-poster",
+    "layout": "crew-receipts",
+    "selected_form": null,
+    "selection_reason": null,
+    "engagement_hooks": null,
+    "brand_budget": null,
+    "generated_at": "2026-09-13T10:24:52.864Z",
+    "headline": "BRING THE CREW",
+    "support": "seasons keep receipts",
+    "key_points": [
+      "clock in",
+      "meme quiet days",
+      "open the door"
+    ],
+    "concept_id": "bring-the-crew-receipts-v1"
+  }
+}

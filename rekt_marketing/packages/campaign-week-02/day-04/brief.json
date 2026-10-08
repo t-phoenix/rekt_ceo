@@ -1,0 +1,23 @@
+{
+  "day": 4,
+  "week": "campaign-week-02",
+  "theme": "Spin the day — daily spin soft",
+  "loop": "daily_spin",
+  "stake_beat": "whisper",
+  "creative_lane": "B",
+  "layout": "spin-chamber",
+  "format": "campaign_poster",
+  "intensity": "savage",
+  "audience": "ct",
+  "hook": "You were going to negotiate with yourself all day anyway.",
+  "body": "You were going to negotiate with yourself all day anyway.\n\nSpin the day.\nPick one loop.\nFinish it before your brain writes a sequel.\n\nCheck-in, mission, quote, crew, board — whatever lands, treat it like a contract with future you.\n\nSeason chest still prefers people who leave receipts over people who leave drafts.\n\nShow up → https://www.rektceo.club/launch",
+  "discord_tg": "Soft daily spin — one loop, one receipt. → /launch",
+  "visual_concept": "spin-chamber — gold headline, teal wheel, brandified random-citizen sticker with face glasses.",
+  "cta": {
+    "label": "Show up",
+    "url": "https://www.rektceo.club/launch",
+    "line": "Show up → https://www.rektceo.club/launch"
+  },
+  "poster_brief": "poster-brief.json",
+  "generated_at": "2026-09-16T06:20:00.000Z"
+}
