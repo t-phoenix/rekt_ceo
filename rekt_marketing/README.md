@@ -88,3 +88,7 @@ See [`.gitignore`](.gitignore). **Push:** markdown corpus, canon brand assets, p
 
 ## Out of scope (v1)
 Unattended cron auto-post · Discord/Telegram auto-post · rebuilding CMO here · full AI brand catalog (later)
+
+## Story research
+
+[TwitterAPI.io](https://twitterapi.io/) closed on 2026-12-19. For `node scripts/research-rekt-stories.mjs` only, set `REKT_STORY_PROVIDER=blipbird` and `BLIPBIRD_API_KEY` in the local `rekt_marketing/.env`. Each run requests five Latest pages and one Top page. Returned posts are billed before deduplication and ranking. Remove those two settings to revert. The publishing CLI and campaign checks have separate configuration.
