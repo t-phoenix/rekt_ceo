@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Fetch real "rekt story" posts via twitterapi.io.
+ * Fetch real "rekt story" posts via X advanced search.
  * Credentials: rekt_marketing/.env only — never log the API key.
  *
  * Usage: node scripts/research-rekt-stories.mjs
@@ -17,7 +17,7 @@ const RAW = path.join(OUT, 'raw');
 function loadEnv() {
   const envPath = path.join(ROOT, '.env');
   if (!fs.existsSync(envPath)) {
-    throw new Error('Missing rekt_marketing/.env — add TWITTERAPI_IO_KEY locally');
+    throw new Error('Missing rekt_marketing/.env — configure the search key locally');
   }
   for (const line of fs.readFileSync(envPath, 'utf8').split('\n')) {
     const t = line.trim();
@@ -32,9 +32,15 @@ function loadEnv() {
 
 loadEnv();
 
-const KEY = process.env.TWITTERAPI_IO_KEY;
-const BASE = (process.env.TWITTERAPI_IO_BASE || 'https://api.twitterapi.io').replace(/\/$/, '');
-if (!KEY) throw new Error('TWITTERAPI_IO_KEY missing in .env');
+const blipbird = process.env.REKT_STORY_PROVIDER === 'blipbird';
+const keyName = blipbird ? 'BLIPBIRD_API_KEY' : 'TWITTERAPI_IO_KEY';
+const KEY = process.env[keyName]?.trim();
+if (!KEY) throw new Error(`${keyName} missing in .env`);
+const BASE = blipbird
+  ? 'https://api.blipbird.com'
+  : (process.env.TWITTERAPI_IO_BASE || 'https://api.twitterapi.io').replace(/\/$/, '');
+const provider = blipbird ? 'Blipbird' : 'twitterapi.io';
+let successfulSearches = 0;
 
 const QUERIES = [
   '("got rekt" OR "I got rekt" OR "im rekt" OR "I\'m rekt") (lost OR bag OR liquidat OR portfolio OR ape) lang:en -is:retweet',
@@ -48,12 +54,12 @@ async function advancedSearch(query, queryType = 'Latest', cursor = '') {
   const params = new URLSearchParams({ query, queryType });
   if (cursor) params.set('cursor', cursor);
   const url = `${BASE}/twitter/tweet/advanced_search?${params}`;
-  const res = await fetch(url, { headers: { 'X-API-Key': KEY } });
-  const text = await res.text();
-  if (!res.ok) {
-    throw new Error(`twitterapi.io ${res.status}: ${text.slice(0, 300)}`);
-  }
-  return JSON.parse(text);
+  const res = await fetch(url, { headers: { 'X-API-Key': KEY }, redirect: 'error' });
+  if (!res.ok) throw new Error(`${provider} search returned HTTP ${res.status}`);
+  const page = await res.json();
+  if (!Array.isArray(page?.tweets)) throw new Error('Invalid search result');
+  successfulSearches += 1;
+  return page;
 }
 
 function storyScore(t) {
@@ -138,13 +144,17 @@ try {
   console.error('Top FAIL:', err.message);
 }
 
+if (!successfulSearches) {
+  throw new Error('All story searches failed. Existing corpus and screenshot targets left untouched.');
+}
+
 const ranked = [...all.values()].sort((a, b) => b.storyScore - a.storyScore || b.likeCount - a.likeCount);
 const stories = ranked.filter((t) => t.storyScore >= 5).slice(0, 40);
 const screenshotTargets = stories.filter((t) => !t.isReply).slice(0, 12);
 
 const corpus = {
   gatheredAt: new Date().toISOString(),
-  source: 'twitterapi.io advanced_search',
+  source: `${provider} advanced_search`,
   queryCount: QUERIES.length,
   uniqueTweets: ranked.length,
   storyCandidates: stories.length,
